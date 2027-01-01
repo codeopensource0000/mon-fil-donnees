@@ -1,0 +1,57 @@
+{
+ "liste": "carnet",
+ "date": "2027-01-01",
+ "numero": 28,
+ "articles": [
+  {
+   "id": "carnet-2027-01-01-01",
+   "titre": "Stockage sodium-ion : CATL livre ses premiers systèmes à un projet pilote de 400 MWh en Chine",
+   "resume": "CATL a commencé la production par lots de systèmes de stockage sodium-ion et livré les premiers à un projet pilote de 100 MW/400 MWh à Renqiu, en Chine, associant cellules LFP et sodium-ion. Le groupe annonce jusqu'à 15 000 cycles (20 ans à un cycle par jour), sans donner de coût, de densité d'énergie ni de résultat en exploitation.",
+   "source": "CnEVPost",
+   "theme": "Énergie · Stockage sodium-ion",
+   "url": "https://cnevpost.com/2026/12/10/catl-begins-batch-production-sodium-ion-energy-storage-systems/",
+   "autres": [],
+   "acces": "ouvert"
+  },
+  {
+   "id": "carnet-2027-01-01-02",
+   "titre": "Four à hélium en boucle fermée : de 1 500 à 100 °C en moins de 12 minutes, contre six heures",
+   "resume": "Oak Ridge National Laboratory, avec Georgia Tech et Advanced Cooling Technologies, a conçu un four où l'hélium circule en boucle fermée pour refroidir les échantillons de l'instrument VULCAN. Le passage de 1 500 à 100 °C prend moins de 12 minutes contre environ six heures auparavant, mais la trempe rapide reste un objectif et non un résultat démontré.",
+   "source": "ORNL (étude Review of Scientific Instruments)",
+   "theme": "Industrie · Fours et refroidissement",
+   "url": "https://www.ornl.gov/news/rapid-automated-cooling-system-speeds-neutron-experiments/",
+   "autres": [],
+   "acces": "ouvert"
+  },
+  {
+   "id": "carnet-2027-01-01-03",
+   "titre": "Logiciel libre : qui finance la maintenance des dépendances critiques en Europe ?",
+   "resume": "L'article s'appuie sur une enquête de l'ANSSI auprès de 181 entités de secteurs critiques, qui relève une gouvernance du logiciel libre peu structurée et 188 paquets à évaluer en priorité. Il rappelle les initiatives de l'État et de la Commission européenne, mais reste bref : ni méthode d'enquête, ni mécanisme de financement n'y sont détaillés.",
+   "source": "InformatiqueNews",
+   "theme": "Numérique · Logiciel libre et maintenance",
+   "url": "https://www.informatiquenews.fr/europe-linux-dinum-logiciel-libre-maintenance-307808",
+   "autres": [],
+   "acces": "ouvert"
+  },
+  {
+   "id": "carnet-2027-01-01-04",
+   "titre": "FlexID : une enzyme conçue par calcul marque les protéines au contact direct, en cellules vivantes",
+   "resume": "Une équipe menée par Shizhong Dai et Alice Ting a conçu FlexID à partir d'une ligase de l'acide lipoïque et de modèles de conception de protéines ; l'enzyme marque les protéines voisines par contact direct. Les auteurs annoncent une meilleure spécificité spatiale que d'autres méthodes de marquage de proximité, mais le résumé ne donne pas de chiffres de comparaison.",
+   "source": "Nature (étude)",
+   "theme": "Vivant · Conception de protéines",
+   "url": "https://www.nature.com/articles/s41586-026-11398-3",
+   "autres": [],
+   "acces": "a_verifier"
+  },
+  {
+   "id": "carnet-2027-01-01-05",
+   "titre": "Batteries tout solide : GAC renonce à des essais en véhicule fin 2026",
+   "resume": "GAC affirme produire en continu des cellules tout solide de plus de 60 Ah, mais reconnaît que leur durée de vie en cycles et leur homogénéité restent sous les exigences automobiles. Le constructeur abandonne son objectif d'essais en petite série fin 2026 sans nouvelle date et ne publie ni densité d'énergie ni rendement ; CATL et BYD visent 2027.",
+   "source": "CarNewsChina",
+   "theme": "Automobile · Batteries tout solide",
+   "url": "https://carnewschina.com/2026/12/25/gac-solid-state-battery-drops-2026-target/",
+   "autres": [],
+   "acces": "ouvert"
+  }
+ ]
+}
