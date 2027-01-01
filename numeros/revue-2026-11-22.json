@@ -1,0 +1,191 @@
+{
+ "liste": "revue",
+ "date": "2026-11-22",
+ "numero": 32,
+ "articles": [
+  {
+   "id": "revue-2026-11-22-01",
+   "titre": "CIJ : la Cour juge que le Myanmar a commis un génocide contre les Rohingya, par 9 voix contre 6",
+   "resume": "Le 19 novembre, la Cour internationale de justice a jugé, par neuf voix contre six, que le Myanmar a commis un génocide contre les Rohingya en 2017, dans l'affaire déposée par la Gambie en 2019. Les réparations seront fixées ultérieurement ; le gouvernement birman n'avait pas réagi au moment des dépêches.",
+   "source": "NPR (via OPB)",
+   "theme": "Myanmar · Justice internationale",
+   "url": "https://www.opb.org/article/2026/11/19/top-u-n-court-rules-myanmar-committed-genocide-against-rohingya/",
+   "autres": [
+    {
+     "source": "The Financial Express",
+     "url": "https://thefinancialexpress.com.bd/world/myanmar-guilty-of-committing-genocide-against-rohingya-muslims-icj"
+    },
+    {
+     "source": "1News",
+     "url": "https://www.1news.co.nz/2026/11/20/un-court-rules-myanmar-committed-genocide-against-rohingya-in-2017/"
+    },
+    {
+     "source": "Human Rights Watch",
+     "url": "https://www.hrw.org/news/2026/11/19/world-court-finds-myanmar-committed-rohingya-genocide"
+    }
+   ],
+   "acces": "ouvert"
+  },
+  {
+   "id": "revue-2026-11-22-02",
+   "titre": "Shenzhen : Xi Jinping, Donald Trump et Vladimir Poutine adoptent une déclaration en quatre points",
+   "resume": "Réunis le 19 novembre en marge de l'APEC, les trois dirigeants ont adopté une déclaration en quatre points (ONU, énergie, immunités, nucléaire) qui prévoit un dialogue sur les risques nucléaires. Le texte ne mentionne ni l'Ukraine ni l'Iran ; Donald Trump a invité Vladimir Poutine au G20 de Miami, selon Al Jazeera.",
+   "source": "Al Jazeera",
+   "theme": "Chine · États-Unis · Russie · Diplomatie",
+   "url": "https://aljazeera.com/news/2026/11/19/groundbreaking-trump-xi-putin-summit-five-key-takeaways",
+   "autres": [
+    {
+     "source": "Le Temps",
+     "url": "https://www.letemps.ch/en/world/xi-jinping-donald-trump-and-vladimir-putin-conclude-their-summit-in-shenzhen-by-adopting-a-peace-declaration"
+    },
+    {
+     "source": "Nation Thailand",
+     "url": "https://www.nationthailand.com/news/world/40073703"
+    },
+    {
+     "source": "Saudi Gazette",
+     "url": "https://saudigazette.com.sa/article/666379/world/trilateral-summit-ends-with-peace-declaration-but-no-mention-of-ukraine-and-iran"
+    }
+   ],
+   "acces": "ouvert"
+  },
+  {
+   "id": "revue-2026-11-22-03",
+   "titre": "Énergie : l'AIE décrit la perturbation d'Ormuz comme un choc toujours en cours",
+   "resume": "Publié le 19 novembre, le World Energy Outlook 2026 de l'Agence internationale de l'énergie décrit la perturbation du détroit d'Ormuz comme le plus grand choc d'approvisionnement connu, non terminé en novembre. Selon l'AIE, des mesures de sécurité énergétique pourraient réduire la demande mondiale de pétrole de plus de 4 % d'ici 2035.",
+   "source": "Agence internationale de l'énergie",
+   "theme": "Iran · Énergie",
+   "url": "https://www.iea.org/reports/world-energy-outlook-2026/executive-summary",
+   "autres": [
+    {
+     "source": "Gulf News",
+     "url": "https://gulfnews.com/world/mena/middle-east-conflict-disruptions-reshape-global-energy-investment-and-security-iea-warns-1.500556079"
+    },
+    {
+     "source": "Dawn",
+     "url": "https://www.dawn.com/news/2003522"
+    },
+    {
+     "source": "Hydrocarbon Processing",
+     "url": "https://hydrocarbonprocessing.com/news/2026/11/iea-energy-security-response-to-iran-war-could-cut-oil-demand-by-4-by-2035/"
+    }
+   ],
+   "acces": "indetermine"
+  },
+  {
+   "id": "revue-2026-11-22-04",
+   "titre": "Mozambique : le procès de l'opposant Venâncio Mondlane s'ouvre devant la Cour suprême",
+   "resume": "Venâncio Mondlane, poursuivi notamment pour incitation au terrorisme après les manifestations postélectorales de 2024, est jugé depuis le 17 novembre à Maputo ; la Cour a rejeté sa demande d'annulation de l'acte d'accusation. Son parti dénonce une persécution politique, tandis que la présidence de la Cour suprême nie toute influence politique.",
+   "source": "Al Jazeera",
+   "theme": "Afrique · Mozambique · Justice",
+   "url": "https://www.aljazeera.com/news/2026/11/17/mozambiques-opposition-leader-stands-trial-over-deadly-2024-protests",
+   "autres": [
+    {
+     "source": "TimesLIVE",
+     "url": "https://www.timeslive.co.za/news/africa/2026-11-17-mozambique-opposition-leader-goes-on-trial-over-post-election-unrest/"
+    },
+    {
+     "source": "The Atlanta Journal-Constitution (AP)",
+     "url": "https://www.ajc.com/news/2026/11/mozambiques-top-opposition-leader-is-the-latest-opposition-figure-in-africa-to-go-on-trial/"
+    },
+    {
+     "source": "Club of Mozambique",
+     "url": "https://clubofmozambique.com/news/mozambique-venancio-mondlane-arrives-at-supreme-court-with-great-peace-of-mind-as-trial-begins/"
+    }
+   ],
+   "acces": "ouvert"
+  },
+  {
+   "id": "revue-2026-11-22-05",
+   "titre": "Argentine : la crue du Paraná a fait évacuer plus de 4 500 personnes dans quatre provinces",
+   "resume": "Selon l'agence fédérale d'urgence citée par l'Organisation panaméricaine de la santé, 4 547 personnes étaient évacuées au 16 novembre dans 26 localités du Chaco, de Corrientes, de Santa Fe et d'Entre Ríos. À Santa Fe, le niveau du fleuve dépassait le seuil d'évacuation de 5,70 m, et le pic est attendu autour du 24 novembre.",
+   "source": "The Rio Times",
+   "theme": "Amériques · Argentine · Inondations",
+   "url": "https://www.riotimesonline.com/argentina-litoral-floods-4547-evacuated/",
+   "autres": [
+    {
+     "source": "Organisation panaméricaine de la santé",
+     "url": "https://www.paho.org/en/natural-hazards-monitoring/natural-hazards-monitoring-16-november-2026"
+    },
+    {
+     "source": "Perfil",
+     "url": "https://perfil.com/sociedad/alerta-en-santa-fe-por-la-crecida-del-rio-parana-hay-260-personas-evacuadas-alMco7m8XQCc"
+    },
+    {
+     "source": "Watchers",
+     "url": "https://watchers.news/2026/11/16/parana-river-floods-evacuations-santa-fe-corrientes-chaco-el-nino-argentina-november-2026/"
+    }
+   ],
+   "acces": "ouvert"
+  },
+  {
+   "id": "revue-2026-11-22-06",
+   "titre": "Philippines : Trump annonce un accord commercial, Manille évoque une « entente » sans accord signé",
+   "resume": "Lors du sommet de l'ASEAN à Manille, Donald Trump a déclaré le 18 novembre que les États-Unis avaient conclu un accord commercial « très important » avec les Philippines, sans en donner les détails. La présidence philippine parle d'une « entente » sur l'énergie et la sécurité alimentaire ; aucun accord n'était signé, selon l'AP.",
+   "source": "Arab News Pakistan",
+   "theme": "Asie-Pacifique · Philippines · Commerce",
+   "url": "https://www.arabnews.pk/world/trump-announces-biggest-trade-deal-with-philippines-as-leaders-pledge-stronger-ties-3007362",
+   "autres": [
+    {
+     "source": "Arab News Pakistan",
+     "url": "https://www.arabnews.pk/world/trump-announces-biggest-trade-deal-with-philippines-as-leaders-pledge-stronger-ties-3007362"
+    },
+    {
+     "source": "Associated Press (via Fox Baltimore)",
+     "url": "https://foxbaltimore.com/news/nation-world/no-deal-signed-yet-philippine-officials-temper-trumps-claim-of-very-big-trade-pact"
+    },
+    {
+     "source": "Daily Tribune",
+     "url": "https://tribune.net.ph/2026/11/18/trump-touts-biggest-us-philippine-trade-deal-renews-ai-push"
+    }
+   ],
+   "acces": "ouvert"
+  },
+  {
+   "id": "revue-2026-11-22-07",
+   "titre": "Italie : la CGIL appelle à une grève générale de 24 heures contre la vie chère",
+   "resume": "La CGIL a convoqué le 20 novembre une grève générale dans les secteurs public et privé, avec une centaine de manifestations, pour réclamer des hausses de salaires et le retour d'une indexation automatique sur l'inflation. Les syndicats de base Cobas, CUB et SGB s'y associent ; la participation n'était pas connue dans les sources consultées.",
+   "source": "Il Foglio",
+   "theme": "Europe · Italie · Social",
+   "url": "https://www.ilfoglio.it/en/current-affairs/2026/11/17/news/on-friday-20-november-2026-the-cgil-is-calling-for-a-24-hour-general-strike-full-details--413912",
+   "autres": [
+    {
+     "source": "Agenzia Nova",
+     "url": "https://www.agenzianova.com/en/news/CGIL-in-Rome%3A-Landini-general-strike-on-November-20/"
+    },
+    {
+     "source": "Il Sole 24 Ore",
+     "url": "https://en.ilsole24ore.com/art/cgil-landini-general-strike-20-november-AJ1eC6mB"
+    },
+    {
+     "source": "Euronews (liste du 20 novembre)",
+     "url": "https://fr.euronews.com/2026/11/20"
+    }
+   ],
+   "acces": "ouvert"
+  },
+  {
+   "id": "revue-2026-11-22-08",
+   "titre": "Yémen : les Houthis avancent vers Aden, la coalition saoudienne annonce des frappes sur 60 sites",
+   "resume": "Les Houthis se sont rapprochés d'Aden, à environ 60 km selon des médias, après le repli de forces gouvernementales près de Bab el-Mandeb. La coalition saoudienne affirme avoir frappé 60 cibles militaires houthies, et l'armée yéménite dit avoir mené 661 attaques contre le groupe.",
+   "source": "Al Jazeera",
+   "theme": "Moyen-Orient · Yémen · Conflit",
+   "url": "https://www.aljazeera.com/news/2026/11/18/houthis-advance-on-aden-as-saudi-coalition-targets-military-sites",
+   "autres": [
+    {
+     "source": "Al-Monitor",
+     "url": "https://www.al-monitor.com/originals/2026/11/yemens-saudi-backed-forces-retreat-defend-aden-houthis-advance-what-know"
+    },
+    {
+     "source": "Shafaq News (citant Reuters)",
+     "url": "https://shafaq.com/en/Middle-East/Houthis-seize-coastal-territory-west-of-Aden"
+    },
+    {
+     "source": "South China Morning Post",
+     "url": "https://www.scmp.com/news/world/middle-east/article/3374549/houthis-advance-yemen-government-stronghold-aden"
+    }
+   ],
+   "acces": "ouvert"
+  }
+ ]
+}

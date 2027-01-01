@@ -1,0 +1,87 @@
+{
+ "liste": "carnet",
+ "date": "2026-12-10",
+ "numero": 20,
+ "articles": [
+  {
+   "id": "carnet-2026-12-10-01",
+   "titre": "Sciure de bois vers FDCA : une voie en trois étapes à pression atmosphérique",
+   "resume": "Le KRICT et POSTECH convertissent la cellulose de sciure de feuillus en FDCA, un précurseur de plastique, en trois étapes à pression atmosphérique. Le rendement atteint 45,5 % en masse et les émissions simulées valent 2,8 contre 6,9 kg CO₂-éq/kg pour la voie sucre ; coûts et fonctionnement continu restent à valider.",
+   "source": "Phys.org (étude Chemical Engineering Journal)",
+   "theme": "Matériaux · Plastiques biosourcés",
+   "url": "https://phys.org/news/2026-12-atmospheric-pressure-plastic-feedstock-sawdust.html",
+   "autres": [],
+   "acces": "ouvert"
+  },
+  {
+   "id": "carnet-2026-12-10-02",
+   "titre": "Surveiller six ponts avec les câbles de télécommunication existants comme capteurs",
+   "resume": "Une équipe de Stanford utilise des fibres optiques de télécoms, interrogées par laser pour mesurer les déformations, comme milliers de capteurs virtuels ; six ponts ont été suivis sous trafic courant sans nouveau capteur. L'article ne donne ni erreur ni comparaison avec des capteurs classiques, et la pluie modifie la propagation des vibrations dans le sol.",
+   "source": "Tech Xplore (étude Nature Communications)",
+   "theme": "Capteurs · Fibre optique et ouvrages",
+   "url": "https://techxplore.com/news/2026-12-fiber-optic-cables-ground-vibrations.html",
+   "autres": [],
+   "acces": "ouvert"
+  },
+  {
+   "id": "carnet-2026-12-10-03",
+   "titre": "Cellule pérovskite : deux couches organiques ultrafines captent mieux la lumière bleue",
+   "resume": "À Princeton, l'équipe d'Antoine Kahn ajoute du tétracène, qui scinde un photon bleu en deux excitons, et de la phtalocyanine de zinc qui transfère l'énergie vers la pérovskite. La collecte de charges augmente d'environ 45 % à 470 nm, mais ce n'est pas un rendement global de cellule, et les pérovskites restent moins durables que le silicium.",
+   "source": "Tech Xplore (étude Joule)",
+   "theme": "Énergie · Cellules solaires pérovskite",
+   "url": "https://techxplore.com/news/2026-12-ultrathin-layers-perovskite-solar-cell.html",
+   "autres": [],
+   "acces": "ouvert"
+  },
+  {
+   "id": "carnet-2026-12-10-04",
+   "titre": "Levures sauvages de jacarandas : de la boîte de Petri à une cuve de brasserie de 600 L",
+   "resume": "L'Université du Queensland isole trente espèces de levures sur des jacarandas, teste leur fermentation du moût, puis brasse une saison de 600 L avec une souche retenue. Les cuves de 1 000 L ont échoué, corrigées en petit volume par l'enzyme glucoamylase ; un seul lot à l'échelle brasserie est rapporté, et un auteur est lié à la brasserie partenaire.",
+   "source": "Phys.org (étude Journal of Proteome Research)",
+   "theme": "Vivant · Fermentation et brasserie",
+   "url": "https://phys.org/news/2026-12-wild-yeast-beer-small-batches.html",
+   "autres": [],
+   "acces": "ouvert"
+  },
+  {
+   "id": "carnet-2026-12-10-05",
+   "titre": "Accostage autonome de bateaux : commande adaptative testée sur un navire Saab de série",
+   "resume": "Purdue et Saab, dans un programme DARPA, modélisent chaque navire à partir d'essais de manœuvre, puis utilisent une commande adaptative qui compense vent, courant et moteur endommagé. Les essais sur un bateau de 5 m et un CB90 en baie de San Diego sont jugés fiables, mais aucune statistique de réussite n'est publiée et aucune revue n'est citée.",
+   "source": "Tech Xplore (Purdue)",
+   "theme": "Transport · Navires autonomes",
+   "url": "https://techxplore.com/news/2026-12-boats-dock-autonomously-unpredictable-algorithms.html",
+   "autres": [],
+   "acces": "ouvert"
+  },
+  {
+   "id": "carnet-2026-12-10-06",
+   "titre": "Propulseur à effet Hall à l'iode : le JPT150 de ThrustMe attend son premier vol",
+   "resume": "ThrustMe a qualifié au sol le JPT150, un propulseur à effet Hall à l'iode solide, moins rare que le xénon. Il fournit 7 à 12 mN pour 200 à 330 W, soit 85 à 90 % de l'efficacité d'un système au xénon ; aucune cathode durable pour l'iode n'existe et le premier vol est prévu en février.",
+   "source": "IEEE Spectrum",
+   "theme": "Spatial · Propulsion électrique à l'iode",
+   "url": "https://spectrum.ieee.org/iodine-hall-effect-thruster",
+   "autres": [],
+   "acces": "ouvert"
+  },
+  {
+   "id": "carnet-2026-12-10-v1",
+   "titre": "How Do Tandem Solar Cells Work?",
+   "resume": "La chaîne de Swift Solar, fabricant de cellules tandem, explique comment empiler deux absorbeurs capte une plus grande part du spectre solaire qu'une cellule simple jonction. À regarder avant l'article pérovskite du jour ; le point de vue est celui d'un industriel du secteur et le niveau reste introductif.",
+   "source": "Swift Solar",
+   "theme": "Énergie · Cellules tandem",
+   "url": "https://www.youtube.com/watch?v=VbFdPcFZViE",
+   "autres": [],
+   "acces": "ouvert"
+  },
+  {
+   "id": "carnet-2026-12-10-v2",
+   "titre": "Fiber Optic Sensors for Structural Health Monitoring",
+   "resume": "SMARTEC, fabricant suisse de capteurs, présente le principe de la mesure de déformation par fibre optique pour la surveillance des ouvrages. Elle complète l'article Stanford du jour avec des capteurs dédiés, noyés dans la structure, plutôt que des câbles de télécoms réutilisés ; la vidéo est commerciale et sa date n'est pas vérifiée.",
+   "source": "SMARTEC SA",
+   "theme": "Capteurs · Surveillance des structures",
+   "url": "https://www.youtube.com/watch?v=27JU7AXMkY0",
+   "autres": [],
+   "acces": "ouvert"
+  }
+ ]
+}

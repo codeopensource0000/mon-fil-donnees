@@ -1,0 +1,87 @@
+{
+ "liste": "carnet",
+ "date": "2026-12-04",
+ "numero": 18,
+ "articles": [
+  {
+   "id": "carnet-2026-12-04-01",
+   "titre": "Cathode monocristalline à 60 % de nickel : charger à 4,7 V au lieu de 4,3 V",
+   "resume": "À POSTECH, une équipe a suivi le retrait d'une cathode monocristalline à 60 % de nickel en portant la tension de charge de 4,3 à 4,7 V. L'énergie stockée gagne environ 17 % et la capacité reste à 88 % après 100 cycles (91 % à 4,3 V) ; à 5,0 V, les particules se fissurent.",
+   "source": "EurekAlert (POSTECH), étude J. Mater. Chem. A",
+   "theme": "Énergie · Cathodes de batterie",
+   "url": "https://www.eurekalert.org/news-releases/1154126",
+   "autres": [],
+   "acces": "ouvert"
+  },
+  {
+   "id": "carnet-2026-12-04-02",
+   "titre": "Pieux inclinés : une simulation prédit une meilleure efficacité de groupe sous vibration",
+   "resume": "À l'université de Saitama, un modèle éléments finis 3D d'un groupe de 3 × 3 pieux inclinés de 0, 5 ou 10° sous vibrations verticales montre que l'inclinaison réduit la raideur d'un pieu isolé mais augmente l'efficacité du groupe. Ce sont des prédictions sans essai comparable, limitées au sol sec et sans séisme.",
+   "source": "EurekAlert (Saitama University), étude Bulletin of Earthquake Engineering",
+   "theme": "Génie civil · Fondations sur pieux",
+   "url": "https://www.eurekalert.org/news-releases/1153945",
+   "autres": [],
+   "acces": "ouvert"
+  },
+  {
+   "id": "carnet-2026-12-04-03",
+   "titre": "Empreinte thermique en métal liquide : un dispositif d'authentification qui déjoue le clonage par IA",
+   "resume": "À KAIST, des particules de gallium et d'alliage de Field dans un polymère souple donnent une empreinte thermique, lue en infrarouge, qui change toutes les 16 secondes environ. Avec des leurres, la précision de sept modèles d'IA passe de 69,9 % à 38,7 % ; seuls 30 dispositifs ont été testés.",
+   "source": "EurekAlert (KAIST), étude Nature Communications",
+   "theme": "Cybersécurité · Authentification physique",
+   "url": "https://www.eurekalert.org/news-releases/1154364",
+   "autres": [],
+   "acces": "ouvert"
+  },
+  {
+   "id": "carnet-2026-12-04-04",
+   "titre": "Recyclage de l'acier et de l'aluminium : Coventry coordonne un programme avec six universités",
+   "resume": "L'université de Coventry coordonne des projets sur le réemploi de bandes d'acier sans refusion, la récupération de ferrailles pures sur véhicules hors d'usage et le tri piloté par jumeaux numériques. Les économies d'énergie citées (60 % pour l'acier, 85-90 % pour l'aluminium) sont des estimations, sans résultat de pilote.",
+   "source": "Robotics & Automation News",
+   "theme": "Mines et recyclage · Ferrailles d'acier et d'aluminium",
+   "url": "https://roboticsandautomationnews.com/2026/11/24/coventry-university-leads-6-million-research-into-recycled-metals-for-advanced-manufacturing/107584/",
+   "autres": [],
+   "acces": "ouvert"
+  },
+  {
+   "id": "carnet-2026-12-04-05",
+   "titre": "Trafic routier : distinguer voiture arrêtée et mobile affine une théorie de champ moyen",
+   "resume": "Des équipes des universités de Duisburg-Essen et de Cologne ont corrigé une théorie de champ moyen du modèle de trafic de Nagel et Schreckenberg en distinguant une voiture devant arrêtée ou mobile. Espacement et débit prédits rejoignent la simulation, mais aucune mesure de trafic réel n'est utilisée.",
+   "source": "EurekAlert (Sissa Medialab), étude J. Stat. Mech.",
+   "theme": "Transports · Modélisation du trafic routier",
+   "url": "https://www.eurekalert.org/news-releases/1153802",
+   "autres": [],
+   "acces": "ouvert"
+  },
+  {
+   "id": "carnet-2026-12-04-06",
+   "titre": "A220 : la FAA interdit le décollage en brouillard givrant sous 150 m de visibilité",
+   "resume": "Dès le 14 décembre 2026, la FAA interdit aux A220 (moteurs Pratt & Whitney PW1500G) de décoller en brouillard givrant sous 150 m, par analogie avec des pompages moteur d'A320neo à moteurs voisins. 228 appareils américains sont concernés ; aucun incident A220 n'est rapporté et le mécanisme n'est pas détaillé.",
+   "source": "AeroTime",
+   "theme": "Aéronautique · Givrage des moteurs",
+   "url": "https://www.aerotime.aero/articles/faa-airbus-a220-freezing-fog-takeoff-restriction/amp",
+   "autres": [],
+   "acces": "ouvert"
+  },
+  {
+   "id": "carnet-2026-12-04-v1",
+   "titre": "[ScienceLoop] Les batteries Lithium-ion, comment ça marche ? [1/3]",
+   "resume": "Le CEA explique le fonctionnement d'une pile classique avant d'aborder la batterie lithium-ion, en première partie d'une série de trois. Elle donne les bases pour situer la cathode évoquée aujourd'hui ; niveau introductif, date de mise en ligne non vérifiée.",
+   "source": "CEA",
+   "theme": "Énergie · Batteries lithium-ion",
+   "url": "https://www.youtube.com/watch?v=VQyooUrr5B8",
+   "autres": [],
+   "acces": "ouvert"
+  },
+  {
+   "id": "carnet-2026-12-04-v2",
+   "titre": "Transforming Zorba into High-Purity Aluminum Alloys | Advanced Sorting Explained",
+   "resume": "TOMRA, fabricant de machines de tri, décrit comment des ferrailles d'aluminium mélangées (« Zorba ») sont triées par alliage avant fusion directe. Le point de vue est celui d'un équipementier, et la description consultée ne donne pas de comparaison chiffrée.",
+   "source": "TOMRA",
+   "theme": "Mines et recyclage · Tri de ferrailles d'aluminium",
+   "url": "https://www.youtube.com/watch?v=m6vKqq4-ue8",
+   "autres": [],
+   "acces": "ouvert"
+  }
+ ]
+}

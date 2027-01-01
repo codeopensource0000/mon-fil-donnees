@@ -1,0 +1,187 @@
+{
+ "liste": "revue",
+ "date": "2026-10-09",
+ "numero": 10,
+ "articles": [
+  {
+   "id": "revue-2026-10-09-01",
+   "titre": "États-Unis : l'ouragan Isaias (catégorie 2) doit toucher terre entre l'Alabama et la Floride",
+   "resume": "Isaias, premier ouragan de la saison atlantique, atteint la catégorie 2 avec des vents d'environ 160 km/h ; l'état d'urgence est déclaré dans 25 comtés de Floride et 40 d'Alabama, avec des évacuations obligatoires à Okaloosa et Baldwin. Le Centre national des ouragans prévoit une onde de tempête de 1,5 à 2 mètres en Alabama et au Mississippi.",
+   "source": "ABC News",
+   "theme": "États-Unis · Ouragan",
+   "url": "https://abcnews.com/US/tropical-storm-isaias-forecast-make-landfall-hurricane-friday/story?id=137059483",
+   "autres": [
+    {
+     "source": "L'actualité",
+     "url": "https://lactualite.com/actualites/isaias-devient-le-premier-ouragan-de-la-saison-dans-latlantique"
+    },
+    {
+     "source": "Boursorama (dépêche)",
+     "url": "https://boursorama.com/bourse/actualites/l-ouragan-isaias-se-renforce-a-l-approche-des-cotes-americaines-bc2fc7cc58ad866de19d16a0f5af3603"
+    }
+   ],
+   "acces": "ouvert"
+  },
+  {
+   "id": "revue-2026-10-09-02",
+   "titre": "Mali : l'armée, appuyée par l'Africa Corps, reprend Kidal après le retrait du FLA",
+   "resume": "Les forces armées maliennes, soutenues par l'Africa Corps russe, sont entrées à Kidal, ville du nord perdue en avril face au Front de libération de l'Azawad (FLA) et au JNIM, sans combat selon l'AFP. Le FLA présente son départ comme un repli temporaire destiné à protéger les civils restants face aux frappes aériennes.",
+   "source": "France 24 (AFP)",
+   "theme": "Mali · Conflit",
+   "url": "https://www.france24.com/fr/info-en-continu/20261006-mali-l-arm%C3%A9e-reprend-la-ville-strat%C3%A9gique-de-kidal-d%C3%A9sert%C3%A9e-par-les-rebelles",
+   "autres": [
+    {
+     "source": "Jeune Afrique",
+     "url": "https://www.jeuneafrique.com/1849497/politique/mali-larmee-a-repris-kidal-le-fla-a-quitte-la-ville/"
+    },
+    {
+     "source": "Bénin Web TV",
+     "url": "https://beninwebtv.com/en/mali-army-retakes-kidal-after-fla-withdrawal/"
+    },
+    {
+     "source": "Guinee360",
+     "url": "https://www.guinee360.com/06/10/2026/mali-larmee-reprend-le-controle-de-kidal-le-fla-annonce-un-repli-strategique"
+    }
+   ],
+   "acces": "ouvert"
+  },
+  {
+   "id": "revue-2026-10-09-03",
+   "titre": "Pakistan : la marche du PTI pour la libération d'Imran Khan atteint Peshawar au cinquième jour",
+   "resume": "Le convoi du chef de province Sohail Afridi est entré jeudi soir à Peshawar, cinq jours après son départ le 4 octobre ; il doit gagner Swabi vers le 11 ou 12 octobre pour annoncer la suite. Le PTI réclame la libération d'Imran Khan, détenu depuis 2023 ; le ministre de l'Intérieur affirme qu'Islamabad ne sera pas ouverte aux manifestants.",
+   "source": "The Nation",
+   "theme": "Pakistan · Politique",
+   "url": "https://www.nation.com.pk/09-Oct-2026/kp-cm-led-pti-s-long-march-reaches-peshawar",
+   "autres": [
+    {
+     "source": "Aaj Tak",
+     "url": "https://www.aajtak.in/world/story/pakistan-imran-khan-release-pti-long-march-peshawar-sohail-afridi-ntc-dskc-2665234-2026-10-09"
+    },
+    {
+     "source": "Geo News",
+     "url": "https://www.geo.tv/latest/684992-pti-begins-islamabad-long-march-after-talks-breakdown"
+    },
+    {
+     "source": "Dawn (via Asia News Network)",
+     "url": "https://asianews.network/?p=306272"
+    }
+   ],
+   "acces": "ouvert"
+  },
+  {
+   "id": "revue-2026-10-09-04",
+   "titre": "Union africaine : lancement à Maurice de l'Africa Credit Rating Agency, agence de notation",
+   "resume": "L'Union africaine a lancé le 7 octobre l'AfCRA, basée à Maurice, qu'elle présente comme un complément aux agences mondiales ; 23 économies africaines n'ont pas de note des trois grandes agences. Les États ne peuvent pas détenir de parts, et aucune première notation ni liste d'actionnaires n'a été annoncée.",
+   "source": "APRM / Union africaine",
+   "theme": "Afrique · Maurice · Finance",
+   "url": "https://aprm.au.int/en/events/2026-10-07/official-launch-africa-credit-rating-agency-afcra",
+   "autres": [
+    {
+     "source": "Newsmoris",
+     "url": "https://newsmoris.com/mauritius-becomes-operational-home-for-africa-credit-rating-agency/"
+    },
+    {
+     "source": "Modern Ghana",
+     "url": "https://www.modernghana.com/news/1534218/african-union-to-launch-continents-first-credit.html"
+    },
+    {
+     "source": "CNBC Africa",
+     "url": "https://www.cnbcafrica.com/2026/african-union-to-launch-continents-first-credit-rating-agency"
+    }
+   ],
+   "acces": "a_verifier"
+  },
+  {
+   "id": "revue-2026-10-09-05",
+   "titre": "Mexique : Jalisco annonce six mois d'eau réduite à Guadalajara après une contamination",
+   "resume": "Le gouverneur Pablo Lemus annonce l'arrêt du barrage de Las Pintas et de l'ancien système venant de Chapala, soit environ 2,5 m³/s retirés du réseau pendant environ six mois. Des coupures par rotation sont attendues durant les travaux ; un nouvel aqueduc est prévu en deux ans.",
+   "source": "Mexico News Daily",
+   "theme": "Amériques · Mexique · Eau",
+   "url": "https://mexiconewsdaily.com/news/jalisco-governor-announces-water-rationing-plan-guadalajara-contamination-crisis/",
+   "autres": [
+    {
+     "source": "Expansión",
+     "url": "https://politica.expansion.mx/estados/2026/10/07/guadalajara-tendra-menos-agua-por-seis-meses-crisis"
+    },
+    {
+     "source": "Yahoo Noticias",
+     "url": "https://es-us.noticias.yahoo.com/crisis-agua-jalisco-anuncian-cortes-011625206.html"
+    },
+    {
+     "source": "N+",
+     "url": "https://www.nmas.com.mx/jalisco/sociedad/planta-potabilizadora-miravalle-dejara-de-operar-6-meses-por-contaminacion-del-agua/"
+    }
+   ],
+   "acces": "ouvert"
+  },
+  {
+   "id": "revue-2026-10-09-06",
+   "titre": "Inde : la banque centrale relève son taux à 5,50 %, première hausse depuis février 2023",
+   "resume": "Le comité de politique monétaire de la Reserve Bank of India a relevé à l'unanimité son taux de 25 points de base, à 5,50 %, et adopté un resserrement graduel ; elle prévoit 5,2 % d'inflation et 7,1 % de croissance en 2026-2027. Elle cite les prix, le pétrole et la faiblesse de la roupie.",
+   "source": "Business Today",
+   "theme": "Asie-Pacifique · Inde · Économie",
+   "url": "https://www.businesstoday.in/personal-finance/story/rbi-hikes-repo-rate-by-25-bps-how-will-loans-emis-deposits-sips-investments-be-impacted-560001-2026-10-07",
+   "autres": [
+    {
+     "source": "Sharesansar",
+     "url": "https://www.sharesansar.com/newsdetail/rbi-raises-repo-rate-to-550-as-inflation-risks-mount-2026-10-07"
+    },
+    {
+     "source": "Swarajya",
+     "url": "https://swarajyamag.com/economy/rbi-raises-repo-rate-to-55-per-cent-projects-fy27-growth-at-71-per-cent-and-inflation-at-52-per-cent"
+    },
+    {
+     "source": "Outlook Money",
+     "url": "https://www.outlookmoney.com/banking/rbi-mpc-october-2026-key-things-to-know-ahead-of-policy-decision"
+    }
+   ],
+   "acces": "ouvert"
+  },
+  {
+   "id": "revue-2026-10-09-07",
+   "titre": "Parlement européen : résolution sur les réseaux des Frères musulmans adoptée (381 voix contre 167)",
+   "resume": "Le Parlement européen a adopté le 8 octobre, par 381 voix contre 167 et 15 abstentions, un texte du PPE appelant à une stratégie commune contre les réseaux des Frères musulmans et à l'examen de leurs financements. La résolution n'a pas d'effet juridique : un classement terroriste relève du Conseil de l'UE.",
+   "source": "The National",
+   "theme": "Europe · UE · Politique",
+   "url": "https://www.thenationalnews.com/news/mena/2026/10/08/eu-parliament-calls-for-muslim-brotherhood-terror-listings/",
+   "autres": [
+    {
+     "source": "Hespress",
+     "url": "https://en.hespress.com/146950-european-parliament-backs-call-for-eu-wide-strategy-on-muslim-brotherhood-networks.html"
+    },
+    {
+     "source": "Al Arabiya",
+     "url": "https://english.alarabiya.net/News/world/2026/10/08/european-parliament-calls-for-joint-eu-strategy-to-counter-muslim-brotherhood-infiltratio"
+    },
+    {
+     "source": "Democrata",
+     "url": "https://www.democrata.es/en/international/the-eurochamber-proposes-to-evaluate-including-muslim-brotherhood-in-the-eu-terrorist-list/"
+    }
+   ],
+   "acces": "ouvert"
+  },
+  {
+   "id": "revue-2026-10-09-08",
+   "titre": "Turquie : le maire d'Izmir rejoint l'AKP d'Erdoğan, des manifestations ont lieu dans la ville",
+   "resume": "Cemil Tugay, maire d'Izmir, ville dirigée par le CHP depuis plus de vingt ans, a rejoint l'AKP le 7 octobre à Ankara ; plus de 1 000 personnes ont manifesté selon les médias. Il avait quitté le CHP en juin et invoque, selon la presse turque, une meilleure coordination avec l'État.",
+   "source": "France 24 (AFP)",
+   "theme": "Moyen-Orient · Turquie · Politique",
+   "url": "https://www.france24.com/en/live-news/20261007-mayor-of-opposition-stronghold-izmir-defects-to-erdogan-party",
+   "autres": [
+    {
+     "source": "Turkish Minute",
+     "url": "https://www.turkishminute.com/2026/10/08/protests-erupt-in-izmir-after-mayor-defects-to-erdogans-ruling-party/"
+    },
+    {
+     "source": "L'Orient Today",
+     "url": "https://today.lorientlejour.com/article/1550002/mayor-of-opposition-stronghold-izmir-defects-to-erdogan-party.html"
+    },
+    {
+     "source": "Bianet",
+     "url": "https://bianet.org/haber/izmir-akpli-tugaya-karsi-ayakta-324209"
+    }
+   ],
+   "acces": "ouvert"
+  }
+ ]
+}

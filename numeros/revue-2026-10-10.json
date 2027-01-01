@@ -1,0 +1,183 @@
+{
+ "liste": "revue",
+ "date": "2026-10-10",
+ "numero": 11,
+ "articles": [
+  {
+   "id": "revue-2026-10-10-01",
+   "titre": "Panama : un séisme de magnitude 7,6 frappe le centre du pays, l'alerte au tsunami est levée",
+   "resume": "Un séisme de magnitude 7,6 selon l'USGS, à 12 km de profondeur, a touché le centre-sud du Panama le 9 octobre ; les autorités signalent des dégâts à Veraguas, Herrera et Los Santos et des blessés légers, sans décès confirmé. Le Centre d'alerte aux tsunamis du Pacifique a mis fin à l'alerte à 19 h 40 UTC.",
+   "source": "Euronews",
+   "theme": "Panama · Catastrophe",
+   "url": "https://www.euronews.com/2026/10/09/tsunami-threat-after-76-magnitude-earthquake-strikes-panama-usgs-says",
+   "autres": [
+    {
+     "source": "France 24",
+     "url": "https://www.france24.com/en/americas/20261009-powerful-7-6-magnitude-quake-shakes-panama-triggering-tsunami-warning"
+    },
+    {
+     "source": "CP24",
+     "url": "https://www.cp24.com/news/world/2026/10/09/massive-76-magnitude-earthquake-strikes-panama-tsunami-threat-issued/"
+    },
+    {
+     "source": "The News International",
+     "url": "https://www.thenews.com.pk/amp/1419354-panama-earthquake-76-magnitude-quake-sparks-tsunami-alerts-across-central-america"
+    }
+   ],
+   "acces": "ouvert"
+  },
+  {
+   "id": "revue-2026-10-10-02",
+   "titre": "Éthiopie : des troupes érythréennes signalées au Tigré, Addis-Abeba demande leur retrait",
+   "resume": "Des habitants d'Adigrat rapportent la présence de soldats érythréens au Tigré ; une source de sécurité étrangère en évalue le nombre à 5 000–8 000 et l'Érythrée ne dément pas le franchissement de la frontière. Les forces fédérales contrôlent Mekele depuis début octobre, après le retrait du TPLF.",
+   "source": "The National",
+   "theme": "Éthiopie · Conflit",
+   "url": "https://www.thenationalnews.com/news/mena/2026/10/08/ethiopia-and-eritrea-edge-closer-to-direct-conflict-as-troops-enter-tigray/",
+   "autres": [
+    {
+     "source": "Al Jazeera",
+     "url": "https://www.aljazeera.com/news/2026/10/7/witnesses-spot-eritrean-troops-inside-northern-ethiopia-as-tensions-flare"
+    },
+    {
+     "source": "Le360 Afrique",
+     "url": "https://afrique.le360.ma/politique/ethiopie-des-troupes-erythreennes-se-deploient-dans-le-nord-du-tigre_GBJJDF44TBEJ7GCZBVE3D5UG6A/"
+    },
+    {
+     "source": "Bangkok Post",
+     "url": "https://www.bangkokpost.com/world/3334374/eritrea-and-ethiopia-trade-barbs-as-tigray-rebels-retreat"
+    }
+   ],
+   "acces": "ouvert"
+  },
+  {
+   "id": "revue-2026-10-10-03",
+   "titre": "Ukraine : une frappe russe sur deux bus à Kramatorsk fait au moins 30 morts selon les autorités",
+   "resume": "Une bombe planante russe a touché le 8 octobre deux bus et un immeuble à Kramatorsk (Donetsk) ; le parquet régional ukrainien fait état d'au moins 30 morts, et les transports publics sont suspendus à Kramatorsk et Sloviansk. Moscou n'avait pas réagi dans l'immédiat, selon les dépêches consultées.",
+   "source": "Al Jazeera",
+   "theme": "Ukraine · Conflit",
+   "url": "https://www.aljazeera.com/news/2026/10/8/russia-attack-in-ukraines-kramatorsk-kills-12",
+   "autres": [
+    {
+     "source": "Kyiv Post",
+     "url": "https://www.kyivpost.com/post/86445"
+    },
+    {
+     "source": "Meduza",
+     "url": "https://meduza.io/en/feature/2026/10/08/russia-s-strike-on-ukraine-s-kramatorsk-killed-33-people-aboard-two-passenger-buses-photos-from-the-aftermath"
+    },
+    {
+     "source": "ARA",
+     "url": "https://en.ara.cat/international/at-least-33-dead-in-russian-bombing-against-two-buses-in-kramatorsk_1_5873310.html"
+    }
+   ],
+   "acces": "ouvert"
+  },
+  {
+   "id": "revue-2026-10-10-04",
+   "titre": "Cameroun : 66 personnes condamnées à Yaoundé pour la crise postélectorale de 2025",
+   "resume": "Le tribunal militaire de Yaoundé a condamné le 8 octobre 66 personnes à des peines de six mois avec sursis à quinze mois de prison ferme, notamment pour propagation de fausses nouvelles, rébellion et attroupement, près d'un an après la présidentielle du 12 octobre 2025. La défense annonce des recours et suit encore environ une centaine de personnes.",
+   "source": "Bénin Web TV",
+   "theme": "Afrique · Cameroun · Justice",
+   "url": "https://beninwebtv.com/cameroun-66-detenus-crise-postelectorale-condamnes-yaounde/",
+   "autres": [
+    {
+     "source": "Le Bled Parle",
+     "url": "https://www.lebledparle.com/crise-postelectorale-au-cameroun-un-an-apres-66-condamnations-prononcees-par-le-tribunal-militaire/"
+    },
+    {
+     "source": "Cameroun Actuel",
+     "url": "https://camerounactuel.com/crise-postelectorale-au-cameroun-66-condamnes-apres-pres-dun-an-de-detention-dautres-toujours-en-attente-de-jugement/"
+    }
+   ],
+   "acces": "ouvert"
+  },
+  {
+   "id": "revue-2026-10-10-05",
+   "titre": "Québec : le Parti québécois remporte les élections avec 59 sièges sur 127, sans majorité",
+   "resume": "Le Parti québécois a obtenu 59 des 127 sièges avec 28 % des voix le 5 octobre, soit cinq de moins que la majorité ; les libéraux en comptent 40, les conservateurs 19, Québec solidaire 9 et la CAQ aucun. Paul St-Pierre Plamondon deviendra premier ministre d'un gouvernement minoritaire, et son parti affiche l'ambition d'un référendum sur l'indépendance.",
+   "source": "CBC News",
+   "theme": "Amériques · Québec · Élection",
+   "url": "https://www.cbc.ca/news/canada/montreal/livestory/quebec-election-2026-results-9.7369473",
+   "autres": [
+    {
+     "source": "CBC News",
+     "url": "https://www.cbc.ca/news/canada/montreal/livestory/quebec-election-2026-results-9.7369473"
+    },
+    {
+     "source": "Noovo Info",
+     "url": "https://www.noovo.info/nouvelles/politique/elections-quebec/article/le-pq-formera-un-gouvernement-minoritaire-5-points-a-retenir-des-elections/"
+    }
+   ],
+   "acces": "ouvert"
+  },
+  {
+   "id": "revue-2026-10-10-06",
+   "titre": "Birmanie : Washington ouvre des discussions directes avec le gouvernement installé par l'armée",
+   "resume": "Selon Reuters, l'administration Trump a ouvert des discussions directes avec les autorités birmanes, dont des entretiens avec Min Aung Hlaing les 15 et 16 septembre ; elles portent d'abord sur les centres d'escroquerie et la libération d'un Américain détenu. Min Aung Hlaing reste sous sanctions américaines, et le département d'État affirme qu'on ne résout pas un problème en l'ignorant.",
+   "source": "The Japan Times",
+   "theme": "Asie-Pacifique · Birmanie · Diplomatie",
+   "url": "https://japantimes.co.jp/news/2026/10/08/asia-pacific/politics/us-myanmar-open-talks",
+   "autres": [
+    {
+     "source": "Times of Israel",
+     "url": "https://www.timesofisrael.com/us-opens-direct-talks-with-myanmar-reversing-years-of-isolation-amid-deadly-civil-war/"
+    },
+    {
+     "source": "AsiaOne",
+     "url": "https://www.asiaone.com/world/us-opens-direct-talks-myanmars-generals-reversing-years-isolation"
+    },
+    {
+     "source": "Aaj English TV",
+     "url": "https://english.aaj.tv/news/330475711/trump-administration-opens-direct-talks-with-myanmars-military-government"
+    }
+   ],
+   "acces": "ouvert"
+  },
+  {
+   "id": "revue-2026-10-10-07",
+   "titre": "Belgique : manifestation nationale à Bruxelles contre les économies, heurts avec la police",
+   "resume": "Selon la police, 30 000 personnes ont défilé le 9 octobre à l'appel de la FGTB et de la CSC contre les économies du gouvernement, avec plus de 100 vols annulés ; des jeunes masqués ont affronté la police, qui a employé gaz lacrymogène et canon à eau. La coalition doit s'accorder sur le budget d'ici le 13 octobre.",
+   "source": "Euronews",
+   "theme": "Europe · Belgique · Social",
+   "url": "https://www.euronews.com/2026/10/09/police-and-protesters-clash-in-brussels-as-anti-austerity-rally-disrupts-city",
+   "autres": [
+    {
+     "source": "The Washington Post",
+     "url": "https://www.washingtonpost.com/world/2026/10/09/belgium-protests-police-clash/a6bc5de4-c3d0-11f1-8170-681419af1cc9_story.html"
+    },
+    {
+     "source": "CNN",
+     "url": "https://edition.cnn.com/2026/10/09/world/video/brussels-union-members-students-clash-with-police"
+    },
+    {
+     "source": "Paris Match Belgique",
+     "url": "https://www.parismatch.be/actualites/societe/2026/10/08/manifestation-nationale-de-ce-vendredi-9-et-greve-du-lundi-12-octobre-voici-les-perturbations-prevues-UYOXOP5T35FNHJWH26HMKJXTMQ/"
+    }
+   ],
+   "acces": "ouvert"
+  },
+  {
+   "id": "revue-2026-10-10-08",
+   "titre": "Pacte de défense de La Mecque : Riyad, Ankara et Islamabad nomment un secrétaire général",
+   "resume": "Les trois pays ont désigné le 5 octobre l'ancien lieutenant-général pakistanais Nauman Mahmood premier secrétaire général du pacte de défense signé le 7 août 2026, avec un secrétariat à Riyad, selon Dawn. Foreign Policy affirme que le pacte a été activé dans le contexte de l'offensive saoudienne contre les Houthis au Yémen.",
+   "source": "Dawn",
+   "theme": "Moyen-Orient · Arabie saoudite · Défense",
+   "url": "https://dawn.com/news/2035540",
+   "autres": [
+    {
+     "source": "Dawn",
+     "url": "https://dawn.com/news/2035540"
+    },
+    {
+     "source": "The Jerusalem Post",
+     "url": "https://www.jpost.com/middle-east/article-910771"
+    },
+    {
+     "source": "Al Jazeera",
+     "url": "https://www.aljazeera.com/news/2026/8/31/pakistan-saudi-arabia-turkiye-meet-whats-next-for-their-defence-pact"
+    }
+   ],
+   "acces": "ouvert"
+  }
+ ]
+}

@@ -1,0 +1,167 @@
+{
+ "liste": "revue",
+ "date": "2026-12-25",
+ "numero": 43,
+ "articles": [
+  {
+   "id": "revue-2026-12-25-01",
+   "titre": "Libye : Saddam Haftar nommé chef de l'armée par la Chambre des représentants, le Haut Conseil refuse",
+   "resume": "La Chambre des représentants, basée à Benghazi, a approuvé le 21 décembre la nomination de Saddam Haftar, fils de Khalifa Haftar, au poste de commandant en chef de l'Armée nationale libyenne. Le Haut Conseil d'État, basé à Tripoli, a rejeté cette décision « unilatérale », affirmant qu'elle aggrave les divisions, et demande une réaction de l'ONU.",
+   "source": "The Star (Reuters)",
+   "theme": "Libye · Institutions",
+   "url": "https://www.thestar.com.my/news/world/2026/12/22/libya039s-tripoli-parliament-rejects-rival-chamber039s-appointment-of-army-chief",
+   "autres": [
+    {
+     "source": "Arab News",
+     "url": "https://www.arabnews.com/middle-east/libyas-tripoli-parliament-rejects-rival-chambers-appointment-of-army-chief-3017457"
+    },
+    {
+     "source": "Middle East Monitor",
+     "url": "https://middleeastmonitor.com/20261223-libyas-high-council-of-state-rejects-saddam-haftars-appointment-as-army-commander"
+    },
+    {
+     "source": "APA News",
+     "url": "https://fr.apanews.net/security/libye-le-haut-conseil-detat-rejette-la-nomination-de-saddam-haftar-a-la-tete-de-larmee/"
+    }
+   ],
+   "acces": "ouvert"
+  },
+  {
+   "id": "revue-2026-12-25-02",
+   "titre": "Ukraine et Russie : une trêve de 48 heures pour Noël est entrée en vigueur",
+   "resume": "Selon l'agence turque Anadolu, la trêve a débuté à 21 h 01 GMT le 23 décembre et court jusqu'à 21 h 01 GMT le 25 décembre. Deux autres pauses sont prévues pour le Nouvel An et le Noël orthodoxe ; Volodymyr Zelensky affirme que l'Ukraine répondra à toute violation et propose de prolonger la trêve au-delà du 8 janvier.",
+   "source": "Anadolu",
+   "theme": "Ukraine · Russie · Trêve",
+   "url": "https://aa.com.tr/en/russia-ukraine-war/christmas-ceasefire-between-russia-ukraine-goes-into-effect/4169217",
+   "autres": [
+    {
+     "source": "Al Jazeera",
+     "url": "https://www.aljazeera.com/news/2026/12/14/russia-agrees-additional-holiday-pause-in-hostilities-against-ukraine"
+    },
+    {
+     "source": "Kyiv Independent",
+     "url": "https://kyivindependent.com/russia-confirms-ceasefire-for-christmas-new-year-holidays/"
+    }
+   ],
+   "acces": "ouvert"
+  },
+  {
+   "id": "revue-2026-12-25-03",
+   "titre": "Territoires palestiniens : l'ONU demande 4,6 milliards de dollars d'aide pour 2027",
+   "resume": "L'ONU et ses partenaires ont lancé le 22 décembre un appel de 4,6 milliards de dollars pour 2027 à Gaza et en Cisjordanie, soit plus de 10 % de plus qu'en 2026 ; l'OCHA cible 3 millions de personnes. L'ONU indique que l'appel de 2026 n'a reçu que 37 % des fonds demandés.",
+   "source": "Al Jazeera",
+   "theme": "Territoires palestiniens · Humanitaire",
+   "url": "https://aljazeera.com/news/2026/12/22/un-raises-palestinian-aid-appeal-as-israeli-barriers-hike-costs",
+   "autres": [
+    {
+     "source": "WAM",
+     "url": "https://www.wam.ae/en/article/17l88os-appeals-for-46-billion-assist-million-palestinians"
+    },
+    {
+     "source": "OCHA (ONU)",
+     "url": "https://www.ochaopt.org/content/un-and-humanitarian-partners-appeal-us46-billion-assist-3-million-people-across-occupied-palestinian-territory"
+    }
+   ],
+   "acces": "ouvert"
+  },
+  {
+   "id": "revue-2026-12-25-04",
+   "titre": "RD Congo : le chef de l'OMS visite le Nord-Kivu, où les cas d'Ebola ont doublé à Mabalako",
+   "resume": "Tedros Adhanom Ghebreyesus, directeur général de l'OMS, s'est rendu le 20 décembre à Beni et Mabalako, où les cas d'Ebola ont doublé et les décès triplé depuis deux attaques des ADF le mois dernier, selon lui. Ces attaques ont déplacé environ 34 000 personnes, dont cinq malades confirmés, ce qui entrave le suivi des contacts.",
+   "source": "AP (via CP24)",
+   "theme": "Afrique · RD Congo · Santé publique",
+   "url": "https://www.cp24.com/news/world/2026/12/20/who-chief-visits-ebola-epicentre-in-eastern-congo-as-fighting-disrupts-efforts-to-contain-ebola/",
+   "autres": [
+    {
+     "source": "Al Jazeera",
+     "url": "https://www.aljazeera.com/news/2026/12/18/who-chief-urges-end-to-conflict-complicating-congos-bid-to-beat-ebola"
+    },
+    {
+     "source": "ECDC",
+     "url": "https://www.ecdc.europa.eu/en/public-health-events/2026-eip-00026/2026-12-17"
+    }
+   ],
+   "acces": "ouvert"
+  },
+  {
+   "id": "revue-2026-12-25-05",
+   "titre": "Pérou : un glissement de terrain à San Gabán, dans la région de Puno, fait au moins 23 morts",
+   "resume": "Un glissement de terrain sur une route de San Gabán a fait au moins 23 morts et une centaine de blessés, selon le ministre péruvien du Développement agraire, Marco Vinelli Ruiz ; les recherches se poursuivent. Les autorités relient les pluies à El Niño et un état d'urgence national a été déclaré.",
+   "source": "Al Jazeera",
+   "theme": "Amériques · Pérou · Catastrophe",
+   "url": "https://aljazeera.com/news/2026/12/22/at-least-23-killed-after-a-landslide-in-peru-sweeps-vehicles-into-a-river",
+   "autres": [
+    {
+     "source": "Ahram Online",
+     "url": "https://english.ahram.org.eg/News/586531.aspx"
+    },
+    {
+     "source": "South China Morning Post",
+     "url": "https://scmp.com/news/world/americas/article/3379043/least-23-killed-new-el-nino-fuelled-landslide-peru"
+    },
+    {
+     "source": "The New Times",
+     "url": "https://www.newtimes.co.rw/article/41430/news/international/at-least-31-killed-100-injured-in-peru-mudslide/amp"
+    }
+   ],
+   "acces": "ouvert"
+  },
+  {
+   "id": "revue-2026-12-25-06",
+   "titre": "Bangladesh : l'ex-Première ministre Sheikh Hasina annonce son retour entre le 25 et le 27 décembre",
+   "resume": "Sheikh Hasina, condamnée à mort par contumace par le tribunal pénal international du Bangladesh et réfugiée en Inde depuis août 2024, dit qu'elle rentrera l'un des 25, 26 ou 27 décembre. Dhaka réclame son extradition, que l'Inde n'a pas accordée ; son parti, la Ligue Awami, est interdit.",
+   "source": "Anadolu",
+   "theme": "Asie-Pacifique · Bangladesh · Politique",
+   "url": "https://aa.com.tr/en/asia-pacific/bangladesh-s-ousted-premier-sheikh-hasina-vows-to-return-between-dec-25-and-27/4166757",
+   "autres": [
+    {
+     "source": "Deccan Herald",
+     "url": "https://deccanherald.com/world/asia/will-return-to-bangladesh-any-day-from-december-25-to-27-sheikh-hasina-announces-homecoming-4263172"
+    },
+    {
+     "source": "Dawn",
+     "url": "https://www.dawn.com/news/2053283/bangladesh-ex-pm-hasina-to-return-home-saturday-via-land-aide"
+    }
+   ],
+   "acces": "ouvert"
+  },
+  {
+   "id": "revue-2026-12-25-07",
+   "titre": "France : l'élection présidentielle de 2027 est avancée aux 11 et 25 avril",
+   "resume": "L'Élysée a annoncé le 23 décembre, après une nouvelle consultation des partis, que le premier tour aurait lieu le 11 avril 2027 et le second le 25 avril, au lieu des 18 avril et 2 mai. Jean-Luc Mélenchon s'oppose au changement, Bruno Retailleau l'a accueilli favorablement.",
+   "source": "Euronews",
+   "theme": "Europe · France · Élections",
+   "url": "https://fr.euronews.com/2026/12/23/les-dates-de-la-presidentielle-francaise-avancees-aux-11-et-25-avril-2027",
+   "autres": [
+    {
+     "source": "Le360",
+     "url": "https://fr.le360.ma/monde/qui-succedera-a-emmanuel-macron-lelection-presidentielle-en-france-avancee-aux-11-et-25-avril_T3QGCXH3H5BI3DBBET5453MP64/"
+    },
+    {
+     "source": "Paris Match Belgique",
+     "url": "https://www.parismatch.be/actualites/monde/2026/12/23/lelection-presidentielle-en-france-naura-pas-lieu-aux-dates-prevues-voici-les-changements-annonces-33MTVJYLZFCSNGGZT5AB3FYUYA/"
+    }
+   ],
+   "acces": "ouvert"
+  },
+  {
+   "id": "revue-2026-12-25-08",
+   "titre": "Liban : des partisans du Hezbollah bloquent des routes à Beyrouth, un sapin de Noël est incendié",
+   "resume": "Le 23 décembre, un grand sapin de Noël de la place des Martyrs a été incendié à Beyrouth, alors que des partisans du Hezbollah bloquaient des routes, dont l'accès à l'aéroport, dans une protestation de plus de trois semaines contre la politique de désarmement du gouvernement. Le Premier ministre Nawaf Salam a ordonné une réponse plus ferme.",
+   "source": "AP (via PBS)",
+   "theme": "Moyen-Orient · Liban · Manifestations",
+   "url": "https://pbs.org/newshour/world/a-beirut-christmas-tree-was-torched-as-hezbollah-supporters-block-roads",
+   "autres": [
+    {
+     "source": "Times of Israel",
+     "url": "https://www.timesofisrael.com/liveblog_entry/large-christmas-tree-in-central-beirut-goes-up-in-flames/"
+    },
+    {
+     "source": "Al-Quds",
+     "url": "https://alquds.com/en/posts/531634-burning-of-the-christmas-tree-in-martyrs-square-in-beirut-sparks-widespread"
+    }
+   ],
+   "acces": "ouvert"
+  }
+ ]
+}

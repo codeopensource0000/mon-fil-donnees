@@ -1,0 +1,163 @@
+{
+ "liste": "revue",
+ "date": "2026-10-18",
+ "numero": 19,
+ "articles": [
+  {
+   "id": "revue-2026-10-18-01",
+   "titre": "France : 1 200 interpellations et 150 policiers blessés lors des manifestations contre la vie chère",
+   "resume": "Le Premier ministre Sébastien Lecornu a fait état samedi soir de 1 200 interpellations et de 150 policiers et gendarmes blessés, avec des heurts à Paris, Lyon et Marseille. Le mouvement, parti de mobilisations lycéennes, s'est élargi aux syndicats ; ces bilans sont provisoires.",
+   "source": "CBC News",
+   "theme": "France · Social",
+   "url": "https://www.cbc.ca/news/world/livestory/france-protests-9.7385148",
+   "autres": [
+    {
+     "source": "L'Avenir",
+     "url": "https://www.lavenir.net/actu/monde/2026/10/18/manifestations-du-samedi-17-octobre-en-france-un-bilan-de-1200-interpellations-150-policiers-et-gendarmes-blesses-2-QDDEGBZDYFANBM72N7QSK43CAU/"
+    },
+    {
+     "source": "Hespress",
+     "url": "https://fr.hespress.com/492873-violences-en-france-1-200-interpellations-150-policiers-et-gendarmes-blesses.html"
+    },
+    {
+     "source": "Al Jazeera",
+     "url": "https://www.aljazeera.com/news/2026/10/17/cost-of-living-protests-hit-belgium-italy-portugal-and-france"
+    }
+   ],
+   "acces": "ouvert"
+  },
+  {
+   "id": "revue-2026-10-18-02",
+   "titre": "Russie : Donald Trump suspend par dérogation les principales mesures de la loi Graham",
+   "resume": "Selon CNBC et Radio Free Europe, une dérogation d'intérêt national signée le 16 octobre suspend les droits de douane supplémentaires de 500 % sur les produits russes et de 100 % sur les acheteurs d'énergie russe prévus par la loi, sans date d'expiration. Volodymyr Zelensky juge la décision « mauvaise » et des élus des deux partis américains la critiquent.",
+   "source": "CNBC",
+   "theme": "États-Unis · Sanctions russes",
+   "url": "https://www.cnbc.com/2026/10/17/trump-waives-russia-related-sanctions-tariffs-before-they-take-effect-.html",
+   "autres": [
+    {
+     "source": "Radio Free Europe/Radio Liberty",
+     "url": "https://www.rferl.org/a/trump-waives-graham-act-sanctions-on-russia/33878335.html"
+    },
+    {
+     "source": "Business Standard",
+     "url": "https://www.business-standard.com/world-news/trump-waives-russia-energy-tariffs-and-sanctions-under-graham-law-126101700093_1.html"
+    },
+    {
+     "source": "Iran International",
+     "url": "https://www.iranintl.com/en/202610174852"
+    }
+   ],
+   "acces": "ouvert"
+  },
+  {
+   "id": "revue-2026-10-18-03",
+   "titre": "Afrique du Sud : au moins 43 morts d'attaques politiques présumées en 2026 avant les locales",
+   "resume": "Selon la Global Initiative Against Transnational Organized Crime, au moins 43 personnes ont été tuées en 2026 dans des attaques politiques présumées, dont 13 de l'ANC ; quatre jeunes de l'ANC ont été tués le 14 octobre près de Johannesburg. Les élections locales ont lieu le 4 novembre, des analystes évoquant la lutte pour les postes de conseillers.",
+   "source": "Malay Mail (AFP)",
+   "theme": "Afrique du Sud · Violence politique",
+   "url": "https://www.malaymail.com/amp/news/world/2026/10/16/ballots-and-bullets-political-killings-surge-ahead-of-south-africas-local-elections/239235",
+   "autres": [
+    {
+     "source": "Taipei Times",
+     "url": "https://www.taipeitimes.com/News/world/archives/2026/10/16/2003866075"
+    },
+    {
+     "source": "Le360 Afrique",
+     "url": "https://afrique.le360.ma/politique/afrique-du-sud-43-assassinats-politiques-avant-les-elections_P6DE4YHMX5EH3B6P77S4BDZGGI/"
+    }
+   ],
+   "acces": "ouvert"
+  },
+  {
+   "id": "revue-2026-10-18-04",
+   "titre": "Kenya : le PIB progresse de 5,1 % au deuxième trimestre 2026 malgré la hausse du pétrole",
+   "resume": "Selon les données publiées le 16 octobre et rapportées par Capital FM, la croissance atteint 5,1 % contre 4,9 % un an plus tôt, portée par l'électricité, l'hôtellerie-restauration et les communications. L'agriculture ralentit à 3,5 %, alors que le baril de brut a coûté en moyenne 104,45 dollars sur la période.",
+   "source": "Capital FM",
+   "theme": "Afrique · Kenya · Économie",
+   "url": "https://capitalfm.africa/kenyas-economy-grows-5-1pc-in-q2-despite-higher-oil-prices/",
+   "autres": [
+    {
+     "source": "Trading Economics",
+     "url": "https://tradingeconomics.com/kenya/gdp-growth-annual/news/592839"
+    }
+   ],
+   "acces": "a_verifier"
+  },
+  {
+   "id": "revue-2026-10-18-05",
+   "titre": "Chili–Bolivie : première visite d'État d'un président chilien à La Paz en 71 ans, sans ambassades",
+   "resume": "José Antonio Kast a été reçu le 16 octobre par Rodrigo Paz ; les deux pays ont signé des accords sur les mines, l'interconnexion électrique, la sécurité frontalière et le statut des migrants boliviens, selon la presse régionale. Ils disent vouloir normaliser leurs relations, rompues depuis 1978, sans annoncer le retour des ambassadeurs.",
+   "source": "WLRN (AP)",
+   "theme": "Amériques · Chili · Bolivie · Diplomatie",
+   "url": "https://www.wlrn.org/americas/2026-10-16/chiles-president-makes-first-state-visit-to-bolivia-in-71-years-as-region-shifts-right",
+   "autres": [
+    {
+     "source": "MercoPress",
+     "url": "https://en.mercopress.com/2026/10/16/kast-and-paz-open-the-way-in-la-paz-to-normalising-chile-bolivia-relations"
+    },
+    {
+     "source": "Meganoticias",
+     "url": "https://www.meganoticias.cl/nacional/534072-jose-antonio-kast-llega-la-paz-bolivia-rodrigo-paz-acuerdos-economicos-visita-71-anos-16-10-2026.html"
+    }
+   ],
+   "acces": "ouvert"
+  },
+  {
+   "id": "revue-2026-10-18-06",
+   "titre": "Philippines : le peso passe sous 63 pour un dollar, nouveau plus bas historique",
+   "resume": "Le peso a touché 63,15 pour un dollar le 15 octobre, un record, la banque centrale invoquant le dollar fort, les attentes sur la Fed et la guerre au Moyen-Orient. Une analyse relève un 27e plus bas de l'année et une perte d'environ 7 % depuis janvier.",
+   "source": "Khaleej Times",
+   "theme": "Asie-Pacifique · Philippines · Économie",
+   "url": "https://www.khaleejtimes.com/world/asia/philippine-peso-hits-record-low-of-p6315-against-us-dollar-as-inflation-surges",
+   "autres": [
+    {
+     "source": "Gulf News",
+     "url": "https://gulfnews.com/business/markets/peso-breaks-63-for-the-first-time-ever-closes-at-record-low-of-6306-1.500711782"
+    },
+    {
+     "source": "Trading Economics",
+     "url": "https://tradingeconomics.com/philippines/currency/news/496641"
+    }
+   ],
+   "acces": "ouvert"
+  },
+  {
+   "id": "revue-2026-10-18-07",
+   "titre": "UE–Ukraine : la Commission et Kiev lancent un groupe de travail conjoint sur l'adhésion",
+   "resume": "La commissaire à l'élargissement Marta Kos a annoncé un groupe qui se réunira deux fois par semaine sur l'État de droit et la lutte contre la corruption. Selon Euronews, quatre des six groupes de chapitres de négociation sont ouverts pour l'Ukraine, après la levée du veto hongrois.",
+   "source": "Euronews",
+   "theme": "Europe · UE · Ukraine · Élargissement",
+   "url": "https://www.euronews.com/2026/10/16/commission-and-ukraine-launch-joint-task-force-over-eu-accession",
+   "autres": [
+    {
+     "source": "Ukrainska Pravda",
+     "url": "https://www.pravda.com.ua/eng/news/2026/10/16/8058404/index.amp"
+    },
+    {
+     "source": "Euronews Italia",
+     "url": "https://it.euronews.com/2026/10/16/commissione-europea-e-ucraina-creano-gruppo-di-lavoro-congiunto-per-adesione-ue"
+    }
+   ],
+   "acces": "ouvert"
+  },
+  {
+   "id": "revue-2026-10-18-08",
+   "titre": "Liban : le Hezbollah reconnaît être propriétaire des 780 kg d'explosifs saisis",
+   "resume": "Le député Hassan Fadlallah a déclaré que les explosifs, saisis sur l'axe Beyrouth–Bekaa, étaient destinés à des attaques contre les forces israéliennes dans le sud et a demandé leur restitution ; le Premier ministre Nawaf Salam promet « aucune indulgence ». Le Hezbollah refuse de désarmer tant que les troupes israéliennes restent au Liban, selon Reuters.",
+   "source": "The National",
+   "theme": "Moyen-Orient · Liban · Sécurité",
+   "url": "https://www.thenationalnews.com/news/mena/2026/10/15/hezbollah-claims-ownership-of-explosive-laden-vehicle-seized-by-lebanese-army/",
+   "autres": [
+    {
+     "source": "Times of Israel",
+     "url": "https://www.timesofisrael.com/hezbollah-claims-confiscated-truck-of-explosives-but-denies-assassination-plans/"
+    },
+    {
+     "source": "Al-Monitor (Reuters)",
+     "url": "https://www.al-monitor.com/originals/2026/10/hezbollah-says-it-owned-confiscated-explosives-meant-attack-israel"
+    }
+   ],
+   "acces": "ouvert"
+  }
+ ]
+}

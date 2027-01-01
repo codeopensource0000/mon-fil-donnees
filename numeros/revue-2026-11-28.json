@@ -1,0 +1,175 @@
+{
+ "liste": "revue",
+ "date": "2026-11-28",
+ "numero": 34,
+ "articles": [
+  {
+   "id": "revue-2026-11-28-01",
+   "titre": "Koweït : deux techniciens italiens tués par un drone ; Rome affirme qu'il a été fabriqué en Iran",
+   "resume": "Deux techniciens italiens ont été tués le 26 novembre par une attaque de drone contre un site de surveillance antiaérienne au Koweït, selon le ministère koweïtien de la défense. Antonio Tajani affirme, citant l'enquête koweïtienne, que le drone a été fabriqué en Iran ; Téhéran nie l'avoir lancé depuis son territoire et propose une enquête commune.",
+   "source": "ABC News (Australie)",
+   "theme": "Koweït · Iran · Attaque",
+   "url": "https://www.abc.net.au/news/2026-11-27/italians-killed-in-kuwait-attack-iran/107432996",
+   "autres": [
+    {
+     "source": "Al Jazeera",
+     "url": "https://www.aljazeera.com/news/liveblog/2026/11/28/iran-war-live-italy-says-drone-in-deadly-kuwait-attack-was-made-in-iran"
+    },
+    {
+     "source": "CBC",
+     "url": "https://www.cbc.ca/news/world/italian-workers-killed-kuwait-iran-strike-9.7437089"
+    },
+    {
+     "source": "NBC News",
+     "url": "https://www.nbcnews.com/world/middle-east/two-italians-killed-attack-kuwait-site-iran-denies-involvement-rcna611491"
+    }
+   ],
+   "acces": "ouvert"
+  },
+  {
+   "id": "revue-2026-11-28-02",
+   "titre": "Venezuela : l'Assemblée annonce l'abrogation de la loi Simón Bolívar sur les sanctions",
+   "resume": "Le président de l'Assemblée nationale, Jorge Rodríguez, a annoncé le 26 novembre l'abrogation de la loi Simón Bolívar, qui prévoit jusqu'à 30 ans de prison et l'inéligibilité à vie pour ceux qui soutiennent des sanctions internationales. La procédure doit s'ouvrir le 1er décembre, selon Infobae ; la mesure découle des discussions de transition entre le gouvernement intérimaire et l'opposition.",
+   "source": "Infobae",
+   "theme": "Venezuela · Transition",
+   "url": "https://www.infobae.com/venezuela/2026/11/27/el-parlamento-de-venezuela-derogara-la-polemica-ley-que-preve-hasta-30-anos-de-carcel-por-pedir-sanciones-contra-el-pais/",
+   "autres": [
+    {
+     "source": "Al Jazeera",
+     "url": "https://www.aljazeera.com/news/2026/11/27/venezuela-to-repeal-law-that-bans-opposition-figures-from-office"
+    },
+    {
+     "source": "CNN en Español",
+     "url": "https://cnnespanol.cnn.com/2026/11/26/venezuela/venezuela-busca-derogar-ley-sanciones-extranjero-orix"
+    },
+    {
+     "source": "El Nacional",
+     "url": "https://www.elnacional.com/2026/11/asamblea-nacional-derogara-la-ley-que-imponia-la-inhabilitacion-politica-perpetua-a-opositores-segun-jorge-rodriguez/"
+    }
+   ],
+   "acces": "ouvert"
+  },
+  {
+   "id": "revue-2026-11-28-03",
+   "titre": "Taïwan : élections locales du 28 novembre, la mairie de Taipei au centre du scrutin",
+   "resume": "Les Taïwanais votent le 28 novembre pour élire maires et élus locaux dans 22 villes et comtés ; à Taipei, le maire sortant Chiang Wan-an (KMT) affronte Puma Shen (DPP). Les autorités taïwanaises accusent Pékin de chercher à semer la défiance, ce que la Chine rejette ; les résultats sont attendus dans la soirée.",
+   "source": "France 24",
+   "theme": "Taïwan · Élections",
+   "url": "https://www.france24.com/en/asia-pacific/20261128-taiwan-holds-local-elections-under-beijing-s-watchful-gaze",
+   "autres": [
+    {
+     "source": "Al Jazeera",
+     "url": "https://www.aljazeera.com/news/2026/11/28/taiwan-votes-in-local-elections-to-choose-mayors-other-leaders"
+    },
+    {
+     "source": "New Straits Times",
+     "url": "https://www.nst.com.my/amp/opinion/columnists/2026/11/1578895/taiwan-lawmaker-critical-china-close-race-taipei-mayor"
+    }
+   ],
+   "acces": "ouvert"
+  },
+  {
+   "id": "revue-2026-11-28-04",
+   "titre": "RDC : l'Ouganda annonce le retrait de ses troupes de Lubero après une querelle diplomatique",
+   "resume": "L'armée ougandaise a annoncé le 27 novembre son retrait de Lubero, au Nord-Kivu, d'ici deux semaines, avec transfert de la sécurité à l'armée congolaise. Kinshasa avait convoqué le chef de la mission diplomatique ougandaise après des messages du chef d'état-major Muhoozi Kainerugaba sur Walikale ; l'armée ougandaise ne lie pas le retrait à ce différend.",
+   "source": "France 24",
+   "theme": "Afrique · RDC · Ouganda · Armée",
+   "url": "https://www.france24.com/en/africa/20261127-uganda-withdraw-troops-dr-congo-town-after-army-chief-threat-row",
+   "autres": [
+    {
+     "source": "Daily Monitor",
+     "url": "https://monitor.co.ug/uganda/news/national/kampala-responds-to-kinshasa-summons-backs-gen-muhoozi-on-eastern-drc-security-5686216"
+    },
+    {
+     "source": "Nile Post",
+     "url": "https://nilepost.co.ug/news/391040/updf-to-withdraw-from-dr-congos-lubero-town"
+    }
+   ],
+   "acces": "ouvert"
+  },
+  {
+   "id": "revue-2026-11-28-05",
+   "titre": "Équateur et Pérou : les pluies liées à El Niño inondent Manta et Piura, 34 morts en Équateur",
+   "resume": "Selon le secrétariat équatorien de gestion des risques, les pluies liées à El Niño ont fait 34 morts et environ 47 000 sinistrés en Équateur depuis le 29 août ; des rivières ont débordé à Manta. Au Pérou, Piura a reçu douze heures de pluie à partir du 26 novembre, avec environ 2 000 familles touchées (chiffres préliminaires).",
+   "source": "Al Jazeera",
+   "theme": "Amériques · Équateur · Pérou · Inondations",
+   "url": "https://www.aljazeera.com/news/2026/11/28/el-nino-linked-deluges-flood-cities-in-peru-ecuador",
+   "autres": [
+    {
+     "source": "El Tiempo",
+     "url": "https://eltiempo.com/mundo/latinoamerica/inundaciones-por-el-fenomeno-del-nino-ya-dejan-34-muertos-y-cerca-de-47-000-damnificados-en-ecuador-3604999"
+    },
+    {
+     "source": "El Diario",
+     "url": "https://www.eldiario.ec/manta/manta-bajo-el-agua-siete-sectores-concentran-mas-de-3700-afectados-por-las-lluvias-27112026"
+    }
+   ],
+   "acces": "ouvert"
+  },
+  {
+   "id": "revue-2026-11-28-06",
+   "titre": "Malaisie : le scrutin de l'État de Sarawak fixé au 12 décembre, 82 sièges en jeu",
+   "resume": "La commission électorale malaisienne a fixé au 12 décembre le scrutin de l'État de Sarawak, avec dépôt des candidatures le 28 novembre et vote anticipé le 8 décembre, selon The Vibes. Les 82 sièges sont en jeu ; en 2021, la coalition au pouvoir GPS en avait remporté 76.",
+   "source": "The Vibes",
+   "theme": "Asie-Pacifique · Malaisie · Élections",
+   "url": "https://www.thevibes.com/articles/news/129254/sarawak-state-election-set-for-dec-12-as-82-seats-go-up-for-grabs",
+   "autres": [
+    {
+     "source": "The Sun",
+     "url": "https://thesun.my/news/sarawak-state-polls-set-for-dec-12-following-assembly-dissolution/"
+    },
+    {
+     "source": "South China Morning Post",
+     "url": "https://www.scmp.com/week-asia/politics/article/3373494/malaysias-sarawak-locks-election-date-amid-autonomy-resource-control-push"
+    }
+   ],
+   "acces": "ouvert"
+  },
+  {
+   "id": "revue-2026-11-28-07",
+   "titre": "France : S&P maintient la note A+ mais abaisse la perspective à « négative »",
+   "resume": "L'agence Standard & Poor's a maintenu le 27 novembre la note de la France à A+ mais a fait passer sa perspective de « stable » à « négative », en citant la pression budgétaire, une croissance faible et le coût croissant des intérêts, selon Zonebourse. Fitch avait placé sa propre perspective en négatif le 30 octobre.",
+   "source": "SBS News",
+   "theme": "Europe · France · Économie",
+   "url": "https://news.sbs.co.kr/english/article.do?news_id=N1008867864",
+   "autres": [
+    {
+     "source": "SBS News",
+     "url": "https://news.sbs.co.kr/english/article.do?news_id=N1008867864"
+    },
+    {
+     "source": "France 24",
+     "url": "https://www.france24.com/en/france/20261127-s-p-revises-france-s-outlook-from-stable-to-negative"
+    },
+    {
+     "source": "Euronews",
+     "url": "https://www.euronews.com/2026/10/31/france-pushes-responsible-2027-budget-as-fitch-cuts-debt-outlook-to-negative"
+    }
+   ],
+   "acces": "ouvert"
+  },
+  {
+   "id": "revue-2026-11-28-08",
+   "titre": "Irak : Bagdad ferme deux passages du Kurdistan, Trump soutient la lutte contre la contrebande",
+   "resume": "Les forces frontalières irakiennes ont fermé deux passages du Kurdistan, avec la Syrie et l'Iran, après la décision du Premier ministre Ali al-Zaidi de placer frontières et exportations de pétrole sous contrôle fédéral. Donald Trump soutient cette lutte contre la contrebande ; le gouvernement kurde dénonce des violations constitutionnelles et une réunion est prévue le 1er décembre.",
+   "source": "The National",
+   "theme": "Moyen-Orient · Irak · Pétrole",
+   "url": "https://www.thenationalnews.com/news/mena/2026/11/27/iraqs-government-closes-two-border-crossing-with-iran-and-syria/",
+   "autres": [
+    {
+     "source": "Al Jazeera",
+     "url": "https://www.aljazeera.com/news/2026/11/27/trump-backs-iraqi-pms-oil-smuggling-crackdown"
+    },
+    {
+     "source": "Arab News",
+     "url": "https://www.arabnews.pk/middle-east/iraq-closes-border-crossings-in-kurdistan-region-with-syria-and-iran-3008184"
+    },
+    {
+     "source": "Middle East Eye",
+     "url": "https://www.middleeasteye.net/live-blog/live-blog-update/iraq-closes-two-border-crossings-kurdistan-region-syria-and-iran"
+    }
+   ],
+   "acces": "ouvert"
+  }
+ ]
+}

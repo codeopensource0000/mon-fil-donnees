@@ -1,0 +1,159 @@
+{
+ "liste": "revue",
+ "date": "2026-12-19",
+ "numero": 41,
+ "articles": [
+  {
+   "id": "revue-2026-12-19-01",
+   "titre": "Philippines : le Sénat condamne la vice-présidente Sara Duterte pour fortune inexpliquée",
+   "resume": "Le 17 décembre, la cour de destitution du Sénat a reconnu la vice-présidente Sara Duterte coupable de fortune inexpliquée, pour des déclarations de patrimoine jugées incomplètes ou inexactes, ce qui entraîne sa destitution et son inéligibilité selon le président du Sénat, Escudero. Sa défense indique que le verdict est immédiatement exécutoire ; trois des quatre chefs d'accusation avaient été abandonnés en octobre.",
+   "source": "Manila Times",
+   "theme": "Philippines · Politique",
+   "url": "https://www.manilatimes.net/2026/12/17/news/sara-duterte-convicted/2493290",
+   "autres": [
+    {
+     "source": "NPR",
+     "url": "https://www.npr.org/2026/12/17/nx-s1-6082614/philippines-sara-duterte-guilty-impeachment-trial"
+    },
+    {
+     "source": "Rappler",
+     "url": "https://rappler.com/philippines/sara-duterte-camp-reaction-moves-impeachment-guilty-verdict"
+    }
+   ],
+   "acces": "ouvert"
+  },
+  {
+   "id": "revue-2026-12-19-02",
+   "titre": "Ukraine et Russie : trois trêves de fin d'année annoncées, l'inclusion de la mer Noire fait débat",
+   "resume": "Le ministère russe de la Défense a confirmé trois pauses de fin d'année, annoncées par Donald Trump le 11 décembre ; Volodymyr Zelensky se dit prêt à un cessez-le-feu complet. Le Kremlin a d'abord dit le 17 décembre que la mer Noire était exclue, puis a affirmé qu'elle était incluse si l'Ukraine n'y mène aucune frappe.",
+   "source": "U.S. News (Reuters)",
+   "theme": "Ukraine · Russie · Trêves",
+   "url": "https://www.usnews.com/news/world/articles/2026-12-17/russia-says-holiday-ceasefires-with-ukraine-will-extend-to-black-sea",
+   "autres": [
+    {
+     "source": "Kyiv Independent",
+     "url": "https://kyivindependent.com/black-sea-excluded-from-proposed-christmas-new-year-ceasefire-kremlin-claims/"
+    },
+    {
+     "source": "The Moscow Times",
+     "url": "https://www.themoscowtimes.com/2026/12/17/reversing-course-kremlin-says-holiday-ceasefire-includes-black-sea-a812550"
+    }
+   ],
+   "acces": "ouvert"
+  },
+  {
+   "id": "revue-2026-12-19-03",
+   "titre": "Syrie : un obus israélien touche un poste de l'ONU près du Hermon, des casques bleus népalais tués",
+   "resume": "Le 16 décembre, un obus d'artillerie israélien a frappé un poste de la force de l'ONU au Golan (FNUOD) sur le mont Hermon ; l'armée israélienne parle d'un tir « par inadvertance » et d'une enquête en cours. La Syrie et le Népal ont condamné l'attaque.",
+   "source": "Al Jazeera",
+   "theme": "Syrie · Israël · ONU",
+   "url": "https://aljazeera.com/news/2026/12/16/israeli-military-inadvertently-fires-on-un-facility-in-southern-syria",
+   "autres": [
+    {
+     "source": "The Kathmandu Post",
+     "url": "https://kathmandupost.com/world/2026/12/17/three-nepali-peacekeepers-killed-in-israeli-strike-on-un-post-in-syria"
+    },
+    {
+     "source": "South China Morning Post",
+     "url": "https://www.scmp.com/news/world/middle-east/article/3378377/2-killed-after-israeli-artillery-shell-inadvertently-hits-un-facility-syria"
+    }
+   ],
+   "acces": "ouvert"
+  },
+  {
+   "id": "revue-2026-12-19-04",
+   "titre": "Ouganda : l'armée arrête l'ancien commandant Gregory Mugisha Muntu, opposant, qui sera jugé en cour martiale",
+   "resume": "Le 15 décembre, l'armée ougandaise (UPDF) a arrêté le général à la retraite Gregory Mugisha Muntu, ancien commandant de l'armée devenu opposant, pour des activités qu'elle qualifie de subversives. Le chef d'état-major Muhoozi Kainerugaba, fils du président, dit avoir ordonné l'arrestation et évoque la peine de mort ; aucune date d'audience n'est annoncée.",
+   "source": "Daily Nation",
+   "theme": "Afrique · Ouganda · Politique",
+   "url": "https://nation.africa/kenya/news/africa/muhoozi-seeks-death-penalty-for-mugisha-muntu-11251750",
+   "autres": [
+    {
+     "source": "Arab News Pakistan",
+     "url": "https://www.arabnews.pk/world/uganda-arrests-former-military-chief-turned-opposition-leader-for-subversion-3010077"
+    },
+    {
+     "source": "The New Times",
+     "url": "https://www.newtimes.co.rw/article/41248/news/international/ugandan-army-arrests-retired-gen-mugisha-muntu/amp"
+    }
+   ],
+   "acces": "indetermine"
+  },
+  {
+   "id": "revue-2026-12-19-05",
+   "titre": "Pérou : urgence sanitaire nationale de 90 jours face à la dengue et à El Niño",
+   "resume": "Le gouvernement a publié le 13 décembre le décret suprême 021-2026-SA, qui déclare l'urgence sanitaire dans les 24 départements et à Callao, en raison des fortes chaleurs liées à El Niño et d'une hausse de la dengue. Plus de 300 millions de soles sont annoncés pour le plan d'action.",
+   "source": "Caretas",
+   "theme": "Amériques · Pérou · Santé publique",
+   "url": "https://caretas.pe/nacional/emergencia-sanitaria-nacional-el-nino-presupuesto-300-millones/",
+   "autres": [
+    {
+     "source": "Meganoticias",
+     "url": "https://meganoticias.cl/mundo/538628-peru-emergencia-sanitaria-nacional-brote-dengue-fallecidos-contagios-14-12-2026.html"
+    },
+    {
+     "source": "Rio Times",
+     "url": "https://riotimesonline.com/peru-declares-90-day-health-emergency-el-nino"
+    }
+   ],
+   "acces": "a_verifier"
+  },
+  {
+   "id": "revue-2026-12-19-06",
+   "titre": "Japon : adoption d'un plan de défense de 66,3 billions de yens sur cinq ans, Pékin proteste",
+   "resume": "Le gouvernement japonais a révisé ses documents de sécurité avec environ 66,3 billions de yens (quelque 411 milliards de dollars) de dépenses de défense sur cinq ans et désigne la Chine comme son « plus grand défi stratégique », selon la presse. Le ministère chinois des Affaires étrangères affirme avoir déposé une protestation et accuse Tokyo de « déformer les faits ».",
+   "source": "The Defense Post",
+   "theme": "Asie-Pacifique · Japon · Défense",
+   "url": "https://thedefensepost.com/2026/12/16/china-japan-neo-militarism/",
+   "autres": [
+    {
+     "source": "China Daily Hong Kong (média d'État)",
+     "url": "https://www.chinadailyhk.com/hk/article/644302"
+    },
+    {
+     "source": "TAFS",
+     "url": "https://tafs.uz/en/2026/12/18/china-condemns-japans-revised-security-strategy-with-411-billion-defense-program"
+    }
+   ],
+   "acces": "ouvert"
+  },
+  {
+   "id": "revue-2026-12-19-07",
+   "titre": "Royaume-Uni : le Premier ministre Andy Burnham propose de remplacer la Chambre des lords par un Sénat",
+   "resume": "Annoncé le 17 décembre dans le cadre d'un plan sur dix ans, le projet remplacerait la Chambre des lords par un « Sénat des nations et des régions » plus restreint, dont la composition découlerait des voix du prochain scrutin général. Le palais de Buckingham a publié une déclaration qui, selon NBC, exprime des réserves.",
+   "source": "Al Jazeera",
+   "theme": "Europe · Royaume-Uni · Institutions",
+   "url": "https://www.aljazeera.com/news/2026/12/17/uks-burnham-announces-plan-to-replace-house-of-lords-with-elected-senate",
+   "autres": [
+    {
+     "source": "Bloomberg",
+     "url": "https://www.bloomberg.com/news/articles/2026-12-17/burnham-plans-to-replace-house-of-lords-with-elected-senate"
+    },
+    {
+     "source": "NPR",
+     "url": "https://www.npr.org/2026/12/18/nx-s1-6083932/british-prime-minister-proposes-abolishing-house-of-lords"
+    }
+   ],
+   "acces": "ouvert"
+  },
+  {
+   "id": "revue-2026-12-19-08",
+   "titre": "Iran : au moins huit navires frappés en 24 heures dans le détroit d'Ormuz, un maximum quotidien depuis février",
+   "resume": "Selon Democracy Now et Antiwar.com, qui cite Reuters, l'Iran a frappé au moins huit navires, dont six pétroliers, le 17 décembre, soit le plus grand nombre en une journée depuis le début de la guerre en février. Le ministre Abbas Araghchi affirme que les attaques se poursuivront tant que Washington n'accepte pas un « accord digne ».",
+   "source": "Democracy Now",
+   "theme": "Moyen-Orient · Iran · Ormuz",
+   "url": "https://www.democracynow.org/2026/12/18/headlines/iran_strikes_eight_vessels_in_strait_of_hormuz",
+   "autres": [
+    {
+     "source": "Antiwar.com (citant Reuters)",
+     "url": "https://news.antiwar.com/2026/12/17/iran-hits-eight-oil-tankers-in-24-hours-the-most-strikes-in-a-single-day-since-war-began/"
+    },
+    {
+     "source": "Seoul Economic Daily",
+     "url": "https://en.sedaily.com/world/2026/12/17/iran-steps-up-hormuz-attacks-hitting-at-least-9-ships-in"
+    }
+   ],
+   "acces": "ouvert"
+  }
+ ]
+}

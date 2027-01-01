@@ -1,0 +1,143 @@
+{
+ "liste": "revue",
+ "date": "2026-12-22",
+ "numero": 42,
+ "articles": [
+  {
+   "id": "revue-2026-12-22-01",
+   "titre": "ONU : le Conseil de sécurité recommande Catherine Pollard comme secrétaire générale par intérim",
+   "resume": "Le Conseil de sécurité a adopté le 21 décembre, sans vote, une résolution recommandant la Guyanienne Catherine Pollard comme secrétaire générale par intérim du 1er janvier au 28 février, faute d'accord sur un successeur à António Guterres. L'Assemblée générale doit ratifier ce choix, et la résolution exclut Pollard du poste permanent.",
+   "source": "Al Jazeera",
+   "theme": "ONU · Institutions",
+   "url": "https://www.aljazeera.com/news/2026/12/22/un-security-council-recommends-catherine-pollard-as-interim-chief",
+   "autres": [
+    {
+     "source": "Euronews",
+     "url": "https://www.euronews.com/2026/12/21/security-council-recommends-top-official-catherine-pollard-as-caretaker-un-chief"
+    },
+    {
+     "source": "Infobae",
+     "url": "https://www.infobae.com/america/mundo/2026/12/22/quien-es-catherine-pollard-la-funcionaria-guyanesa-que-asumira-temporalmente-el-liderazgo-de-naciones-unidas/"
+    }
+   ],
+   "acces": "ouvert"
+  },
+  {
+   "id": "revue-2026-12-22-02",
+   "titre": "Liban : le juge Bitar ordonne des arrestations dans l'enquête sur l'explosion du port de Beyrouth",
+   "resume": "Le juge Tarek Bitar a émis le 21 décembre des ordres d'arrestation visant notamment l'ancien chef de l'armée Jean Kahwaji, d'anciens responsables du renseignement militaire et l'ancien Premier ministre Hassan Diab, dans l'enquête sur l'explosion du port de Beyrouth de 2020. Le Premier ministre Nawaf Salam salue une « étape essentielle », selon Al Jazeera.",
+   "source": "Al Jazeera",
+   "theme": "Liban · Justice",
+   "url": "https://www.aljazeera.com/news/2026/12/21/lebanon-judge-issues-arrest-warrant-for-ex-army-chief-over-beirut-blast",
+   "autres": [
+    {
+     "source": "Infobae",
+     "url": "https://www.infobae.com/america/mundo/2026/12/21/la-justicia-de-libano-ordeno-detener-al-ex-jefe-del-ejercito-por-la-explosion-de-2020-en-el-puerto-de-beirut/"
+    }
+   ],
+   "acces": "ouvert"
+  },
+  {
+   "id": "revue-2026-12-22-03",
+   "titre": "Chine : trois cas de MERS confirmés à Urumqi, dont un décès, les premiers depuis 2015",
+   "resume": "Les autorités d'Urumqi, au Xinjiang, ont confirmé le 18 décembre trois cas de MERS, dont un décès, chez des patients atteints de pneumonie repérés depuis le 30 novembre ; ce sont les premiers cas annoncés en Chine depuis 2015. Les autorités affirment qu'aucun nouveau cas n'a été détecté, et l'origine de l'infection n'est pas établie.",
+   "source": "The Standard (Hong Kong)",
+   "theme": "Chine · Santé publique",
+   "url": "https://www.thestandard.com.hk/china/article/351781/China-confirms-first-MERS-cases-since-2015-with-one-death",
+   "autres": [
+    {
+     "source": "Free Malaysia Today",
+     "url": "https://freemalaysiatoday.com/category/highlight/2026/12/18/china-confirms-first-mers-cases-since-2015-with-one-death"
+    },
+    {
+     "source": "Geo TV",
+     "url": "https://www.geo.tv/latest/695597-china-confirms-first-mers-cases-since-2015-with-one-death"
+    }
+   ],
+   "acces": "ouvert"
+  },
+  {
+   "id": "revue-2026-12-22-04",
+   "titre": "RD Congo : l'ONU proroge d'un an sa mission et appelle le Rwanda à retirer ses forces",
+   "resume": "Le Conseil de sécurité a prorogé à l'unanimité, le 18 décembre, la mission de maintien de la paix en RD Congo, selon une résolution rédigée par la France qui demande au M23 de cesser son offensive et au Rwanda de retirer ses forces. Selon Al Jazeera, Kigali conditionne son retrait à la neutralisation des FDLR.",
+   "source": "Al Jazeera",
+   "theme": "Afrique · RD Congo · ONU",
+   "url": "https://aljazeera.com/news/2026/12/19/un-extends-peacekeeping-mission-in-dr-congo-for-a-year",
+   "autres": [
+    {
+     "source": "The Standard",
+     "url": "https://www.standardmedia.co.ke/africa/article/2001564561/un-extends-dr-congo-peacekeeping-mission-for-one-year"
+    },
+    {
+     "source": "CP24 (dépêche AP)",
+     "url": "https://cp24.com/news/world/2026/12/19/un-extends-peacekeeping-mission-in-congo-for-a-year"
+    }
+   ],
+   "acces": "ouvert"
+  },
+  {
+   "id": "revue-2026-12-22-05",
+   "titre": "Cuba : premières libérations après l'annonce de la grâce de 709 détenus",
+   "resume": "Le gouvernement cubain a annoncé le 15 décembre la grâce de 709 détenus avant Noël, après des contacts avec le Vatican, et les premiers libérés, dont des condamnés des manifestations du 11 juillet 2021, rentrent chez eux, selon Infobae. Les grâces n'annulent pas les condamnations, et le texte officiel ne dit pas combien de bénéficiaires sont des prisonniers politiques.",
+   "source": "Infobae",
+   "theme": "Amériques · Cuba · Droits humains",
+   "url": "https://www.infobae.com/cuba/2026/12/21/imagenes-de-los-primeros-presos-politicos-de-cuba-que-regresan-a-casa-luego-de-ser-liberados/",
+   "autres": [
+    {
+     "source": "Al Jazeera",
+     "url": "https://www.aljazeera.com/news/2026/12/16/cuba-announces-pardons-for-709-prisoners-ahead-of-christmas"
+    },
+    {
+     "source": "Vatican News",
+     "url": "https://vaticannews.va/en/world/news/2026-12/cuba-announces-presidential-pardon-700-prisoners-for-christmas.html"
+    }
+   ],
+   "acces": "ouvert"
+  },
+  {
+   "id": "revue-2026-12-22-06",
+   "titre": "Corée du Nord : Kim Jong Un annonce des « mesures décisives » pour renforcer la posture nucléaire",
+   "resume": "À l'issue d'une réunion plénière du Parti du travail close le 21 décembre, Kim Jong Un a dit que des « mesures décisives supplémentaires » avaient été adoptées pour renforcer la posture nucléaire, sans les détailler, selon l'agence officielle KCNA. Il a réaffirmé que l'arsenal n'est pas négociable ; l'AIEA l'estime proche de 100 têtes, ce que Pyongyang conteste.",
+   "source": "Al Jazeera",
+   "theme": "Asie-Pacifique · Corée du Nord · Défense",
+   "url": "https://www.aljazeera.com/news/2026/12/21/north-korea-adopts-new-measures-to-strengthen-nuclear-arsenal",
+   "autres": [
+    {
+     "source": "Infobae",
+     "url": "https://www.infobae.com/america/mundo/2026/12/22/el-dictador-kim-jong-un-anuncio-nuevas-medidas-adicionales-para-fortalecer-las-fuerzas-nucleares-de-corea-del-norte/"
+    }
+   ],
+   "acces": "ouvert"
+  },
+  {
+   "id": "revue-2026-12-22-07",
+   "titre": "Serbie : l'ancien Premier ministre Miloš Vučević arrêté avec huit autres personnes",
+   "resume": "Le parquet de Novi Sad a fait arrêter le 21 décembre neuf personnes, dont l'ancien Premier ministre Miloš Vučević, soupçonnées d'abus de fonction, de blanchiment et de fraude fiscale liés à des achats de terrains à prix gonflés quand il était maire. L'ancien président Aleksandar Vučić dénonce une « persécution politique », selon Al Jazeera.",
+   "source": "Euronews",
+   "theme": "Europe · Serbie · Justice",
+   "url": "https://www.euronews.com/2026/12/21/serbias-former-pm-milos-vucevic-arrested-for-alleged-corruption-officials-say",
+   "autres": [
+    {
+     "source": "Al Jazeera",
+     "url": "https://www.aljazeera.com/news/2026/12/21/serbian-police-arrest-former-pm-and-eight-others-over-corruption"
+    }
+   ],
+   "acces": "ouvert"
+  },
+  {
+   "id": "revue-2026-12-22-08",
+   "titre": "Irak : un véhicule détruit à Dhi Qar, quatre morts dont trois Iraniens, enquête ordonnée",
+   "resume": "Un véhicule a été détruit le 21 décembre à Dhi Qar, tuant quatre personnes : trois Iraniens, selon le consul d'Iran à Bassora, et un commandant de Kataïb Hezbollah, selon des sources du groupe. Le Premier ministre Ali al-Zaidi dénonce une « violation flagrante » de la souveraineté irakienne et ordonne une enquête ; personne n'a revendiqué l'attaque.",
+   "source": "Al Jazeera",
+   "theme": "Moyen-Orient · Irak · Milices",
+   "url": "https://www.aljazeera.com/news/2026/12/21/iraq-orders-probe-after-flagrant-violation-drone-strike-kills-four",
+   "autres": [
+    {
+     "source": "Euronews",
+     "url": "https://www.euronews.com/2026/12/21/iraq-car-attack-kills-kataib-hezbollah-commander-report"
+    }
+   ],
+   "acces": "ouvert"
+  }
+ ]
+}

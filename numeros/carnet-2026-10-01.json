@@ -1,0 +1,97 @@
+{
+ "liste": "carnet",
+ "date": "2026-10-01",
+ "numero": 2,
+ "articles": [
+  {
+   "id": "carnet-2026-10-01-01",
+   "titre": "Une rame régionale à batteries CAF parcourt 273 km sans caténaire lors d'un essai en Allemagne",
+   "resume": "CAF a fait rouler une rame Civity BEMU sur le centre d'essais de Wegberg-Wildenrath, avec des batteries au titanate de lithium (LTO) dont les cellules viennent de Toshiba et qui se rechargent sous caténaire. Elle a couvert 273 km en mode batterie, mais sur piste d'essai, et non en exploitation commerciale où le profil et la charge varient.",
+   "source": "Rail Passion",
+   "theme": "Ferroviaire · Train à batteries",
+   "url": "https://www.railpassion.fr/materiel-actualites-rp/allemagne-273-km-sans-recharge-en-mode-batterie-parcourus-par-un-civity-de-caf/",
+   "autres": [],
+   "acces": "ouvert"
+  },
+  {
+   "id": "carnet-2026-10-01-02",
+   "titre": "Hydrogène géologique : fracturer la roche par impulsions électriques pour y faire réagir de l'eau",
+   "resume": "Eden GeoPower descend des électrodes dans des forages et envoie des impulsions haute tension qui fissurent la roche, afin d'y injecter de l'eau : dans une roche riche en fer, l'oxydation du fer libère de l'hydrogène. La méthode est testée en laboratoire avec l'Université du Colorado à Boulder, mais les sources consultées ne donnent pas de débit d'hydrogène mesuré sur le terrain.",
+   "source": "IEEE Spectrum",
+   "theme": "Énergie · Hydrogène géologique",
+   "url": "https://spectrum.ieee.org/stimulated-geologic-hydrogen",
+   "autres": [],
+   "acces": "ouvert"
+  },
+  {
+   "id": "carnet-2026-10-01-03",
+   "titre": "PRIMA : le télescope infrarouge lointain refroidi à 4,5 K retenu par la NASA pour 2033",
+   "resume": "Le 23 septembre, la NASA a retenu PRIMA, un télescope de 1,8 m dont le miroir sera refroidi activement à 4,5 K pour réduire le bruit thermique, avec un spectromètre (FIRESS, 24 à 235 µm) et un imageur polarimètre. Le projet entre seulement en phase B, avec un lancement visé en 2033 vers le point L2, donc les performances restent à démontrer.",
+   "source": "SatNews",
+   "theme": "Astronomie · Télescope infrarouge lointain",
+   "url": "https://satnews.com/2026/09/26/nasa-selects-far-infrared-prima-telescope-as-initial-billion-dollar-astrophysics-probe-explorer-mission/",
+   "autres": [],
+   "acces": "ouvert"
+  },
+  {
+   "id": "carnet-2026-10-01-04",
+   "titre": "Un test colorimétrique cherche à ne détecter que les bactéries vivantes qui infectent les cultures",
+   "resume": "Des chercheurs de Penn State exploitent l'appariement entre une protéine chaperon et la protéine effectrice de Pseudomonas syringae : la solution passe d'incolore à jaune, et ces effecteurs se dégradant après la mort de la bactérie, le signal favorise les cellules vivantes. La limite de détection est de 10² UFC/mL, mais seule cette bactérie est décrite.",
+   "source": "Phys.org (Penn State, Journal of Microbiological Methods)",
+   "theme": "Agriculture · Diagnostic des cultures",
+   "url": "https://phys.org/news/2026-09-bacterial-invasion-proteins-crop-pathogens.html",
+   "autres": [],
+   "acces": "indetermine"
+  },
+  {
+   "id": "carnet-2026-10-01-05",
+   "titre": "Sigmaphi inaugure près de Vannes une usine d'électroaimants pour accélérateurs de particules",
+   "resume": "Sigmaphi, qui conçoit et fabrique des électroaimants pour accélérateurs de particules, regroupe ses activités françaises dans un site de Saint-Avé d'environ 6 200 m² dont 5 200 m² d'ateliers, inauguré le 17 septembre. L'entreprise, proche de la faillite en 2021, vise une diversification vers la fusion nucléaire, notamment aux États-Unis, mais ce marché reste émergent.",
+   "source": "L'Usine Nouvelle",
+   "theme": "Industrie · Électroaimants",
+   "url": "https://www.usinenouvelle.com/energie/nucleaire/fusion-nucleaire/lentreprise-a-retrouve-une-trajectoire-durable-de-croissance-le-fabricant-delectroaimants-pour-accelerateurs-de-particules-sigmaphi-inaugure-une-nouvelle-usine-pres-de-vannes.WFAWRERMKZAM5C5LI52FFG5LE4.html",
+   "autres": [],
+   "acces": "indetermine"
+  },
+  {
+   "id": "carnet-2026-10-01-06",
+   "titre": "Starship atteint l'orbite et largue 26 Starlink V3, malgré l'arrêt d'un moteur",
+   "resume": "Lors du vol 14, le 28 septembre, l'étage supérieur de SpaceX a placé 26 satellites Starlink V3 sur une orbite de 262 × 275 km, après l'arrêt d'un des trois moteurs Raptor Vacuum, les cinq autres brûlant plus longtemps. La mission est passée d'environ 10 h à 3 h avec une rentrée anticipée, et la fiabilité des moteurs reste à établir.",
+   "source": "New Atlas",
+   "theme": "Spatial · Lanceur Starship",
+   "url": "https://newatlas.com/space-systems/starship-orbits-earth-landmark-event",
+   "autres": [],
+   "acces": "ouvert"
+  },
+  {
+   "id": "carnet-2026-10-01-07",
+   "titre": "Essai de phase 1 d'une édition CRISPR du gène ANGPTL3 : LDL en baisse de 52,5 % à un an",
+   "resume": "Une perfusion unique de CTX310 apporte au foie un système CRISPR-Cas9 qui inactive le gène ANGPTL3, testé de 0,1 à 0,8 mg/kg. À la dose la plus élevée, le LDL baisse de 52,5 % et les triglycérides de 47,8 % après 12 mois, sans événement grave lié au traitement, mais c'est un essai de phase 1, au suivi d'un an.",
+   "source": "Medical Xpress (essai publié dans le NEJM)",
+   "theme": "Santé · Édition du génome",
+   "url": "https://medicalxpress.com/news/2026-09-crispr-gene-therapy-safely-lowers.html",
+   "autres": [],
+   "acces": "indetermine"
+  },
+  {
+   "id": "carnet-2026-10-01-v1",
+   "titre": "Stopping the Unstoppable",
+   "resume": "L'ingénieur civil Grady Hillhouse part de deux accidents de 2016, à Hoboken et Atlantic Terminal, pour expliquer comment on arrête un train qui arrive en bout de voie. Il compare sur une maquette instrumentée un butoir rigide, un butoir à friction, un amortisseur hydraulique et un modèle hybride.",
+   "source": "Practical Engineering",
+   "theme": "Ferroviaire · Sécurité",
+   "url": "https://www.youtube.com/watch?v=-17mPnFxi30",
+   "autres": [],
+   "acces": "ouvert"
+  },
+  {
+   "id": "carnet-2026-10-01-v2",
+   "titre": "April 2024: Challenges and Opportunities with Geologic Hydrogen",
+   "resume": "Un webinaire de fond sur l'hydrogène géologique, ses difficultés et ses perspectives, à regarder en complément de l'article du jour sur la fracturation par impulsions électriques. Plus long et plus technique qu'un résumé, et daté de 2024.",
+   "source": "Texas CSEE (Université du Texas)",
+   "theme": "Énergie · Hydrogène géologique",
+   "url": "https://www.youtube.com/watch?v=3B-zKYuNUD0",
+   "autres": [],
+   "acces": "ouvert"
+  }
+ ]
+}

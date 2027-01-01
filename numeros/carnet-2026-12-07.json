@@ -1,0 +1,87 @@
+{
+ "liste": "carnet",
+ "date": "2026-12-07",
+ "numero": 19,
+ "articles": [
+  {
+   "id": "carnet-2026-12-07-01",
+   "titre": "Réseau européen : simuler des milliards de pannes pour mesurer le risque de blackout",
+   "resume": "Forschungszentrum Jülich a simulé des milliards de pannes initiales sur le réseau européen et comparé les cascades aux blackouts de 2003 et 2006. La vulnérabilité croît avec la décarbonation, avec des goulots en mer du Nord, et la parade coûterait environ 1,1 milliard d'euros par an ; le modèle ignore les défaillances de commande.",
+   "source": "Tech Xplore (étude Joule)",
+   "theme": "Énergie · Risque de blackout et décarbonation",
+   "url": "https://techxplore.com/news/2026-12-europe-energy-transition-blackout-mitigated.html",
+   "autres": [],
+   "acces": "ouvert"
+  },
+  {
+   "id": "carnet-2026-12-07-02",
+   "titre": "Une peinture sans pigment à base de nanosphères de silicium, pour surfaces en 3D",
+   "resume": "À l'université de Kobe, l'équipe de Hiroshi Sugimoto organise des nanosphères de silicium en monocouche qui donne la couleur par interférence, sans pigment ni irisation. Le gain de poids pour un gros-porteur (grammes contre centaines de kilos) est une estimation, sans test de vieillissement rapporté.",
+   "source": "ScienceDaily (étude Small Structures)",
+   "theme": "Industrie · Revêtements sans pigment",
+   "url": "https://www.sciencedaily.com/releases/2026/11/261127203630.htm",
+   "autres": [],
+   "acces": "ouvert"
+  },
+  {
+   "id": "carnet-2026-12-07-03",
+   "titre": "Chicago : des trains à batterie titanate de lithium pour une ligne sans caténaire",
+   "resume": "Metra a commandé huit rames Stadler à batteries titanate de lithium (845 kWh utilisables), rechargées en 15 à 30 minutes sur chargeur de 2 MW. L'autonomie d'environ 80 km couvre trois trajets simples par grand froid ; le comportement en hiver à Chicago reste à prouver et les chargeurs ne sont pas chiffrés.",
+   "source": "IEEE Spectrum",
+   "theme": "Transports · Trains à batterie",
+   "url": "https://spectrum.ieee.org/chicago-metra-train-battery-electric",
+   "autres": [],
+   "acces": "ouvert"
+  },
+  {
+   "id": "carnet-2026-12-07-04",
+   "titre": "Imagerie ultrasonore du réseau vasculaire complet d'un rein humain, à Paris",
+   "resume": "Une équipe de l'Institut Physique pour la Médecine (Inserm, ESPCI, CNRS) a visualisé par une nouvelle échographie tout le réseau vasculaire d'un rein humain, après des essais chez l'animal. Le communiqué ne donne ni résolution, ni comparaison avec l'échographie standard, ni effectif.",
+   "source": "CNRS (étude The Lancet Medical Imaging & Theranostics)",
+   "theme": "Santé · Imagerie ultrasonore du rein",
+   "url": "https://www.cnrs.fr/en/press/kidney-youve-never-seen-it-ultrasound-scan",
+   "autres": [],
+   "acces": "indetermine"
+  },
+  {
+   "id": "carnet-2026-12-07-05",
+   "titre": "Interconnexions de puces : des conducteurs topologiques moins résistifs que le cuivre à très petite échelle",
+   "resume": "À Stanford, le groupe d'Eric Pop a gravé des nanorubans de phosphure de niobium, de résistivité 18 µΩ·cm à 9 nm et décroissante jusqu'à 6 nm, alors que celle du cuivre augmente sous 40 nm. Mesures sur échantillons propres à basse température, et un chercheur de Cornell doute du caractère topologique.",
+   "source": "IEEE Spectrum (étude Nature)",
+   "theme": "Numérique · Interconnexions de puces",
+   "url": "https://spectrum.ieee.org/semiconductor-transistor-interconnects-topological-conductors",
+   "autres": [],
+   "acces": "ouvert"
+  },
+  {
+   "id": "carnet-2026-12-07-06",
+   "titre": "Un aimant supraconducteur testé en orbite pour le pilotage d'attitude et la protection contre les radiations",
+   "resume": "Zenno Astronautics a lancé un électro-aimant supraconducteur refroidi par cryogénérateur Stirling, qui s'oriente contre le champ terrestre sans propergol. Son moment effectif, environ 4 000 A·m², dépasse un peu celui de Hubble (3 600) ; l'effet de blindage contre les radiations n'est pas encore mesuré.",
+   "source": "IEEE Spectrum",
+   "theme": "Espace · Aimant supraconducteur en orbite",
+   "url": "https://spectrum.ieee.org/zenno-astronautics-magnet-radiation-shielding",
+   "autres": [],
+   "acces": "ouvert"
+  },
+  {
+   "id": "carnet-2026-12-07-v1",
+   "titre": "How Power Blackouts Work",
+   "resume": "Grady Hillhouse explique comment les systèmes de protection du réseau isolent les défauts pour éviter qu'une panne locale se propage. On en retire pourquoi un blackout exige une combinaison rare de défauts, d'erreurs de communication et de facteurs humains ; la vidéo date de 2019 et reste générale.",
+   "source": "Practical Engineering",
+   "theme": "Énergie · Pannes en cascade",
+   "url": "https://www.youtube.com/watch?v=R_HGnc63QKU",
+   "autres": [],
+   "acces": "ouvert"
+  },
+  {
+   "id": "carnet-2026-12-07-v2",
+   "titre": "What Really Happened During the 2003 Blackout?",
+   "resume": "Practical Engineering reconstitue la panne de 2003 dans le nord-est américain en détaillant les facteurs humains, organisationnels et le besoin d'équilibrer offre et demande en temps réel. C'est un cas d'école de cascade qui éclaire l'étude de Jülich du jour ; la vidéo n'aborde pas les réseaux à forte part d'éolien.",
+   "source": "Practical Engineering",
+   "theme": "Énergie · Pannes en cascade",
+   "url": "https://www.youtube.com/watch?v=KciAzYfXNwU",
+   "autres": [],
+   "acces": "ouvert"
+  }
+ ]
+}

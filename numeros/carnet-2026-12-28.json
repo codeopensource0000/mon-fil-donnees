@@ -1,0 +1,87 @@
+{
+ "liste": "carnet",
+ "date": "2026-12-28",
+ "numero": 26,
+ "articles": [
+  {
+   "id": "carnet-2026-12-28-01",
+   "titre": "Un capteur à nanofils d'oxyde distingue trois isomères du butylamine",
+   "resume": "À l'Université de Tokyo, des nanofils d'oxyde de zinc recouverts d'oxyde de magnésium, moins acide, laissent jouer les forces de van der Waals ; le temps de désorption sépare les trois isomères, le linéaire partant le plus lentement. L'article ne donne aucune valeur chiffrée et seuls trois isomères ont été testés.",
+   "source": "Phys.org (étude Nature Communications)",
+   "theme": "Capteurs · Gaz et isomères",
+   "url": "https://phys.org/news/2026-12-molecular-sensor-similar-gas-molecules.html",
+   "autres": [],
+   "acces": "ouvert"
+  },
+  {
+   "id": "carnet-2026-12-28-02",
+   "titre": "Roches altérées en zone agricole : engrais et pluies acides retranchent 12 à 22 % du CO₂ capté",
+   "resume": "Penn State a analysé l'eau d'un bassin de 168 km² en sept prélèvements, avec isotopes de l'azote et de l'oxygène. Le CO₂ capté baisse de 12 % (calcaire) et 22 % (silicates) sans devenir une source nette ; un seul bassin est étudié, et un échantillon montre du calcaire qui reprécipite.",
+   "source": "Phys.org (étude J. Geophys. Res. Biogeosciences)",
+   "theme": "Climat · Altération des roches",
+   "url": "https://phys.org/news/2026-12-added-farm-fields-atmosphere-source.html",
+   "autres": [],
+   "acces": "ouvert"
+  },
+  {
+   "id": "carnet-2026-12-28-03",
+   "titre": "Un catalyseur au titane dépolymérise le PET des bouteilles et des textiles mélangés",
+   "resume": "L'équipe de Kotohiro Nomura casse les liaisons ester du PET par transestérification, avec un catalyseur au titane sans acide ni base, et récupère téréphtalates et éthylène glycol ; le coton reste intact. La conversion est dite « quantitative », mais l'article ne donne ni conditions, ni rendement chiffré, ni échelle.",
+   "source": "Phys.org (étude JACS Au)",
+   "theme": "Chimie · Recyclage du polyester",
+   "url": "https://phys.org/news/2026-12-titanium-catalyst-polyester-bottles-reusable.html",
+   "autres": [],
+   "acces": "ouvert"
+  },
+  {
+   "id": "carnet-2026-12-28-04",
+   "titre": "Un test de grippe lisible au smartphone détecte l'enzyme du virus par une molécule volatile",
+   "resume": "À Aarhus, l'enzyme virale libère dans un premier puits une molécule volatile qui active, dans un second, une réaction produisant de la lumière captée par un téléphone. Plus sensible qu'un test domestique courant et moins que la PCR, sans chiffres ; la molécule est toxique et aucune validation clinique n'est décrite.",
+   "source": "Phys.org (étude Advanced Functional Materials)",
+   "theme": "Santé · Diagnostic par relais volatil",
+   "url": "https://phys.org/news/2026-12-accidental-discovery-flu-airborne.html",
+   "autres": [],
+   "acces": "ouvert"
+  },
+  {
+   "id": "carnet-2026-12-28-05",
+   "titre": "Inde : la fibre optique des voies sert de capteur acoustique pour détecter les éléphants",
+   "resume": "Indian Railways déploie avec Sensonic et le RDSO une détection acoustique distribuée : la rétrodiffusion d'impulsions laser dans la fibre révèle les vibrations, triées par IA. Un pilote de 13 km a repéré 15 éléphants, confirmés à vue ; ni taux de détection ni fausses alarmes ne sont donnés.",
+   "source": "Railway Gazette International",
+   "theme": "Ferroviaire · Fibre optique comme capteur",
+   "url": "https://www.railwaygazette.com/technology/2026/12/13/listening-out-for-elephants-on-the-tracks-indian-railways-use-of-fibre-optic-sensing/",
+   "autres": [],
+   "acces": "ouvert"
+  },
+  {
+   "id": "carnet-2026-12-28-06",
+   "titre": "Tokamak HH70 : un plasma maintenu 19 835 secondes, au-delà du record de 2003",
+   "resume": "Energy Singularity (Shanghai) a maintenu un plasma 19 835 s dans HH70, tokamak à aimants supraconducteurs à haute température, contre 18 974 s pour TRIAM-1M (Japon, 2003). La température n'est pas donnée, rien n'est publié en revue, et le dispositif reste loin de produire de l'énergie.",
+   "source": "Singularity Hub",
+   "theme": "Énergie · Fusion par confinement magnétique",
+   "url": "https://singularityhub.com/2026/12/21/chinese-fusion-startup-breaks-23-year-old-record-for-longest-plasma-run/",
+   "autres": [],
+   "acces": "ouvert"
+  },
+  {
+   "id": "carnet-2026-12-28-v1",
+   "titre": "How the Computer Mouse Works - Computerphile",
+   "resume": "Dans cette vidéo de Computerphile, Steve Bagley explique le fonctionnement de la souris d'ordinateur. C'est une vidéo de fond de niveau introductif ; sa date et sa durée n'ont pas pu être vérifiées.",
+   "source": "Computerphile",
+   "theme": "Instruments · Capteurs de la vie courante",
+   "url": "https://www.youtube.com/watch?v=F8cpLd6KJWI",
+   "autres": [],
+   "acces": "ouvert"
+  },
+  {
+   "id": "carnet-2026-12-28-v2",
+   "titre": "⚡ La géothermie va-t-elle nous sauver ? -  Monsieur Bidouille",
+   "resume": "Monsieur Bidouille, vidéaste de vulgarisation technique sur l'énergie, interroge dans cette vidéo la place que peut prendre la géothermie, d'après son titre. Son contenu détaillé, sa date et sa durée n'ont pas pu être lus : à regarder avec cette réserve.",
+   "source": "Monsieur Bidouille",
+   "theme": "Énergie · Géothermie",
+   "url": "https://www.youtube.com/watch?v=q4xZArgOIWc",
+   "autres": [],
+   "acces": "ouvert"
+  }
+ ]
+}

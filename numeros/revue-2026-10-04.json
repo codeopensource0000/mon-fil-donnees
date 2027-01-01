@@ -1,0 +1,187 @@
+{
+ "liste": "revue",
+ "date": "2026-10-04",
+ "numero": 5,
+ "articles": [
+  {
+   "id": "revue-2026-10-04-01",
+   "titre": "Ukraine : la Russie frappe un deuxième grand pont de Kyiv, la circulation entre les deux rives est perturbée",
+   "resume": "Une frappe de drone a touché le pont Nord de Kyiv le 3 octobre, après cinq impacts sur le pont Sud en moins de 24 heures, selon le maire Vitali Klitschko, qui fait état de deux blessés. Le ministère russe de la Défense revendique la frappe en affirmant que le pont sert au transport de troupes et de matériel ukrainiens ; les autorités ukrainiennes disent que la capitale est coupée en deux.",
+   "source": "France 24",
+   "theme": "Ukraine · Conflit",
+   "url": "https://www.france24.com/en/europe/20261003-russia-strikes-another-major-bridge-in-kyiv",
+   "autres": [
+    {
+     "source": "France 24",
+     "url": "https://www.france24.com/en/europe/20261003-russia-strikes-another-major-bridge-in-kyiv"
+    },
+    {
+     "source": "ITV News",
+     "url": "https://www.itv.com/news/2026-10-03/russia-strikes-second-major-bridge-in-kyiv-as-six-killed-in-ukrainian-capital"
+    },
+    {
+     "source": "Euromaidan Press",
+     "url": "https://euromaidanpress.com/2026/10/03/russia-strikes-second-major-kyiv-bridge-in-two-days/"
+    }
+   ],
+   "acces": "ouvert"
+  },
+  {
+   "id": "revue-2026-10-04-02",
+   "titre": "Yémen : l'armée gouvernementale annonce 257 opérations contre les Houthis, dont des frappes sur Sanaa",
+   "resume": "Selon le porte-parole des forces gouvernementales, Majed Abdullah al-Nazili, 257 opérations ont tué au moins 700 combattants houthis et détruit 170 véhicules, avec un effort concentré autour de Taëz. Les Houthis revendiquent de leur côté une attaque contre un site d'Aramco en Arabie saoudite, selon The National.",
+   "source": "Al Jazeera",
+   "theme": "Yémen · Conflit",
+   "url": "https://www.aljazeera.com/news/2026/10/3/over-1500-houthi-casualties-in-past-24-hours-yemeni-army-says",
+   "autres": [
+    {
+     "source": "The National",
+     "url": "https://www.thenationalnews.com/news/gulf/2026/10/04/yemen-government-forces-strike-sanaa-and-saada-as-houthis-claim-aramco-attack/"
+    },
+    {
+     "source": "The Media Line",
+     "url": "https://themedialine.org/headlines/fighting-between-houthis-yemen-government-forces-kills-dozens/"
+    },
+    {
+     "source": "News.az",
+     "url": "https://news.az/news/yemeni-army-says-over-1-500-houthis-killed-or-wounded-in-24-hours"
+    }
+   ],
+   "acces": "ouvert"
+  },
+  {
+   "id": "revue-2026-10-04-03",
+   "titre": "Pakistan : frappes aériennes dans les provinces afghanes de Kunar et Helmand, bilans contradictoires",
+   "resume": "Le porte-parole taliban Zabihullah Mujahid affirme que des frappes pakistanaises dans la nuit du 30 septembre ont tué neuf personnes et en ont blessé onze dans les districts de Shultan et Chugam (Kunar) et de Garmser (Helmand). Islamabad déclare avoir visé des camps de groupes armés et tué 22 combattants ; la mission de l'ONU (Unama) appelle à la désescalade.",
+   "source": "Al Jazeera",
+   "theme": "Pakistan · Conflit",
+   "url": "https://www.aljazeera.com/news/2026/10/1/afghanistan-says-nine-killed-in-pakistani-air-raids-on-kunar-helmand",
+   "autres": [
+    {
+     "source": "The Tribune",
+     "url": "https://www.tribuneindia.com/news/afghan-civilian-casualties/9-killed-11-injured-in-pakistani-airstrikes-in-afghanistans-helmand"
+    },
+    {
+     "source": "Washington Times (AP)",
+     "url": "https://www.washingtontimes.com/news/2026/oct/1/pakistani-airstrikes-afghanistan-kill-10-civilians-kabul-says/"
+    },
+    {
+     "source": "Ariana News",
+     "url": "https://ariananews.af/eu-deplores-civilian-deaths-following-helmand-kunar-airstrikes"
+    }
+   ],
+   "acces": "ouvert"
+  },
+  {
+   "id": "revue-2026-10-04-04",
+   "titre": "Niger : le président algérien affirme avoir envoyé des avions de chasse pour faire échouer une tentative de coup d'État",
+   "resume": "Abdelmadjid Tebboune affirme que l'Algérie a envoyé des chasseurs au Niger pour contrer une tentative de coup d'État contre le président Abdourahamane Tiani, survenue les 28 et 29 août à Niamey. Le ministère algérien de la Défense avait annoncé le 30 août l'envoi de quatre Su-30 à la demande des autorités nigériennes.",
+   "source": "Yahoo News",
+   "theme": "Afrique · Niger · Sécurité",
+   "url": "https://www.yahoo.com/news/world/articles/algeria-sent-fighter-jets-niger-180308832.html",
+   "autres": [
+    {
+     "source": "TSA Algérie",
+     "url": "https://www.tsa-algerie.com/lalgerie-envoie-quatre-chasseurs-sukhoi-su-30-au-niger/"
+    },
+    {
+     "source": "Le360",
+     "url": "https://fr.le360.ma/monde/sahel-les-implications-de-lintervention-militaire-inedite-de-lalgerie-au-niger_ZADZ42A4OFEDLGKVDETNNIWXUA/"
+    },
+    {
+     "source": "Rio Times",
+     "url": "https://www.riotimesonline.com/algeria-deploys-fighter-jets-to-niger-after-coup-attempt/"
+    }
+   ],
+   "acces": "ouvert"
+  },
+  {
+   "id": "revue-2026-10-04-05",
+   "titre": "Colombie : la banque centrale relève son taux directeur à 12,25 %, contre l'attente du marché",
+   "resume": "Le conseil de la Banque de la République a relevé son taux de 25 points de base le 30 septembre, par quatre voix contre deux pour le maintien et une pour +50 points. L'inflation annuelle atteignait 6,2 % en août pour une cible de 3 % ; le marché attendait un maintien à 12 %.",
+   "source": "Banco de la República",
+   "theme": "Amériques · Colombie · Économie",
+   "url": "https://www.banrep.gov.co/en/news/board-directors/september-2026",
+   "autres": [
+    {
+     "source": "Central Banking",
+     "url": "https://www.centralbanking.com/central-banks/monetary-policy/monetary-policy-decisions/7977209/colombia-delivers-unexpected-25bp-rate-hike"
+    },
+    {
+     "source": "Infobae",
+     "url": "https://www.infobae.com/colombia/2026/09/30/banco-de-la-republica-subio-las-tasas-de-interes-en-colombia-pasaron-del-12-al-1225/"
+    },
+    {
+     "source": "Rio Times",
+     "url": "https://www.riotimesonline.com/colombia-interest-rate-12-25-percent-hike-expats-savers-2026/"
+    }
+   ],
+   "acces": "ouvert"
+  },
+  {
+   "id": "revue-2026-10-04-06",
+   "titre": "Indonésie : deux nouvelles îles apparaissent près du volcan Anak Krakatau après les éruptions de septembre",
+   "resume": "Le service géologique indonésien signale deux îles, à 760 m au nord-ouest et 495 m au sud-est du volcan, après des éruptions du 4 au 6 septembre qui ont accru sa superficie de 32,8 hectares. L'agence précise que des données supplémentaires sont nécessaires pour établir la nature de ces îles.",
+   "source": "VietnamPlus",
+   "theme": "Asie-Pacifique · Indonésie · Géologie",
+   "url": "https://en.vietnamplus.vn/indonesia-two-new-islands-emerge-near-anak-krakatau-volcano-after-eruptions-post352592.vnp",
+   "autres": [
+    {
+     "source": "RCTI+",
+     "url": "https://www.rctiplus.com/news/detail/inews/5481426/luas-gunung-anak-krakatau-bertambah-32-8-hektare-usai-erupsi--muncul-2-pulau-baru"
+    },
+    {
+     "source": "The Express Tribune",
+     "url": "https://tribune.com.pk/story/2627594/indonesias-mount-anak-krakatau-erupts-spews-rocks-volcanic-ash"
+    }
+   ],
+   "acces": "a_verifier"
+  },
+  {
+   "id": "revue-2026-10-04-07",
+   "titre": "Lettonie : la Liste unie du Premier ministre Kulbergs arrive en tête des législatives avec environ 35 % des voix",
+   "resume": "Avec 1 007 bureaux sur 1 059 dépouillés, la Liste unie recueille 35,3 %, devant La Lettonie d'abord (13,1 %), Pouvoir souverain (11,8 %), l'Alliance nationale (9 %), les Progressistes (7,4 %) et Nouvelle Unité (6,3 %). L'Union des Verts et des Paysans, à 4,5 %, reste sous le seuil de 5 % ; le nouveau Parlement siège le 3 novembre.",
+   "source": "LSM",
+   "theme": "Europe · Lettonie · Élection",
+   "url": "https://eng.lsm.lv/article/politics/election/04.10.2026-new-latvian-saeima-starts-to-shape-up-with-nearly-all-votes-counted.a666021/",
+   "autres": [
+    {
+     "source": "Al Jazeera",
+     "url": "https://www.aljazeera.com/news/2026/10/3/latvians-head-to-polls-with-security-and-cost-of-living-in-focus"
+    },
+    {
+     "source": "Nasha Niva",
+     "url": "https://nashaniva.com/amp/en/406010"
+    },
+    {
+     "source": "Mezha",
+     "url": "https://mezha.net/eng/news/4036dcf7_united_list_leads/"
+    }
+   ],
+   "acces": "indetermine"
+  },
+  {
+   "id": "revue-2026-10-04-08",
+   "titre": "Iran : Donald Trump dit avoir rejeté la proposition de rouvrir le détroit d'Ormuz ; Téhéran affirme n'avoir reçu aucune notification",
+   "resume": "Le président américain déclare samedi avoir rejeté le plan iranien, qui prévoyait la réouverture d'Ormuz et des pourparlers nucléaires sous sept jours en échange de la levée du blocus naval, d'allègements de sanctions et d'un cessez-le-feu incluant le Liban. Le ministre iranien Abbas Araghchi affirme qu'aucun rejet n'a été notifié par les canaux officiels et que son pays est prêt à une reprise de la guerre.",
+   "source": "CBC",
+   "theme": "Iran · Diplomatie",
+   "url": "https://www.cbc.ca/news/world/trump-rejects-iran-proposal-open-strait-of-hormuz-9.7359743",
+   "autres": [
+    {
+     "source": "Arab News",
+     "url": "https://www.arabnews.com/middle-east/why-trump-rejected-irans-hormuz-deal-but-kept-the-negotiating-channel-open-3003536"
+    },
+    {
+     "source": "PBS NewsHour",
+     "url": "https://www.pbs.org/newshour/world/trump-rejects-irans-proposal-to-reopen-the-strait-of-hormuz-and-other-middle-east-news"
+    },
+    {
+     "source": "NBC News",
+     "url": "https://www.nbcnews.com/world/iran/iran-says-choice-reopening-hormuz-rests-united-states-offer-rcna599956"
+    }
+   ],
+   "acces": "ouvert"
+  }
+ ]
+}

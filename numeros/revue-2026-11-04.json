@@ -1,0 +1,159 @@
+{
+ "liste": "revue",
+ "date": "2026-11-04",
+ "numero": 26,
+ "articles": [
+  {
+   "id": "revue-2026-11-04-01",
+   "titre": "États-Unis : les démocrates prennent le Sénat et la Chambre aux élections de mi-mandat",
+   "resume": "Selon l'AFP, les démocrates ont pris le contrôle du Sénat et de la Chambre des représentants lors du scrutin du 3 novembre, avec des gains au Texas, en Iowa, au Kansas et dans les Carolines ; le décompte final des sièges n'est pas connu. Donald Trump dit accepter les résultats et répète qu'il opposera son veto aux textes démocrates.",
+   "source": "France 24 (AFP)",
+   "theme": "États-Unis · Élections",
+   "url": "https://www.france24.com/en/live-news/20261104-democrats-win-us-house-in-growing-midterms-wave-against-trump",
+   "autres": [
+    {
+     "source": "Al Jazeera",
+     "url": "https://www.aljazeera.com/news/liveblog/2026/11/3/us-midterm-election-results-live-polls-to-start-closing-in-some-states"
+    },
+    {
+     "source": "CBC",
+     "url": "https://www.cbc.ca/news/world/livestory/us-midterm-election-results-live-updates-2026-9.7403367"
+    },
+    {
+     "source": "ABC News",
+     "url": "https://www.abc.net.au/news/2026-11-04/democrats-claim-victory-over-republicans-2026-midterm-elections/107338138"
+    }
+   ],
+   "acces": "ouvert"
+  },
+  {
+   "id": "revue-2026-11-04-02",
+   "titre": "Ukraine : frappes russes massives ; pourparlers annoncés à Abou Dabi les 10 et 11 novembre",
+   "resume": "Selon Volodymyr Zelensky, la Russie a lancé 289 drones et 17 missiles balistiques dans la nuit ; les autorités régionales font état de 29 morts à Zaporijjia. L'émissaire américain Steve Witkoff annonce des négociations de travail russo-ukrainiennes à Abou Dabi les 10 et 11 novembre, après la fin d'une trêve locale à Oleshky (Kherson).",
+   "source": "Euronews",
+   "theme": "Ukraine · Conflit",
+   "url": "https://www.euronews.com/2026/11/03/russia-pounds-ukraine-with-289-drones-and-17-ballistic-missiles-in-overnight-strikes-zelen",
+   "autres": [
+    {
+     "source": "Al Jazeera",
+     "url": "https://www.aljazeera.com/news/2026/11/3/at-least-73-injured-as-russia-bombs-ukrainian-hospital-and-power-plants"
+    },
+    {
+     "source": "Malay Mail (AFP)",
+     "url": "https://www.malaymail.com/amp/news/malaysia/2026/11/03/russia-strikes-kill-26-in-ukraine-dealing-fresh-blow-to-peace-hopes/241752"
+    }
+   ],
+   "acces": "ouvert"
+  },
+  {
+   "id": "revue-2026-11-04-03",
+   "titre": "Ormuz : frappes américaines sur l'île de Qeshm, Téhéran juge la réponse de Washington insuffisante",
+   "resume": "Donald Trump a confirmé des frappes contre une installation antiaérienne de l'île iranienne de Qeshm ; Washington les dit « défensives », après des tirs iraniens sur un appareil américain. Mohsen Rezaei, du Conseil suprême de sécurité nationale, juge « non convaincante » la réponse américaine à ses sept conditions ; le Qatar affirme que les discussions indirectes continuent.",
+   "source": "Al Jazeera",
+   "theme": "Iran · Ormuz",
+   "url": "https://www.aljazeera.com/news/2026/11/4/iran-says-us-reply-to-hormuz-plan-unconvincing-trump-confirms-strikes",
+   "autres": [
+    {
+     "source": "Middle East Eye",
+     "url": "https://www.middleeasteye.net/news/iran-says-us-ceasefire-proposal-insufficient-strikes-are-reported-qeshm-island"
+    },
+    {
+     "source": "Al Arabiya",
+     "url": "https://english.alarabiya.net/News/middle-east/2026/11/03/america-s-response-to-iran-s-demands-was-not-convincing-iranian-security-chief-says"
+    }
+   ],
+   "acces": "ouvert"
+  },
+  {
+   "id": "revue-2026-11-04-04",
+   "titre": "Sahara occidental : le Conseil de sécurité ne renouvelle pas le mandat de la Minurso",
+   "resume": "Le 30 octobre, aucun des deux projets de résolution n'a été adopté : le texte américain a recueilli 11 voix mais le veto de la Russie l'a bloqué, le texte russe n'en a obtenu que 3. Le mandat de la mission créée en 1991 n'a donc pas été reconduit.",
+   "source": "CGTN (Xinhua)",
+   "theme": "Afrique · Sahara occidental · ONU",
+   "url": "https://news.cgtn.com/news/2026-10-31/UN-Security-Council-fails-to-extend-mandate-of-Western-Sahara-mission-1RGp5XTQYxy/p.html",
+   "autres": [
+    {
+     "source": "TelQuel",
+     "url": "https://telquel.ma/2026/10/30/sahara-la-russie-torpille-les-avancees-sur-le-sahara_2016033"
+    },
+    {
+     "source": "TSA",
+     "url": "https://www.tsa-algerie.com/sahara-occidental-rabat-proclame-la-fin-du-dossier-onusien-sans-pouvoir-dessaisir-lonu/"
+    }
+   ],
+   "acces": "ouvert"
+  },
+  {
+   "id": "revue-2026-11-04-05",
+   "titre": "Venezuela : Marco Rubio reçoit à Washington le nouveau chef de la diplomatie, Oliver Blanco",
+   "resume": "La rencontre du 2 novembre est la première réunion bilatérale de ce niveau depuis la capture de Nicolás Maduro, selon Infobae. Le département d'État a réaffirmé son plan en trois phases (stabilisation, redressement économique et réconciliation, transition démocratique) ; aucun des deux responsables n'a fait de déclaration publique.",
+   "source": "Al Jazeera",
+   "theme": "Amériques · Venezuela · Transition",
+   "url": "https://www.aljazeera.com/news/2026/11/3/us-urges-venezuela-to-follow-phased-plan-for-democratic-transition",
+   "autres": [
+    {
+     "source": "Infobae",
+     "url": "https://www.infobae.com/estados-unidos/2026/11/02/marco-rubio-recibio-al-nuevo-canciller-de-delcy-rodriguez-en-su-primera-reunion-bilateral-desde-la-captura-de-maduro/"
+    },
+    {
+     "source": "Euronews (es)",
+     "url": "https://es.euronews.com/2026/11/02/rubio-reune-con-blanco-eeuu-para-acelerar-acuerdo-electoral-2027-con-gobierno-rodriguez"
+    }
+   ],
+   "acces": "ouvert"
+  },
+  {
+   "id": "revue-2026-11-04-06",
+   "titre": "Indonésie : trois généraux de police détenus pour des écoutes présumées visant le président",
+   "resume": "La police a annoncé le 3 novembre la détention de trois généraux, dont un ancien chef de la police nationale, soupçonnés d'avoir intercepté illégalement en 2025-2026 les communications du président Prabowo Subianto et d'autres personnalités. Le ministre coordinateur Yusril Ihza Mahendra dit que l'enquête n'a révélé aucun indice de trahison ; le mobile n'a pas été précisé.",
+   "source": "ABC News (Australie)",
+   "theme": "Asie-Pacifique · Indonésie · Justice",
+   "url": "https://www.abc.net.au/news/2026-11-04/indonesian-police-detained-over-alleged-wiretapping-of-president/107344464",
+   "autres": [
+    {
+     "source": "South China Morning Post",
+     "url": "https://www.scmp.com/news/asia/southeast-asia/article/3373180/indonesian-police-arrest-3-tapping-prabowos-phone"
+    }
+   ],
+   "acces": "ouvert"
+  },
+  {
+   "id": "revue-2026-11-04-07",
+   "titre": "Espagne : après la collision d'Urda (69 morts), le ministre des Transports refuse de démissionner",
+   "resume": "Une collision entre un AVE et un train Iryo près d'Urda (Tolède), le 28 octobre, a fait au moins 69 morts selon Euronews. Óscar Puente écarte sa démission et attribue la panne au système LZB et à une autorisation de redémarrage du centre de contrôle ; il devait s'expliquer devant la Diputación Permanente du Congrès le 3 novembre.",
+   "source": "Euronews (es)",
+   "theme": "Europe · Espagne · Transports",
+   "url": "https://es.euronews.com/2026/10/30/el-ministro-de-transportes-descarta-dimitir-accidente-urda",
+   "autres": [
+    {
+     "source": "Channel 4 News",
+     "url": "https://www.channel4.com/news/spain-train-crash-calls-for-countrys-transport-minister-oscar-puente-to-quit-after-69-killed"
+    },
+    {
+     "source": "TelQuel",
+     "url": "https://telquel.ma/instant-t/2026/10/29/espagne-le-bilan-de-la-collision-ferroviaire-grimpe-a-68-morts_2015482/"
+    }
+   ],
+   "acces": "ouvert"
+  },
+  {
+   "id": "revue-2026-11-04-08",
+   "titre": "Israël : Donald Trump annonce la fin de l'aide américaine après 2026, sans confirmation de Jérusalem",
+   "resume": "Donald Trump a déclaré sur Fox & Friends que Washington cesserait de financer Israël après la fin de l'année, environ 4 milliards de dollars par an selon lui, en vertu d'un accord conclu avec Benyamin Nétanyahou. Le bureau du premier ministre n'a pas confirmé ; c'est le Congrès qui vote les crédits.",
+   "source": "Al Jazeera",
+   "theme": "Moyen-Orient · Israël · États-Unis · Aide militaire",
+   "url": "https://www.aljazeera.com/news/2026/11/3/trump-announces-that-us-will-stop-paying-israel-after-year-end",
+   "autres": [
+    {
+     "source": "CBC",
+     "url": "https://www.cbc.ca/news/world/trump-israel-funding-united-states-9.7407009"
+    },
+    {
+     "source": "The National",
+     "url": "https://www.thenationalnews.com/news/us/2026/11/03/trump-says-us-will-end-4bn-in-annual-military-aid-to-israel/"
+    }
+   ],
+   "acces": "ouvert"
+  }
+ ]
+}

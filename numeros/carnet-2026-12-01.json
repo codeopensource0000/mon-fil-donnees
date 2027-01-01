@@ -1,0 +1,87 @@
+{
+ "liste": "carnet",
+ "date": "2026-12-01",
+ "numero": 17,
+ "articles": [
+  {
+   "id": "carnet-2026-12-01-01",
+   "titre": "Papeterie : sécher le papier à la vapeur surchauffée sur une ligne pilote en Finlande",
+   "resume": "Dans le projet SteamDry, le VTT a converti sa ligne pilote SAMPO (620 mm, 20 à 200 m/min) pour sécher la fibre avec de la vapeur surchauffée recirculée plutôt que de l'air chaud. L'objectif de 60 % d'énergie en moins au séchage n'est pas démontré et dépend de la réutilisation de la chaleur ; l'article est écrit par un partenaire.",
+   "source": "Innovation News Network",
+   "theme": "Papeterie · Séchage à la vapeur surchauffée",
+   "url": "https://innovationnewsnetwork.com/steamdry-moves-into-pilot-operation/75384",
+   "autres": [],
+   "acces": "ouvert"
+  },
+  {
+   "id": "carnet-2026-12-01-02",
+   "titre": "Paclitaxel : la voie de biosynthèse complète reconstituée dans une plante proche du tabac",
+   "resume": "L'équipe de Sotirios Kampranis a reconstitué dans Nicotiana benthamiana toute la voie menant au paclitaxel, en isolant des intermédiaires pour vérifier chaque étape. La teneur passe de 0,104 à 61,05 µg par gramme de plante sèche, proche de l'écorce d'if, mais une production viable demanderait d'intégrer la voie de façon stable au génome.",
+   "source": "Nature Asia (étude Nature Chemical Biology)",
+   "theme": "Biotechnologie · Biosynthèse du paclitaxel",
+   "url": "https://www.natureasia.com/en/info/press-releases/detail/9488",
+   "autres": [],
+   "acces": "casse"
+  },
+  {
+   "id": "carnet-2026-12-01-03",
+   "titre": "Himalaya : percement d'un tunnel ferroviaire de 6,6 km sous des habitations, par méthode NATM",
+   "resume": "Megha Engineering a terminé l'excavation d'un tunnel de 6,59 km sur la ligne Rishikesh–Karnaprayag, à l'explosif contrôlé (méthode NATM), sous peu de couverture et avec des infiltrations d'eau. L'article ne donne ni calendrier ni mesure de tassement, et les longueurs par côté totalisent 6,49 km.",
+   "source": "ETV Bharat",
+   "theme": "Génie civil · Tunnel ferroviaire par méthode NATM",
+   "url": "https://www.etvbharat.com/en/state/rishikesh-karnaprayag-rail-project-authorities-achieve-breakthrough-in-6-point-59-km-tunnel-enn26112803968",
+   "autres": [],
+   "acces": "ouvert"
+  },
+  {
+   "id": "carnet-2026-12-01-04",
+   "titre": "Deux réseaux de neurones prédisent les sauts d'électrons sur une surface de dioxyde de titane",
+   "resume": "À l'Institut de physique appliquée, un premier réseau prédit quand un électron quitte son site et un second où il se piège, en repérant les atomes porteurs d'électrons supplémentaires. Le suivi porte sur des durées environ 1 000 fois plus longues que le calcul quantique classique, sans perte notable de précision, testé seulement sur TiO₂(110), sans métriques d'erreur.",
+   "source": "TU Wien (étude ACS Nano)",
+   "theme": "Numérique & IA · Simulation de matériaux",
+   "url": "https://www.tuwien.at/en/tu-wien/news/news-articles/news/kuenstliche-intelligenz-die-elektronen-springen-laesst",
+   "autres": [],
+   "acces": "ouvert"
+  },
+  {
+   "id": "carnet-2026-12-01-05",
+   "titre": "Webb : un candidat « little red dot » à z = 10,36, 450 millions d'années après le Big Bang",
+   "resume": "Une équipe internationale a croisé l'imagerie infrarouge du JWST et une spectroscopie qui fixe à z = 10,36 la distance de l'objet, le candidat « little red dot » le plus lointain confirmé ainsi. Il reste un candidat : le lien avec un trou noir en croissance est une interprétation.",
+   "source": "Université de Tokyo (étude Astrophysical Journal Letters)",
+   "theme": "Astronomie · JWST, objets compacts du jeune univers",
+   "url": "https://www.s.u-tokyo.ac.jp/en/press/11294/",
+   "autres": [],
+   "acces": "ouvert"
+  },
+  {
+   "id": "carnet-2026-12-01-06",
+   "titre": "Radar Sentinel-1 : l'affaissement des sols aggrave le risque d'inondation de 20 villes africaines",
+   "resume": "Des milliers d'images radar Sentinel-1 cartographient le mouvement vertical du sol : environ 6 mm/an à Alexandrie et 5 mm/an à Lagos, ce qui relève de 36 % la montée relative du niveau de la mer projetée à Alexandrie en 2050. Les 7 millions de personnes exposées sont une projection sous hypothèses.",
+   "source": "Virginia Tech (étude Science Advances)",
+   "theme": "Observation de la Terre · Affaissement des sols côtiers",
+   "url": "https://news.vt.edu/articles/2026/11/science-sinking-african-coastal-cities.html",
+   "autres": [],
+   "acces": "ouvert"
+  },
+  {
+   "id": "carnet-2026-12-01-v1",
+   "titre": "How TSMC Uses Old Fabs to Make New Chips",
+   "resume": "La chaîne Asianometry explique comment TSMC gère ses lignes N10, N7 et N5 comme un seul parc de capacité et convertit les anciennes usines vers des nœuds plus récents. On en retire le lien avec les dépenses d'investissement, mais le résumé consulté est un texte tiers, pas la vidéo elle-même, et la durée n'est pas connue.",
+   "source": "Asianometry",
+   "theme": "Semi-conducteurs · Gestion des usines",
+   "url": "https://www.youtube.com/watch?v=cDxVYQrxeiQ",
+   "autres": [],
+   "acces": "ouvert"
+  },
+  {
+   "id": "carnet-2026-12-01-v2",
+   "titre": "New Austrian Tunneling Method | NATM Explained",
+   "resume": "La vidéo présente la méthode autrichienne de percement, qui fait porter la charge au terrain environnant, avec un cycle d'excavation, de boulonnage, de béton projeté et de mesure des déformations. Elle complète l'article sur le tunnel himalayen ; chaîne de vulgarisation généraliste, date et durée non vérifiées.",
+   "source": "Mining Videos",
+   "theme": "Génie civil · Méthode NATM",
+   "url": "https://www.youtube.com/watch?v=15tVdYcjWso",
+   "autres": [],
+   "acces": "ouvert"
+  }
+ ]
+}

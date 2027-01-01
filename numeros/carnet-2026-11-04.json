@@ -1,0 +1,77 @@
+{
+ "liste": "carnet",
+ "date": "2026-11-04",
+ "numero": 8,
+ "articles": [
+  {
+   "id": "carnet-2026-11-04-01",
+   "titre": "Bouée passerelle : relier un réseau acoustique de fond de mer à la surface",
+   "resume": "L'institut Fraunhofer FKIE et le centre WTD 71 de la Bundeswehr relient des nœuds de fond et des véhicules autonomes par ondes acoustiques, avec une bouée qui retransmet vers la surface par radio. Le taux de livraison des paquets atteint environ 90 % en essais en mer, mais le débit à 10 km reste souvent sous 200 bits/s et la bouée est un prototype.",
+   "source": "Tech Xplore (communiqué Fraunhofer)",
+   "theme": "Océan · Communication acoustique sous-marine",
+   "url": "https://techxplore.com/news/2026-11-buoys-communication-link-underwater-surface.html",
+   "autres": [],
+   "acces": "indetermine"
+  },
+  {
+   "id": "carnet-2026-11-04-02",
+   "titre": "Charge rapide : un solvant fluoré limite l'assèchement de l'électrode positive",
+   "resume": "À l'université du Maryland, l'équipe de Chunsheng Wang ajoute des groupes fluorés au solvant pour que celui-ci revienne plus vite vers l'électrode positive pendant la charge. Une cellule de 4 Ah atteint 80 % en 12,8 minutes, contre un objectif du département de l'Énergie américain de moins de 15 minutes, mais durée de vie et coût ne sont pas donnés.",
+   "source": "Tech Xplore, étude Science",
+   "theme": "Automobile · Charge rapide des batteries",
+   "url": "https://techxplore.com/news/2026-11-redesigning-batteries-ultrafast-evs.html",
+   "autres": [],
+   "acces": "indetermine"
+  },
+  {
+   "id": "carnet-2026-11-04-03",
+   "titre": "PFAS : rompre les liaisons carbone-fluor à 110 °C au lieu de 1 000 °C",
+   "resume": "À l'université de l'Utah, l'équipe de Ling Zang utilise des nucléophiles pour libérer le fluor de plusieurs PFAS, dont le PFOA et l'acide trifluoroacétique, sans catalyseur métallique ni atmosphère inerte. La température reste à 110 °C ou moins, contre 1 000 °C ou plus pour l'incinération, mais l'essai reste de laboratoire, sans rendement chiffré ni test sur de vrais déchets.",
+   "source": "Phys.org, étude Communications Chemistry",
+   "theme": "Dépollution · Destruction des PFAS",
+   "url": "https://phys.org/news/2026-11-pfas-temperature-destruction-method.html",
+   "autres": [],
+   "acces": "ouvert"
+  },
+  {
+   "id": "carnet-2026-11-04-04",
+   "titre": "Saumures de lac salé : des membranes sélectives pour séparer lithium et magnésium",
+   "resume": "À l'université de Kobe, l'équipe de Matsuyama Hideto fabrique des membranes à pores de 0,5 à 0,7 nm et les utilise en électrodialyse en trois étapes. Le rapport magnésium/lithium passe d'environ 40 à 0,08 et le carbonate de lithium atteint 99,5 % de pureté, mais les essais portent sur une saumure et de l'eau de mer simulée, pas sur des effluents réels.",
+   "source": "Tech Xplore, étude Science Advances",
+   "theme": "Mines et métaux · Lithium des saumures",
+   "url": "https://techxplore.com/news/2026-10-angstrom-scale-channels-membranes-recover.html",
+   "autres": [],
+   "acces": "indetermine"
+  },
+  {
+   "id": "carnet-2026-11-04-05",
+   "titre": "KM3NeT/ORCA : tester l'invariance de Lorentz avec des neutrinos atmosphériques",
+   "resume": "La collaboration KM3NeT analyse 5 828 neutrinos atmosphériques enregistrés en 1,4 an par six unités du détecteur ORCA, immergé en Méditerranée, pour chercher un écart aux lois de la physique. Aucune violation n'est trouvée et les limites obtenues sont jugées compétitives avec IceCube et Super-Kamiokande, mais le détecteur est encore partiel et les valeurs ne sont pas détaillées dans l'article.",
+   "source": "Phys.org, étude JCAP",
+   "theme": "Instrumentation · Télescope à neutrinos",
+   "url": "https://phys.org/news/2026-11-einstein-laws-bottom-mediterranean-sea.html",
+   "autres": [],
+   "acces": "ouvert"
+  },
+  {
+   "id": "carnet-2026-11-04-06",
+   "titre": "HyLight : des dirigeables autonomes pour inspecter les lignes électriques et les voies",
+   "resume": "La société française HyLight inspecte pour Enedis et SNCF Réseau des infrastructures avec des dirigeables d'hélium de 12 m, à pile à combustible, dont les trajectoires sont planifiées selon la météo. Elle annonce jusqu'à 350 km par jour contre environ 30 km pour un drone à rotors, mais le vent reste la contrainte et un pilote supervise encore les vols.",
+   "source": "IEEE Spectrum",
+   "theme": "Aéronautique · Dirigeables d'inspection",
+   "url": "https://spectrum.ieee.org/infrastructure-inspection-airship-hylight",
+   "autres": [],
+   "acces": "ouvert"
+  },
+  {
+   "id": "carnet-2026-11-04-v1",
+   "titre": "C&EN Uncovered: Can 'forever chemicals' be destroyed?",
+   "resume": "La revue Chemical & Engineering News examine dans cette vidéo si les PFAS peuvent être détruits, question que traite l'étude de l'Utah du jour. Seuls le titre et l'auteur ont été vérifiés : le détail des méthodes présentées, la date et la durée ne l'ont pas été.",
+   "source": "Chemical & Engineering News",
+   "theme": "Dépollution · Destruction des PFAS",
+   "url": "https://www.youtube.com/watch?v=8-TGvcG40w8",
+   "autres": [],
+   "acces": "ouvert"
+  }
+ ]
+}

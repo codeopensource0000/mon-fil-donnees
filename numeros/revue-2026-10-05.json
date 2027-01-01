@@ -1,0 +1,179 @@
+{
+ "liste": "revue",
+ "date": "2026-10-05",
+ "numero": 6,
+ "articles": [
+  {
+   "id": "revue-2026-10-05-01",
+   "titre": "Brésil : Flávio Bolsonaro devance Lula au premier tour, second tour le 25 octobre",
+   "resume": "Au premier tour du 4 octobre, Flávio Bolsonaro obtient 47,2 % des votes valides et Lula 44,9 %, selon les résultats rapportés par l'Agência Senado ; aucun candidat n'atteint 50 %. Les deux hommes s'affrontent au second tour le 25 octobre ; l'abstention (21,1 %) est la plus élevée au premier tour depuis 1998, selon le Rio Times.",
+   "source": "Agência Senado",
+   "theme": "Brésil · Élection",
+   "url": "https://www12.senado.leg.br/noticias/materias/2026/10/04/flavio-bolsonaro-e-lula-disputam-o-segundo-turno-das-eleicoes-para-presidente",
+   "autres": [
+    {
+     "source": "Rappler",
+     "url": "https://www.rappler.com/world/latin-america/flavio-bolsonaro-lula-da-silva-brazil-presidential-elections-first-round-results-2026/"
+    },
+    {
+     "source": "NPR",
+     "url": "https://www.npr.org/2026/10/04/nx-s1-5981181/brazil-presidential-lula-bolsonaro"
+    },
+    {
+     "source": "Business Standard",
+     "url": "https://www.business-standard.com/amp/world-news/flavio-bolsonaro-pushes-lula-to-brink-of-defeat-ahead-of-brazil-runoff-126100500081_1.html"
+    }
+   ],
+   "acces": "ouvert"
+  },
+  {
+   "id": "revue-2026-10-05-02",
+   "titre": "Éthiopie et Érythrée rompent leurs relations ; l'Égypte réunit un sommet régional à El-Alamein",
+   "resume": "Addis-Abeba a fermé son ambassade à Asmara et expulsé dix diplomates érythréens début octobre ; l'Érythrée a rompu ses relations, après des frappes de drones sur la capitale revendiquées par une source de l'opposition armée, selon Reuters. Le 4 octobre, l'Égypte, l'Érythrée, la Somalie et le Soudan ont publié à El-Alamein une déclaration commune.",
+   "source": "Al Jazeera",
+   "theme": "Éthiopie · Conflit",
+   "url": "https://www.aljazeera.com/news/2026/10/5/four-african-leaders-issue-joint-declaration-as-ethiopia-war-escalates",
+   "autres": [
+    {
+     "source": "Nation Africa",
+     "url": "https://nation.africa/kenya/news/africa/eritrea-cuts-ties-with-ethiopia-over-asmara-embassy-closure--5616978"
+    },
+    {
+     "source": "Ynet",
+     "url": "https://www.ynetnews.com/article/b1jsyuh9mg"
+    },
+    {
+     "source": "Daily News Egypt",
+     "url": "https://www.dailynewsegypt.com/2026/10/04/alamein-declaration-egypt-eritrea-sudan-and-somalia-forge-unified-front-on-red-sea-governance-state-sovereignty-and-nile-rights/"
+    }
+   ],
+   "acces": "ouvert"
+  },
+  {
+   "id": "revue-2026-10-05-03",
+   "titre": "Inde : troisième jour de manifestations pour la démission du chef de la Commission électorale",
+   "resume": "Le 4 octobre, des milliers de personnes ont manifesté à Delhi contre le commissaire électoral en chef Gyanesh Kumar ; des centaines ont été détenues, selon Al Jazeera et The Quint. L'opposition prévoit une marche vers la Commission le 5 octobre, le mouvement « Cockroach » un rassemblement le 10.",
+   "source": "Al Jazeera",
+   "theme": "Inde · Politique",
+   "url": "https://www.aljazeera.com/news/2026/10/4/mass-protests-demanding-poll-chief-resignation-shake-india-for-third-day",
+   "autres": [
+    {
+     "source": "The Quint",
+     "url": "https://www.thequint.com/amp/story/news/politics/delhi-protests-gyanesh-kumar-police-detentions-october-4"
+    },
+    {
+     "source": "ABC News",
+     "url": "https://www.abc.net.au/news/2026-10-05/india-investigates-sexual-harassment-cockroach-protests/107227464"
+    },
+    {
+     "source": "TimesLive",
+     "url": "https://www.timeslive.co.za/news/world/2026-10-04-why-protesters-want-indias-election-chief-gyanesh-kumar-to-resign/"
+    }
+   ],
+   "acces": "ouvert"
+  },
+  {
+   "id": "revue-2026-10-05-04",
+   "titre": "Guinée-Bissau : l'armée interdit le retour de l'ex-président Embaló avant la présidentielle",
+   "resume": "Dans un communiqué du 1er octobre, le Haut Commandement militaire affirme que les conditions du retour d'Umaro Sissoco Embaló, exilé au Maroc depuis son renversement en novembre 2025, ne sont pas réunies. L'ancien président annonçait son retour le 4 octobre pour être candidat à la présidentielle du 6 décembre ; l'armée invoque la sécurité nationale et l'ordre public.",
+   "source": "H24info",
+   "theme": "Afrique · Guinée-Bissau · Politique",
+   "url": "https://h24info.ma/monde/guinee-bissau-le-retour-dembalo-en-exil-au-maroc-bloque-par-la-junte-pour-raisons-de-securite-nationale/",
+   "autres": [
+    {
+     "source": "Média Guinée",
+     "url": "https://mediaguinee.com/2026/10/guinee-bissau-larmee-interdit-le-retour-au-pays-de-lancien-president-umaro-sissoco-embalo"
+    },
+    {
+     "source": "Conakry Infos",
+     "url": "https://conakryinfos.com/2026/10/02/guinee-bissau-la-junte-interdit-le-retour-de-lex-president-umaro-sissoco-embalo/"
+    }
+   ],
+   "acces": "ouvert"
+  },
+  {
+   "id": "revue-2026-10-05-05",
+   "titre": "Pérou : élections régionales et municipales pour 13 148 postes, dont 25 gouverneurs",
+   "resume": "Plus de 26 millions d'électeurs étaient appelés le 4 octobre à élire 25 gouverneurs régionaux, 196 maires provinciaux, 1 696 maires de district et des conseillers pour la période 2027-2030, selon Andina. Les résultats officiels n'étaient pas disponibles dans les sources consultées ; la course à la mairie de Lima oppose notamment Carlos Bruce, Daniel Urresti et Luis Rubio.",
+   "source": "Andina",
+   "theme": "Amériques · Pérou · Élection",
+   "url": "https://andina.pe/ingles/noticia-perus-erm-2026-find-out-how-many-authorities-will-be-elected-on-oct-4-1087569.aspx",
+   "autres": [
+    {
+     "source": "Bloomberg Línea",
+     "url": "https://www.bloomberglinea.com/latinoamerica/peru/este-es-el-cronograma-de-elecciones-regionales-y-municipales-2026-en-peru/"
+    },
+    {
+     "source": "Diario Correo",
+     "url": "https://diariocorreo.pe/peru/elecciones-regionales-y-municipales-2026-conoce-cuantos-gobernadores-alcaldes-y-regidores-seran-elegidos-noticia/"
+    },
+    {
+     "source": "Rio Times",
+     "url": "https://www.riotimesonline.com/latam-expat-nomad-daily-guide-for-sunday-october-4-2026/"
+    }
+   ],
+   "acces": "indetermine"
+  },
+  {
+   "id": "revue-2026-10-05-06",
+   "titre": "Corée du Sud : fuite de données de 25 000 clients de Shinhan Bank, inspection des régulateurs",
+   "resume": "Shinhan Bank a signalé la fuite de données d'environ 25 000 clients (noms, numéros de téléphone, revenus annuels, plafonds de prêt), selon le Korea Times et The Star ; les régulateurs financiers ont lancé une inspection d'urgence. Le président Lee Jae Myung a demandé des sanctions plus lourdes pour les entreprises victimes d'incidents répétés.",
+   "source": "The Korea Times",
+   "theme": "Asie-Pacifique · Corée du Sud · Cybersécurité",
+   "url": "https://www.koreatimes.co.kr/business/banking-finance/20261001/shinhan-bank-hit-by-data-breach-affecting-25000-customers",
+   "autres": [
+    {
+     "source": "The Star",
+     "url": "https://www.thestar.com.my/aseanplus/aseanplus-news/2026/10/01/over-25000-customers039-info-leaked-from-south-korea039s-shinhan-bank"
+    },
+    {
+     "source": "Herald Corp",
+     "url": "https://biz.heraldcorp.com/article/10890454"
+    }
+   ],
+   "acces": "ouvert"
+  },
+  {
+   "id": "revue-2026-10-05-07",
+   "titre": "Bosnie-Herzégovine : l'alliée de Dodik en tête pour le siège serbe ; participation de 42 %",
+   "resume": "Selon des résultats préliminaires sur près de 90 % des bulletins, Željka Cvijanović, alliée de Milorad Dodik, recueille plus de 55 % pour le siège serbe de la présidence, et Denis Bećirović est en tête pour le siège bosniaque. La participation est de 42 %, en baisse d'environ 8 points depuis 2022 ; Dodik, condamné l'an dernier, n'était pas candidat.",
+   "source": "Al Jazeera",
+   "theme": "Europe · Bosnie-Herzégovine · Élection",
+   "url": "https://www.aljazeera.com/news/2026/10/4/economic-woes-ethnic-rivalries-shape-bosnias-closely-watched-elections",
+   "autres": [
+    {
+     "source": "PBS NewsHour (AP)",
+     "url": "https://www.pbs.org/newshour/world/bosnia-votes-as-pro-russian-politician-looms-large-and-ethnic-tensions-simmer"
+    },
+    {
+     "source": "Sunday Guardian",
+     "url": "https://sundayguardianlive.com/world/bosnia-elections-result-live-updates-pro-russia-milorad-dodik-declares-victory-as-ally-zeljka-cvijanovic-leads-with-55-amid-ethnic-tensions-check-results-turnout-and-eu-membership-impact-298883/"
+    }
+   ],
+   "acces": "ouvert"
+  },
+  {
+   "id": "revue-2026-10-05-08",
+   "titre": "Syrie : des élèves kurdes boycottent les cours, le kurde étant limité à trois périodes par semaine",
+   "resume": "Des centaines d'élèves de Hassaké et de Kobané refusent d'entrer en classe pour la rentrée 2026-2027, selon The Syrian Observer, pour protester contre une décision du ministère de l'Éducation limitant l'enseignement du kurde à trois périodes par semaine. L'agence kurde ANHA indique que les protestations se poursuivaient le 4 octobre ; les manifestants demandent que le kurde redevienne langue d'enseignement.",
+   "source": "The Syrian Observer",
+   "theme": "Moyen-Orient · Syrie · Éducation",
+   "url": "https://syrianobserver.com/syrian-actors/hundreds-of-kurdish-students-boycott-classes-to-protest-cuts-to-kurdish-language-education.html",
+   "autres": [
+    {
+     "source": "The New Arab",
+     "url": "https://www.newarab.com/news/syrias-kurdish-fault-line-deepens-amid-rival-protests"
+    },
+    {
+     "source": "Rudaw",
+     "url": "https://rudaw.net/english/categories/syria/1079117"
+    },
+    {
+     "source": "Enab Baladi",
+     "url": "https://english.enabbaladi.net/archives/2026/08/syria-allows-kurdish-classes-in-public-private-schools/"
+    }
+   ],
+   "acces": "ouvert"
+  }
+ ]
+}

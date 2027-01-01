@@ -1,0 +1,87 @@
+{
+ "liste": "carnet",
+ "date": "2026-11-07",
+ "numero": 9,
+ "articles": [
+  {
+   "id": "carnet-2026-11-07-01",
+   "titre": "Prévision atmosphérique : des réseaux de neurones pour accélérer les ensembles de simulations",
+   "resume": "Des équipes du Lawrence Livermore National Laboratory entraînent des réseaux de neurones sur les sorties de modèles de type E3SM pour prédire l'évolution de l'atmosphère sans résoudre les équations physiques. Un ensemble de trois mois de calcul tient en un week-end, avec un accord « général » à 12 h face à SCREAM sur six sites ; aucune métrique chiffrée, et un émulateur ne dépasse pas son modèle d'origine.",
+   "source": "Phys.org (communiqué LLNL)",
+   "theme": "Climat · Émulateurs de modèles atmosphériques",
+   "url": "https://phys.org/news/2026-11-earth-atmosphere-emulators-enable-faster.html",
+   "autres": [],
+   "acces": "ouvert"
+  },
+  {
+   "id": "carnet-2026-11-07-02",
+   "titre": "Microplastiques dans l'air : un échantillonneur monté sur drone, testé près d'une autoroute",
+   "resume": "Une équipe du CIRES, du Brookhaven National Laboratory et de l'université de Rhode Island fixe un échantillonneur cyclone sur un petit drone pour capter des particules de 1 à 10 µm, puis les identifie une à une par type de plastique. Des microplastiques sont détectés vers 100 m d'altitude en zone très fréquentée ; preuve de concept sur deux sites du Colorado, vols de 25 minutes, sans concentrations publiées.",
+   "source": "Phys.org (étude Scientific Reports)",
+   "theme": "Écologie · Microplastiques atmosphériques",
+   "url": "https://phys.org/news/2026-11-method-microplastics-air-uncrewed-aerial.html",
+   "autres": [],
+   "acces": "ouvert"
+  },
+  {
+   "id": "carnet-2026-11-07-03",
+   "titre": "Mercure maya : des carottes de lac datent une pollution vieille de 2 000 ans",
+   "resume": "Des chercheurs de l'université d'Auburn datent au radiocarbone des carottes de sédiments de deux lacs du Yucatán et y dosent le mercure couche par couche. Le taux monte vers l'an 40 et atteint des niveaux jugés nocifs pour la vie aquatique pendant plusieurs siècles dans un des deux sites, avec disparition d'algues et de petits animaux ; le lien causal repose sur la concordance des dates, sur deux lacs seulement.",
+   "source": "Phys.org (étude Science Advances)",
+   "theme": "Archéologie · Géochimie des sédiments",
+   "url": "https://phys.org/news/2026-11-ancient-maya-mercury-severe-environmental.html",
+   "autres": [],
+   "acces": "ouvert"
+  },
+  {
+   "id": "carnet-2026-11-07-04",
+   "titre": "Emballage alimentaire : un film de caséine qui change de couleur quand la viande se dégrade",
+   "resume": "Une équipe de l'université de Kyushu combine caséine, pigments de soja noir et un cadre métallo-organique (ZIF-67) pour détecter l'ammoniac et les composés basiques libérés lors de l'altération. La meilleure formulation devient fluorescente sous UV à 365 nm dès le sixième jour de stockage réfrigéré du mouton ; un seul aliment testé, sans chiffres publiés, et coût et passage à l'échelle non évalués.",
+   "source": "Phys.org (étude Chemical Engineering Journal)",
+   "theme": "Emballage · Films indicateurs de fraîcheur",
+   "url": "https://phys.org/news/2026-11-smart-packaging-uv-meat-freshness.html",
+   "autres": [],
+   "acces": "ouvert"
+  },
+  {
+   "id": "carnet-2026-11-07-05",
+   "titre": "Miroirs plans pour l'ultraviolet : des cavités d'air gravées dans le silicium",
+   "resume": "À l'université de Stuttgart, des cavités elliptiques d'air d'environ 470 nm, gravées en une seule étape de lithographie dans du silicium, focalisent la lumière en jouant sur leur orientation, ce qui limite l'absorption du silicium dans l'UV. À 325 nm, des taches focales d'environ 1 µm sont obtenues, proches de la limite de diffraction jusqu'à une ouverture numérique de 0,15 ; une seule longueur d'onde testée, sans rendement publié.",
+   "source": "Phys.org (étude Advanced Photonics)",
+   "theme": "Semi-conducteurs · Optique ultraviolette sur silicium",
+   "url": "https://phys.org/news/2026-11-air-holes-silicon-wafers-flat.html",
+   "autres": [],
+   "acces": "ouvert"
+  },
+  {
+   "id": "carnet-2026-11-07-06",
+   "titre": "Un robot assemble de façon autonome une section de structure en orbite",
+   "resume": "Caltech, dans le projet ASTRA financé par la DARPA, a embarqué un bras qui prend poutres et joints dans des distributeurs pour monter lui-même des modules de treillis, sur un véhicule de Momentus lancé le 30 mars 2026. Un troisième module a été construit en orbite, mais seule la première section de l'antenne de 1,4 m a été réalisée, après des difficultés imprévues, et aucune précision n'est publiée.",
+   "source": "Phys.org (communiqué Caltech)",
+   "theme": "Robotique · Assemblage en orbite",
+   "url": "https://phys.org/news/2026-11-robot-successfully-space-autonomous-demo.html",
+   "autres": [],
+   "acces": "ouvert"
+  },
+  {
+   "id": "carnet-2026-11-07-v1",
+   "titre": "Numerical Weather Prediction explained",
+   "resume": "Le service météorologique irlandais explique ce qu'est la prévision numérique du temps, base des modèles dont les émulateurs du jour cherchent à accélérer le calcul. À regarder avant l'article : ce que la vidéo détaille n'a pas pu être relu ici, et sa durée et sa date ne sont pas indiquées.",
+   "source": "Met Éireann",
+   "theme": "Climat · Prévision numérique du temps",
+   "url": "https://www.youtube.com/watch?v=D7Efxcv-V-4",
+   "autres": [],
+   "acces": "ouvert"
+  },
+  {
+   "id": "carnet-2026-11-07-v2",
+   "titre": "How do climate models work?",
+   "resume": "Le Met Office britannique présente le fonctionnement des modèles climatiques, qui simulent le système terrestre sur ordinateur. Elle complète la vidéo précédente avec l'échelle du climat plutôt que du temps ; le contenu détaillé n'a pas été relu ici et la date n'est pas précisée.",
+   "source": "Met Office - Science and Services",
+   "theme": "Climat · Modèles climatiques",
+   "url": "https://www.youtube.com/watch?v=UIFUljuaUQo",
+   "autres": [],
+   "acces": "ouvert"
+  }
+ ]
+}

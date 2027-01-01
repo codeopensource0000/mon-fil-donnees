@@ -1,0 +1,187 @@
+{
+ "liste": "revue",
+ "date": "2027-01-01",
+ "numero": 46,
+ "articles": [
+  {
+   "id": "revue-2027-01-01-01",
+   "titre": "Liban : la FINUL conclut son mandat et entame un retrait prévu sur un an",
+   "resume": "Selon l'agence turque Anadolu, la Force intérimaire des Nations unies au Liban a conclu son mandat le 31 décembre et commence un retrait censé durer un an, en vertu des résolutions 2790 (2025) et 2844 (2026). Elle garde des tâches limitées, dont la protection des civils et le déminage, et António Guterres appelle à un retrait israélien au nord de la Ligne bleue.",
+   "source": "Anadolu",
+   "theme": "Liban · ONU",
+   "url": "https://aa.com.tr/en/middle-east/unifil-concludes-mandate-in-lebanon-begins-one-year-withdrawal-process/4176330",
+   "autres": [
+    {
+     "source": "Khaleej Times",
+     "url": "https://www.khaleejtimes.com/mena/un-official-lebanon-global-support-unifil-mandate-set-to-end"
+    },
+    {
+     "source": "Times of Israel",
+     "url": "https://www.timesofisrael.com/un-security-council-renews-unifil-mission-for-one-final-year-before-shutdown/amp/"
+    },
+    {
+     "source": "Al-Ahram",
+     "url": "https://english.ahram.org.eg/News/586229.aspx"
+    }
+   ],
+   "acces": "ouvert"
+  },
+  {
+   "id": "revue-2027-01-01-02",
+   "titre": "Niger : l'échéance d'expulsion des Mahamid est atteinte, des milliers de personnes ont fui",
+   "resume": "L'ordre donné par Niamey aux Mahamid, minorité arabe de la région de Diffa, de quitter le pays avant le 31 décembre arrive à échéance ; des milliers de personnes ont gagné le Nigeria et le Tchad, selon Africanews. Human Rights Watch avertit que certaines risquent l'apatridie, les papiers d'identité étant confisqués.",
+   "source": "Africanews",
+   "theme": "Niger · Migrations",
+   "url": "https://www.africanews.com/amp/2026/12/29/niger-expels-mahamid-arabs-as-thousands-flee-ahead-of-december-31-deadline/",
+   "autres": [
+    {
+     "source": "Human Rights Watch",
+     "url": "https://www.hrw.org/news/2026/12/22/niger-arab-community-faces-mass-expulsion"
+    },
+    {
+     "source": "Al Jazeera",
+     "url": "https://www.aljazeera.com/news/2026/12/21/why-mahamid-arabs-are-fleeing-niger-for-nigeria"
+    },
+    {
+     "source": "Arab News Pakistan",
+     "url": "https://www.arabnews.pk/world/niger-risks-making-expelled-mahamid-arabs-stateless-un-3010288"
+    }
+   ],
+   "acces": "ouvert"
+  },
+  {
+   "id": "revue-2027-01-01-03",
+   "titre": "Cuba rompt ses relations diplomatiques avec les États-Unis après la frappe sur La Havane",
+   "resume": "Le ministre cubain des Affaires étrangères, Bruno Rodríguez, a annoncé le 28 décembre la rupture des relations diplomatiques avec les États-Unis, après la frappe américaine sur La Havane ; Cuba demande des réunions d'urgence de l'ONU. Donald Trump dit avoir détruit un site de fabrication de drones d'attaque, ce que La Havane dément.",
+   "source": "Al Jazeera",
+   "theme": "Cuba · États-Unis · Diplomatie",
+   "url": "https://aljazeera.com/news/2026/12/28/cuba-warns-it-will-respond-forcefully-to-any-further-us-attacks",
+   "autres": [
+    {
+     "source": "Times of Israel",
+     "url": "https://www.timesofisrael.com/cuba-breaks-off-diplomatic-ties-with-us-following-american-airstrikes/"
+    },
+    {
+     "source": "Arab News",
+     "url": "https://arabnews.com/world/cuba-breaks-off-diplomatic-ties-with-us-foreign-minister-3018058"
+    },
+    {
+     "source": "Rio Times",
+     "url": "https://www.riotimesonline.com/latin-american-pulse-for-wednesday-december-30-2026/"
+    }
+   ],
+   "acces": "ouvert"
+  },
+  {
+   "id": "revue-2027-01-01-04",
+   "titre": "Congo-Brazzaville : le président gracie les opposants Jean-Marie Michel Mokoko et André Okombi Salissa",
+   "resume": "Denis Sassou-Nguesso a gracié les opposants Jean-Marie Michel Mokoko, condamné en 2018 à 20 ans de travaux forcés, et André Okombi Salissa, tous deux candidats à la présidentielle de 2016 ; ils ont été libérés fin décembre. Un porte-parole du gouvernement y voit un possible geste de réconciliation.",
+   "source": "Africanews",
+   "theme": "Afrique · Congo-Brazzaville · Politique",
+   "url": "https://www.africanews.com/amp/2026/12/30/congo-brazzaville-two-opposition-leaders-freed-after-presidential-pardon/",
+   "autres": [
+    {
+     "source": "Benin Web TV",
+     "url": "https://beninwebtv.bj/en/congo-brazzaville-opposition-figures-mokoko-and-okombi-salissa-freed-after-presidential-pardon/"
+    },
+    {
+     "source": "Rio Times",
+     "url": "https://www.riotimesonline.com/congo-brazzaville-pardons-mokoko-okombi-salissa/"
+    },
+    {
+     "source": "CrispNG",
+     "url": "https://crispng.com/africa-evening-wrap-december-30-2026/"
+    }
+   ],
+   "acces": "ouvert"
+  },
+  {
+   "id": "revue-2027-01-01-05",
+   "titre": "Chili : six usines d'eau potable de Santiago restent à l'arrêt à cause du manganèse du Mapocho",
+   "resume": "Aguas Andinas garde à l'arrêt six usines de production d'eau potable, qui desservent Las Condes, Lo Barnechea et Vitacura, jusqu'à une stabilité durable du manganèse du Mapocho, proche ou sous 0,6 mg/l selon l'entreprise. Elle affirme que l'eau du réseau reste conforme, l'approvisionnement passant par le Maipo et des puits, et n'annonce pas de date de redémarrage.",
+   "source": "El Mostrador",
+   "theme": "Amériques · Chili · Environnement",
+   "url": "https://www.elmostrador.cl/noticias/pais/2026/12/29/mapocho-aguas-andinas-mantiene-seis-plantas-paralizadas-y-exige-estabilidad-del-manganeso/",
+   "autres": [
+    {
+     "source": "La Tercera",
+     "url": "https://www.latercera.com/nacional/noticia/pese-a-evolucion-positiva-del-rio-mapocho-aguas-andinas-no-pondra-en-marcha-seis-plantas-detenidas-desde-crisis-de-los-bronces/"
+    },
+    {
+     "source": "Rio Times",
+     "url": "https://www.riotimesonline.com/santiago-water-firm-keeps-six-plants-shut/"
+    },
+    {
+     "source": "iAgua",
+     "url": "https://www.iagua.es/noticias/redaccion/chile-ordena-a-anglo-american-reducir-los-vertidos-de-su-mina-los-bronces-tras-la-parada-de-seis-potabilizadoras-en-santiago"
+    }
+   ],
+   "acces": "ouvert"
+  },
+  {
+   "id": "revue-2027-01-01-06",
+   "titre": "Pakistan : la banque centrale prévient de possibles suspensions de services bancaires en ligne",
+   "resume": "La State Bank of Pakistan a déclaré le 30 décembre que les dépôts restent sûrs mais que des banques et prestataires de paiement peuvent suspendre temporairement des services en ligne, après des pannes d'applications signalées le 29. Le Premier ministre Shehbaz Sharif a formé une équipe nationale sur la cybersécurité, réunie pour la première fois le 30.",
+   "source": "Dawn (Reuters)",
+   "theme": "Asie-Pacifique · Pakistan · Cybersécurité",
+   "url": "https://www.dawn.com/news/2054752/central-bank-says-customers-funds-bank-deposits-remain-safe-amid-reports-of-cyberattacks",
+   "autres": [
+    {
+     "source": "SCMP",
+     "url": "https://scmp.com/news/asia/south-asia/article/3379841/pakistan-central-bank-says-financial-firms-may-suspend-online-services-over-cyber-risks"
+    },
+    {
+     "source": "Khaleej Times",
+     "url": "https://www.khaleejtimes.com/asia/cybersecurity-threats-pakistan-says-bank-deposits-safe"
+    },
+    {
+     "source": "Deccan Herald",
+     "url": "https://deccanherald.com/world/pakistan/pakistan-central-bank-says-financial-firms-may-suspend-online-services-due-to-cyberrisks-4272285"
+    }
+   ],
+   "acces": "ouvert"
+  },
+  {
+   "id": "revue-2027-01-01-07",
+   "titre": "Russie : une attaque de drones ukrainienne sur Lgov (Koursk) fait au moins 18 morts, selon le gouverneur",
+   "resume": "Selon le gouverneur de Koursk, Alexandre Khinshtein, une attaque de drones ukrainienne le 30 décembre sur Lgov a tué au moins 18 personnes et en a blessé 40, touchant une épicerie, une gare routière et des commissariats. Meduza la décrit comme la plus meurtrière menée par l'armée ukrainienne en Russie depuis trois ans, à la veille de la deuxième trêve de fin d'année, entrée en vigueur à 23 h 01 heure de Kyiv.",
+   "source": "Arab News",
+   "theme": "Europe · Russie · Ukraine · Conflit",
+   "url": "https://www.arabnews.com/world/ukrainian-drone-attack-kills-18-in-russias-border-kursk-region-governor-says-3018343",
+   "autres": [
+    {
+     "source": "The Moscow Times",
+     "url": "https://www.themoscowtimes.com/2026/12/30/at-least-15-killed-in-ukrainian-strike-on-kursk-region-a812641"
+    },
+    {
+     "source": "Meduza",
+     "url": "https://meduza.io/en/news/2026/12/31/new-year-s-ceasefire-between-russia-and-ukraine-takes-effect"
+    }
+   ],
+   "acces": "indetermine"
+  },
+  {
+   "id": "revue-2027-01-01-08",
+   "titre": "Irak : huit attaques contre des pétroliers depuis le 15 décembre, arrestations dans Kataëb Hezbollah",
+   "resume": "Le Critical Threats Project compte huit attaques contre des pétroliers dans les eaux irakiennes depuis le 15 décembre ; un détenu de Kataëb Hezbollah en aurait revendiqué la responsabilité, selon des médias cités par le centre. Al Jazeera rapportait le 23 décembre que l'Irak, dont le pétrole fournit environ 90 % des recettes publiques, ne pouvait plus exporter.",
+   "source": "Critical Threats Project",
+   "theme": "Moyen-Orient · Irak · Milices",
+   "url": "https://www.criticalthreats.org/analysis/iran-update-december-29-2026",
+   "autres": [
+    {
+     "source": "Al Jazeera",
+     "url": "https://aljazeera.com/news/2026/12/23/drone-attacks-target-three-oil-tankers-near-basra-iraq-halts-oil-exports"
+    },
+    {
+     "source": "Cyprus Mail",
+     "url": "https://cyprus-mail.com/2026/12/23/three-oil-tankers-attacked-off-iraqs-basra-port"
+    },
+    {
+     "source": "Rudaw",
+     "url": "https://rudaw.net/english/categories/iraq/1080639/drones-strike-two-oil-tankers-off-southern-basra-port-armed-factions-suspected"
+    }
+   ],
+   "acces": "indetermine"
+  }
+ ]
+}

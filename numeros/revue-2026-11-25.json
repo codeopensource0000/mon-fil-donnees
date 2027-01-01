@@ -1,0 +1,155 @@
+{
+ "liste": "revue",
+ "date": "2026-11-25",
+ "numero": 33,
+ "articles": [
+  {
+   "id": "revue-2026-11-25-01",
+   "titre": "COP31 : la conférence d'Antalya s'achève sans accord, le projet de texte final est rejeté",
+   "resume": "Le projet de texte final de la COP31 à Antalya a été rejeté le 22 novembre, après 44 heures de prolongation, faute de mention explicite des énergies fossiles, selon ABC et The National. C'est la première conférence climat de l'ONU sans accord final depuis 2009 ; les présidences ne proposeront pas de nouveau texte.",
+   "source": "ABC News (Australie)",
+   "theme": "Monde · Climat · COP31",
+   "url": "https://www.abc.net.au/news/2026-11-23/cop31-talks-break-down-in-longest-ever-un-climate-debate/107414772",
+   "autres": [
+    {
+     "source": "The National",
+     "url": "https://www.thenationalnews.com/news/mena/2026/11/22/climate-talks-collapse-without-deal-at-cop31-in-turkey/"
+    },
+    {
+     "source": "ODI",
+     "url": "https://odi.org/en/insights/cop31-verdict-explosive-finish-a-wake-up-call-for-climate-talks/"
+    }
+   ],
+   "acces": "ouvert"
+  },
+  {
+   "id": "revue-2026-11-25-02",
+   "titre": "Ormuz : plus de 25 pétroliers touchés par des mines en une semaine, trafic en baisse de 40 %",
+   "resume": "Selon Al Jazeera, plus de 25 pétroliers ont été touchés en une semaine par des mines que l'Iran aurait posées ; les passages dans le détroit sont passés de 226 (1er-7 novembre) à 125 (17-23 novembre), d'après MarineTraffic. Le Brent cote 88,35 dollars, après un pic au-dessus de 120.",
+   "source": "Al Jazeera",
+   "theme": "Iran · Ormuz",
+   "url": "https://www.aljazeera.com/news/2026/11/24/hormuz-oil-traffic-is-down-40-percent-are-irans-tanker-attacks-working",
+   "autres": [
+    {
+     "source": "The Times of Israel",
+     "url": "https://www.timesofisrael.com/liveblog-november-24-2026/"
+    },
+    {
+     "source": "Al Arabiya",
+     "url": "https://english.alarabiya.net/News/middle-east/2026/11/25/iran-s-irgc-says-container-ship-hits-mine-in-unauthorized-route-near-strait-of-hormuz"
+    }
+   ],
+   "acces": "ouvert"
+  },
+  {
+   "id": "revue-2026-11-25-03",
+   "titre": "Ukraine : Poutine annonce une riposte « inévitable » après de nouvelles frappes sur des raffineries",
+   "resume": "Vladimir Poutine a déclaré le 24 novembre qu'une riposte était « inévitable » après des frappes ukrainiennes sur des raffineries, malgré l'appel de Donald Trump à s'en abstenir, selon Al Jazeera et Reuters. Deux sources du secteur citées par Reuters estiment que ces frappes ont réduit de 45 % le traitement de brut russe depuis fin octobre.",
+   "source": "Al Jazeera",
+   "theme": "Ukraine · Conflit",
+   "url": "https://www.aljazeera.com/news/2026/11/24/putin-says-kyiv-hit-russian-oil-plants-despite-trump-plea-vows-retaliation",
+   "autres": [
+    {
+     "source": "Tasnim",
+     "url": "https://www.tasnimnews.ir/en/news/2026/11/24/3757110/russia-so-far-sees-no-added-value-in-eu-participation-in-ukraine-talks-kremlin"
+    },
+    {
+     "source": "RBC-Ukraine",
+     "url": "https://newsukraine.rbc.ua/news/russia-makes-new-statement-on-ukraine-peace-1795522640.html"
+    }
+   ],
+   "acces": "ouvert"
+  },
+  {
+   "id": "revue-2026-11-25-04",
+   "titre": "Norvège : le séparatiste camerounais Lucas Cho Ayaba plaide non coupable à l'ouverture de son procès",
+   "resume": "Lucas Cho Ayaba, dirigeant séparatiste camerounais installé en Norvège, a plaidé non coupable le 24 novembre à Oslo, à l'ouverture de son procès pour complicité de crimes de guerre et de « terrorisme », selon Al Jazeera. Le parquet cite des messages WhatsApp comme preuve clé ; son avocat parle d'une lutte de libération.",
+   "source": "Al Jazeera",
+   "theme": "Afrique · Cameroun · Norvège · Justice",
+   "url": "https://www.aljazeera.com/news/2026/11/24/cameroon-separatist-leader-pleads-not-guilty-in-war-crimes-trial",
+   "autres": [
+    {
+     "source": "Koaci",
+     "url": "https://www.koaci.com/article/2026/10/21/cameroun/politique/cameroun-ayaba-cho-donneur-dordre-ambazonien-devant-la-justice-norvegienne-le-10-novembre_201835.html"
+    },
+    {
+     "source": "JusticeInfo",
+     "url": "https://www.justiceinfo.net/en/138481-norway-extends-detention-of-cameroon-separatist-leader.html"
+    }
+   ],
+   "acces": "ouvert"
+  },
+  {
+   "id": "revue-2026-11-25-05",
+   "titre": "Brésil : la Chambre adopte l'ajustement budgétaire du gouvernement, qui part à la sanction de Lula",
+   "resume": "La Chambre brésilienne a adopté le 23 novembre, par 353 voix contre 128, l'ajustement budgétaire du gouvernement, selon le Rio Times citant Agência Câmara ; le texte part à la sanction du président Lula. Il plafonne la hausse réelle des dépenses à 2 % au lieu de 2,5 %, pour 45 à 56 milliards de réais d'économies en 2027.",
+   "source": "The Rio Times",
+   "theme": "Amériques · Brésil · Budget",
+   "url": "https://www.riotimesonline.com/latin-american-pulse-for-tuesday-november-24-2026/",
+   "autres": [
+    {
+     "source": "Congresso Nacional",
+     "url": "https://www.congressonacional.leg.br/web/atividade/materias/-/materia/176328"
+    },
+    {
+     "source": "Economic News Brasil",
+     "url": "https://economicnewsbrasil.com.br/2026/11/18/senado-aprova-ajuste-fiscal-creditos-2027/"
+    }
+   ],
+   "acces": "ouvert"
+  },
+  {
+   "id": "revue-2026-11-25-06",
+   "titre": "Mines terrestres : 6 929 victimes en 2025, le plus haut niveau en cinq ans selon le Landmine Monitor",
+   "resume": "Le Landmine Monitor 2026, publié le 24 novembre, recense 6 929 victimes de mines et de restes explosifs en 2025, le plus haut niveau en cinq ans, dont environ 84 % de civils, selon Al Jazeera et l'AP. Le Myanmar compte 1 891 victimes, la Syrie 1 602, en hausse de plus de 50 %.",
+   "source": "Al Jazeera",
+   "theme": "Asie-Pacifique · Myanmar · Syrie · Mines",
+   "url": "https://www.aljazeera.com/news/2026/11/24/global-landmine-casualties-hit-a-five-year-high-driven-by-myanmar-syria",
+   "autres": [
+    {
+     "source": "The Times of Israel",
+     "url": "https://www.timesofisrael.com/liveblog-november-24-2026/"
+    },
+    {
+     "source": "The Monitor / Handicap International",
+     "url": "https://www.handicap-international.de/sn_uploads/de/document/Preliminary_Casualty_Data_June_2026_TheMonitor.pdf"
+    }
+   ],
+   "acces": "ouvert"
+  },
+  {
+   "id": "revue-2026-11-25-07",
+   "titre": "Portugal : le Parlement adopte le budget 2027 grâce à l'abstention du Parti socialiste",
+   "resume": "Le Parlement portugais a adopté le 24 novembre le budget 2027 : le PSD et le CDS ont voté pour, l'Initiative libérale et Chega contre, le PS et le JPP s'abstenant, selon Correio da Manhã. Le Premier ministre Luís Montenegro a jugé le PS et Chega « déloyaux, immatures et irresponsables » ; le texte part en promulgation.",
+   "source": "Correio da Manhã",
+   "theme": "Europe · Portugal · Budget",
+   "url": "https://www.cmjornal.pt/politica/detalhe/orcamento-do-estado-para-2027-aprovado-na-votacao-final-global",
+   "autres": [
+    {
+     "source": "Portugal Resident",
+     "url": "https://www.portugalresident.com/frankenstein-budget-approved-what-will-change-in-2027/"
+    },
+    {
+     "source": "Reuters (via Yahoo Finance)",
+     "url": "https://uk.finance.yahoo.com/news/portugals-2027-budget-bill-passes-185453236.html"
+    }
+   ],
+   "acces": "ouvert"
+  },
+  {
+   "id": "revue-2026-11-25-08",
+   "titre": "Israël : Gadi Eisenkot annonce un premier accord de coalition, avec le parti d'Avigdor Lieberman",
+   "resume": "Le parti Yashar de Gadi Eisenkot annonce un accord de coalition avec Notre Maison d'Avigdor Lieberman, le premier depuis les élections du 27 octobre, selon Al Jazeera. Chargé de former le gouvernement, Eisenkot dispose jusqu'au 6 décembre, prolongeable de 14 jours, et il lui faut 61 sièges sur 120 : Yashar en compte 21, Notre Maison 7.",
+   "source": "Al Jazeera",
+   "theme": "Moyen-Orient · Israël · Gouvernement",
+   "url": "https://www.aljazeera.com/news/2026/11/25/israels-eisenkot-secures-first-coalition-partner-in-bid-to-form-government",
+   "autres": [
+    {
+     "source": "The Times of Israel",
+     "url": "https://www.timesofisrael.com/liveblog-november-24-2026/"
+    }
+   ],
+   "acces": "ouvert"
+  }
+ ]
+}

@@ -1,0 +1,159 @@
+{
+ "liste": "revue",
+ "date": "2026-10-08",
+ "numero": 9,
+ "articles": [
+  {
+   "id": "revue-2026-10-08-01",
+   "titre": "Ukraine : frappe russe massive de missiles et de drones, au moins 20 morts selon Kyiv",
+   "resume": "La Russie a mené dans la nuit du 6 au 7 octobre une frappe massive de missiles et de drones sur Kyiv et une douzaine de régions ; le bilan provisoire est d'au moins 20 morts, selon les autorités ukrainiennes. Moscou affirme avoir visé l'industrie de défense, Volodymyr Zelensky cite notamment l'énergie.",
+   "source": "NBC News",
+   "theme": "Ukraine · Conflit",
+   "url": "https://www.nbcnews.com/world/ukraine/russian-strikes-ukrainian-cities-kill-21-major-attack-kyiv-rcna602068",
+   "autres": [
+    {
+     "source": "Al Jazeera",
+     "url": "https://www.aljazeera.com/news/2026/10/7/at-least-two-killed-in-kyiv-as-russia-launches-massive-attack-on-ukraine"
+    },
+    {
+     "source": "TVP World",
+     "url": "https://tvpworld.com/95797795/ukraine-2-dead-in-kyiv-as-russia-launches-massive-strike"
+    }
+   ],
+   "acces": "ouvert"
+  },
+  {
+   "id": "revue-2026-10-08-02",
+   "titre": "Ebola : le Kenya confirme un premier cas de virus Bundibugyo, un patient venu de RDC est mort",
+   "resume": "Le ministre kényan de la Santé, Aden Duale, a annoncé le 6 octobre la mort à Nairobi d'un Kényan vivant en RDC, arrivé le 3 octobre par l'Ouganda. Vingt-huit contacts et 23 passagers du même vol sont suivis ; la RDC compte plus de 8 000 cas confirmés selon ses autorités.",
+   "source": "TimesLIVE",
+   "theme": "Kenya · Santé publique",
+   "url": "https://www.timeslive.co.za/news/africa/2026-10-06-kenya-confirms-first-ebola-case-man-dies-after-returning-from-drc/",
+   "autres": [
+    {
+     "source": "Daily Monitor",
+     "url": "https://www.monitor.co.ug/uganda/news/kenya-confirms-first-death-from-bundibugyo-ebola-strain-as-contact-tracing-begins-5621442"
+    },
+    {
+     "source": "The Boston Globe",
+     "url": "https://www.bostonglobe.com/2026/10/06/world/kenya-ebola-case/"
+    }
+   ],
+   "acces": "ouvert"
+  },
+  {
+   "id": "revue-2026-10-08-03",
+   "titre": "Détroit d'Ormuz : le pétrolier On Peace est frappé au large d'Oman, des marins blessés évacués",
+   "resume": "Le pétrolier On Peace, sous pavillon panaméen, a été frappé le 6 octobre à environ 9 milles nautiques au large du Musandam, à Oman, et l'armée de l'air omanaise a évacué des marins blessés. Les sources consultées n'indiquent pas l'auteur de l'attaque, qui survient alors que Washington et Téhéran se disputent le contrôle du passage.",
+   "source": "Khaleej Times",
+   "theme": "Iran · Détroit d'Ormuz",
+   "url": "https://www.khaleejtimes.com/world/gulf/oman-evacuation-crew-members-tanker-attack-musandam",
+   "autres": [
+    {
+     "source": "Seatrade Maritime",
+     "url": "https://www.seatrade-maritime.com/security/at-least-12-seafarers-injured-in-hormuz-tanker-attack"
+    },
+    {
+     "source": "Al Jazeera",
+     "url": "https://www.aljazeera.com/news/2026/10/7/oman-evacuates-injured-crew-from-attacked-tanker-in-strait-of-hormuz"
+    }
+   ],
+   "acces": "ouvert"
+  },
+  {
+   "id": "revue-2026-10-08-04",
+   "titre": "Nigeria : un avion militaire s'écrase dans l'État d'Ondo, 32 morts, trois jours de deuil national",
+   "resume": "Un ATR-42 de l'armée de l'air nigériane, parti de Benin City pour Lagos, s'est écrasé le 5 octobre près d'Igbokoda (État d'Ondo) ; la présidence a confirmé la mort des 32 personnes à bord. Bola Tinubu a décrété trois jours de deuil national et ordonné une enquête, la cause restant inconnue.",
+   "source": "ThisDay",
+   "theme": "Afrique · Nigeria · Accident",
+   "url": "https://www.thisdaylive.com/2026/10/05/tinubu-declares-3-day-mourning-for-naf-personnel-who-died-in-plane-crash/",
+   "autres": [
+    {
+     "source": "The Star (Xinhua)",
+     "url": "https://www.thestar.com.my/news/world/2026/10/06/2nd-ld-nigerian-president-confirms-death-of-32-military-personnel-in-aircraft-crash"
+    },
+    {
+     "source": "Capital FM",
+     "url": "https://capitalfm.africa/nigeria-mourns-as-32-killed-in-military-plane-crash/"
+    }
+   ],
+   "acces": "ouvert"
+  },
+  {
+   "id": "revue-2026-10-08-05",
+   "titre": "Cuba : les nouvelles lois sur la migration entrent en vigueur le 1er novembre",
+   "resume": "Les lois cubaines sur la migration, la citoyenneté et l'étranger, publiées au Journal officiel en mai, s'appliqueront à partir du 1er novembre, selon un responsable du ministère de l'Intérieur. Elles suppriment l'obligation de revenir tous les deux ans, mais listent des motifs d'interdiction de sortie ou d'entrée que des organisations jugent trop larges.",
+   "source": "Telemundo (AP)",
+   "theme": "Amériques · Cuba · Loi",
+   "url": "https://www.telemundo.com/noticias/amp/rcna343773",
+   "autres": [
+    {
+     "source": "Cubanet",
+     "url": "https://www.cubanet.org/nuevas-leyes-migratorias-amplian-el-control-estatal-sobre-los-cubanos-dentro-y-fuera-de-la-isla/"
+    },
+    {
+     "source": "Periódico Cubano",
+     "url": "https://www.periodicocubano.com/nueva-ley-de-migracion-deja-en-manos-del-minint-quien-entra-y-quien-sale-de-cuba/"
+    }
+   ],
+   "acces": "ouvert"
+  },
+  {
+   "id": "revue-2026-10-08-06",
+   "titre": "Birmanie : Min Aung Hlaing en visite en Malaisie les 7 et 8 octobre, sur fond de retours de migrants",
+   "resume": "Selon le ministère malaisien des Affaires étrangères, le Premier ministre Anwar Ibrahim doit aborder avec Min Aung Hlaing le rapatriement de Birmans en situation irrégulière. Près de 1 500 migrants sont arrivés en Birmanie le 4 octobre ; des organisations de défense des droits avertissent que des Rohingyas pourraient être renvoyés.",
+   "source": "Malay Mail",
+   "theme": "Asie-Pacifique · Birmanie · Diplomatie",
+   "url": "https://www.malaymail.com/amp/news/malaysia/2026/10/06/myanmar-president-to-visit-malaysia-tomorrow-as-migrant-returns-draw-rights-groups-warnings/237968",
+   "autres": [
+    {
+     "source": "Khaleej Times",
+     "url": "https://www.khaleejtimes.com/world/asia/myanmar-leader-to-visit-malaysia-migrants-return"
+    },
+    {
+     "source": "Bernama",
+     "url": "https://bernama.com/en/world/news.php?id=2616246"
+    }
+   ],
+   "acces": "ouvert"
+  },
+  {
+   "id": "revue-2026-10-08-07",
+   "titre": "Royaume-Uni et Israël : le consulat britannique de Jérusalem doit fermer le 8 octobre",
+   "resume": "Israël a ordonné la fermeture du consulat britannique de Jérusalem, en réponse aux sanctions conduites par Londres après des violences de colons en Cisjordanie ; elle est annoncée pour le 8 octobre. Selon Reuters, la visite du conseiller Jonathan Powell n'a pas produit d'accord ; la presse rapporte que Londres expulserait des diplomates israéliens.",
+   "source": "Al-Monitor",
+   "theme": "Europe · Royaume-Uni · Diplomatie",
+   "url": "https://al-monitor.com/originals/2026/10/uk-security-adviser-visited-israel-bid-keep-jerusalem-consulate-open-sources-say",
+   "autres": [
+    {
+     "source": "Times of Israel",
+     "url": "https://www.timesofisrael.com/uk-threatens-to-expel-27-israeli-diplomats-if-jerusalem-consulate-is-shuttered-report/"
+    },
+    {
+     "source": "Citizen Digital",
+     "url": "https://citizen.digital/article/israel-orders-closure-of-uk-consulate-in-jerusalem-over-settlement-sanctions-n389808"
+    }
+   ],
+   "acces": "ouvert"
+  },
+  {
+   "id": "revue-2026-10-08-08",
+   "titre": "Arabie saoudite : les Houthis visent les aéroports de Jazan et de Najran, trois blessés",
+   "resume": "Dans la nuit du 5 au 6 octobre, des attaques ont touché les aéroports de Jazan et de Najran, dans le sud de l'Arabie saoudite ; l'autorité de l'aviation civile fait état de trois blessés légers et de dégâts matériels. Les Houthis revendiquent ces frappes, dans le contexte de l'offensive des forces yéménites soutenues par Riyad.",
+   "source": "TimesLIVE (Reuters)",
+   "theme": "Moyen-Orient · Yémen · Conflit",
+   "url": "https://www.timeslive.co.za/news/world/2026-10-06-two-saudi-airports-targeted-on-monday-as-fighting-with-yemens-houthis-escalates/",
+   "autres": [
+    {
+     "source": "Yeni Şafak",
+     "url": "https://en.yenisafak.com/amphtml/world/three-injured-in-houthi-attacks-on-saudi-airports-3724180"
+    },
+    {
+     "source": "Denver Gazette (AP)",
+     "url": "https://www.denvergazette.com/2026/10/06/houthis-strike-two-airports-in-saudi-arabia/"
+    }
+   ],
+   "acces": "ouvert"
+  }
+ ]
+}

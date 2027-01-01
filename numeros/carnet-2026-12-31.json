@@ -1,0 +1,87 @@
+{
+ "liste": "carnet",
+ "date": "2026-12-31",
+ "numero": 27,
+ "articles": [
+  {
+   "id": "carnet-2026-12-31-01",
+   "titre": "Mariana : des roches d'éruptions explosives prélevées vers 6 148 m par un robot téléguidé",
+   "resume": "Une équipe de l'université du Texas à Dallas a échantillonné l'avant-arc de Challenger Deep avec le véhicule téléguidé Jason/Medea, en sept plongées sur environ 300 km. Les roches pyroclastiques trouvées vers 6 148 m sont les plus profondes documentées à ce jour ; le robot ne descend pas sous 6 500 m et les sites d'éruption restent inconnus.",
+   "source": "ScienceDaily (étude Frontiers in Earth Science)",
+   "theme": "Océan · Volcanisme sous-marin",
+   "url": "https://www.sciencedaily.com/releases/2026/12/261208005148.htm",
+   "autres": [],
+   "acces": "ouvert"
+  },
+  {
+   "id": "carnet-2026-12-31-02",
+   "titre": "Eaux usées salines : trois ans de données d'une station à flottation et bioréacteur à membrane",
+   "resume": "Des chercheurs de l'université King Saud ont analysé les relevés 2019-2021 d'une station de 1 500 m³/j à Al-Hasa, qui combine flottation à air dissous et bioréacteur à membrane. La DCO baisse de 91,8 %, 71,5 % puis 94,5 % selon l'année, mais la salinité d'entrée dépasse de 4,6 à 6,5 fois la valeur de conception et n'est pas réduite.",
+   "source": "MDPI Membranes",
+   "theme": "Eau · Eaux usées industrielles salines",
+   "url": "https://www.mdpi.com/2077-0375/16/12/428",
+   "autres": [],
+   "acces": "ouvert"
+  },
+  {
+   "id": "carnet-2026-12-31-03",
+   "titre": "Aluminium lié par impact : cristalliser l'oxyde d'interface quadruple la contrainte mesurée",
+   "resume": "À Cornell, l'équipe de Mostafa Hassani a tiré des particules d'aluminium de 20 µm à environ 861 m/s sur une surface, puis traité l'assemblage à chaud pour cristalliser les fragments d'oxyde piégés. La contrainte mesurée atteint environ quatre fois celle de l'échantillon non traité, valeur qui reste une borne basse ; seul l'aluminium a été testé.",
+   "source": "Cornell Chronicle (étude Materials Today)",
+   "theme": "Industrie · Projection à froid",
+   "url": "https://news.cornell.edu/node/334037",
+   "autres": [],
+   "acces": "ouvert"
+  },
+  {
+   "id": "carnet-2026-12-31-04",
+   "titre": "Nanofabrication par conversion ascendante : état des lieux face à la polymérisation à deux photons",
+   "resume": "Des chercheurs de RMIT passent en revue dans Nature Photonics la nanofabrication où un matériau convertit de la lumière proche infrarouge en émission locale plus énergétique. Des motifs de 230 à 290 nm ont été obtenus et le coût d'équipement serait inférieur à celui de la polymérisation à deux photons, mais sans chiffre de coût ni passage à l'échelle démontré.",
+   "source": "Phys.org (revue Nature Photonics)",
+   "theme": "Optique · Nanofabrication laser",
+   "url": "https://phys.org/news/2026-12-nanomanufacturing-medical-devices.html",
+   "autres": [],
+   "acces": "ouvert"
+  },
+  {
+   "id": "carnet-2026-12-31-05",
+   "titre": "Combustible UO₂ dopé au chrome : une simulation situe l'effet des dopants aux joints de grains",
+   "resume": "Au MIT, Mack Wesley Cleveland et Ericmoore Jossou ont modélisé la ségrégation et la diffusion de défauts chargés dans trois joints de grains du dioxyde d'uranium dopé au chrome. Les dopants agiraient davantage aux joints qu'à l'intérieur des grains, contrairement à l'hypothèse admise ; le travail est numérique, sans chiffres publiés ni validation expérimentale.",
+   "source": "Phys.org (MIT News ; étude Acta Materialia)",
+   "theme": "Énergie · Combustible nucléaire",
+   "url": "https://phys.org/news/2026-12-materials-science-higher-burnup-fuels.html",
+   "autres": [],
+   "acces": "ouvert"
+  },
+  {
+   "id": "carnet-2026-12-31-06",
+   "titre": "Calcul optique : multiplier des matrices avec de la lumière, entre gains visés et coût de conversion",
+   "resume": "IEEE Spectrum décrit comment des entreprises font la multiplication matrice-vecteur avec des composants optiques, dont le coût énergétique croît avec la longueur du vecteur plutôt qu'avec son carré. Les gains visés vont de 10 à 80 fois face aux GPU, mais la conversion électrique-optique et les opérations non linéaires peuvent annuler l'avantage.",
+   "source": "IEEE Spectrum",
+   "theme": "Numérique · Calcul optique",
+   "url": "https://spectrum.ieee.org/optical-computing-ai",
+   "autres": [],
+   "acces": "ouvert"
+  },
+  {
+   "id": "carnet-2026-12-31-v1",
+   "titre": "Colloquium: Shanhui Fan, \"Computing with photonic structures\"",
+   "resume": "Colloque donné par Shanhui Fan sur le calcul avec des structures photoniques, où une structure optique linéaire effectue un produit matrice-vecteur par sa seule physique. On y retrouve le principe derrière l'article du jour ; le niveau est celui d'un colloque de physique et la date n'est pas précisée.",
+   "source": "UA OSC",
+   "theme": "Numérique · Calcul optique",
+   "url": "https://www.youtube.com/watch?v=_WKsLBCIwF8",
+   "autres": [],
+   "acces": "ouvert"
+  },
+  {
+   "id": "carnet-2026-12-31-v2",
+   "titre": "Simply Explained: What is Membrane Bioreactor (MBR)?",
+   "resume": "Introduction au bioréacteur à membrane, qui associe une étape biologique à boues activées et une filtration par membrane à la place du décanteur. Elle éclaire le procédé de l'article sur Al-Hasa ; c'est de la vulgarisation d'initiation, sans données chiffrées vérifiées.",
+   "source": "Simple Engineer | Civil Engineering Simplified",
+   "theme": "Eau · Bioréacteur à membrane",
+   "url": "https://www.youtube.com/watch?v=cBEM6cOltAE",
+   "autres": [],
+   "acces": "ouvert"
+  }
+ ]
+}

@@ -1,0 +1,87 @@
+{
+ "liste": "carnet",
+ "date": "2026-10-22",
+ "numero": 4,
+ "articles": [
+  {
+   "id": "carnet-2026-10-22-01",
+   "titre": "Saumure de dessalement : extraire le magnésium avec de l'étain liquide",
+   "resume": "À l'Institut des sciences de Tokyo, l'équipe de Masatoshi Kondo met la saumure au contact d'étain liquide à 573–673 K : l'eau s'évapore, les métaux sont absorbés, puis le magnésium précipite au refroidissement. Au laboratoire, le magnésium atteint environ 280 fois sa teneur initiale et plus de 99 % du magnésium absorbé est récupéré, mais sur 20 mL de saumure artificielle, avec 59 à 67 % seulement du chlore et du soufre éliminés.",
+   "source": "Tech Xplore (étude Desalination)",
+   "theme": "Eau · Dessalement et métaux",
+   "url": "https://techxplore.com/news/2026-10-liquid-metal-tin-desalination-brine.html",
+   "autres": [],
+   "acces": "indetermine"
+  },
+  {
+   "id": "carnet-2026-10-22-02",
+   "titre": "Navires à l'ammoniac : des catalyseurs pour traiter les gaz d'échappement",
+   "resume": "Le Korea Institute of Energy Research a conçu un catalyseur hybride qui retire oxydes d'azote et ammoniac imbrûlé en une seule couche, et un second qui décompose le protoxyde d'azote sans réducteur. Les essais montrent environ 99 % d'élimination, et une décomposition du N₂O à 350 °C, soit 100 °C sous les catalyseurs commerciaux ; ce sont des essais de laboratoire, sans durabilité ni test sur navire.",
+   "source": "Tech Xplore (étude Applied Catalysis B)",
+   "theme": "Transport maritime · Moteurs à ammoniac",
+   "url": "https://techxplore.com/news/2026-10-ammonia-fueled-ship-exhaust-treatment.html",
+   "autres": [],
+   "acces": "indetermine"
+  },
+  {
+   "id": "carnet-2026-10-22-03",
+   "titre": "Cimenteries : ce que dit la littérature sur les combustibles dérivés de déchets",
+   "resume": "Des chercheurs de l'Université d'Adélaïde ont analysé 211 articles (1991 à juillet 2025) sur l'usage de combustibles dérivés de déchets (RDF) pour remplacer le charbon dans les fours à ciment, un secteur à environ 8 % du CO₂ mondial. Ils relèvent une confusion entre RDF et combustible solide de récupération (SRF) et des normes de qualité disparates, mais cette revue ne chiffre ni les réductions d'émissions ni les coûts.",
+   "source": "Tech Xplore (revue Int. J. of Building Pathology and Adaptation)",
+   "theme": "Cimenteries · Combustibles de substitution",
+   "url": "https://techxplore.com/news/2026-10-fuel-cement-carbon-footprint.html",
+   "autres": [],
+   "acces": "indetermine"
+  },
+  {
+   "id": "carnet-2026-10-22-04",
+   "titre": "Tissus absorbant le son : explorer les motifs de tissage avec l'IA et la symétrie",
+   "resume": "Des équipes de l'Université du Tohoku, du RIKEN iTHEMS et de l'École Centrale de Lyon/CNRS classent des motifs de tissage par symétrie, puis entraînent un modèle sur des simulations acoustiques détaillées pour cribler les candidats. La prédiction s'écarte de moins de 5 % de la simulation fine et prend moins d'une minute contre plus d'une heure, mais seuls des résultats simulés sont présentés, sans prototype tissé.",
+   "source": "Tech Xplore",
+   "theme": "Textile technique · Absorption acoustique",
+   "url": "https://techxplore.com/news/2026-10-ai-symmetry-absorbing-fabrics.html",
+   "autres": [],
+   "acces": "indetermine"
+  },
+  {
+   "id": "carnet-2026-10-22-05",
+   "titre": "Un transistor unique qui mémorise et traite le signal, testé sur des électrocardiogrammes",
+   "resume": "À l'Université de Tokyo, l'équipe de Daisuke Kiriya traite seulement les contacts d'un transistor en MoS₂ avec AuCl₃, ce qui piège des charges et module la barrière de Schottky de 40,8 à 196 meV. Utilisé comme réservoir de calcul, un seul composant distingue battements normaux et ectopiques avec 93,9 % de précision, sans comparaison avec d'autres méthodes et sur une seule tâche à deux classes.",
+   "source": "Tech Xplore (étude ACS Nano)",
+   "theme": "Électronique · Transistors à mémoire",
+   "url": "https://techxplore.com/news/2026-10-transistor-combines-memory-brain.html",
+   "autres": [],
+   "acces": "indetermine"
+  },
+  {
+   "id": "carnet-2026-10-22-06",
+   "titre": "MMX : la sonde japonaise de retour d'échantillons de Phobos est lancée vers Mars",
+   "resume": "La JAXA a lancé MMX par une fusée H3 depuis Tanegashima le 20 octobre (heure du Japon) et confirmé sa séparation de l'étage supérieur ; la sonde emporte le rover franco-allemand Idefix, qui explorera Phobos une centaine de jours pour préparer l'atterrissage. Arrivée à Mars en 2027, échantillons attendus en Australie en 2031, et la quantité prélevée comme les sites d'atterrissage restent à préciser dans cet article.",
+   "source": "Interesting Engineering",
+   "theme": "Spatial · Exploration de Phobos",
+   "url": "https://interestingengineering.com/space/japan-mars-mission-phobos-samples",
+   "autres": [],
+   "acces": "payant"
+  },
+  {
+   "id": "carnet-2026-10-22-v1",
+   "titre": "Concrete's Greatest Weakness is Time",
+   "resume": "La chaîne d'ingénierie civile Practical Engineering, animée par Grady Hillhouse, examine la contrainte que représente le temps de prise du béton. Vidéo de fond qui complète l'article sur les cimenteries, avec une date et une durée que je n'ai pas pu vérifier.",
+   "source": "Practical Engineering",
+   "theme": "Construction · Béton",
+   "url": "https://www.youtube.com/watch?v=f2uad6LT9fo",
+   "autres": [],
+   "acces": "ouvert"
+  },
+  {
+   "id": "carnet-2026-10-22-v2",
+   "titre": "Why Every 3nm Process Node is Different",
+   "resume": "Asianometry décrit comment sont fabriqués les procédés de pointe actuels en semi-conducteurs et pourquoi les « 3 nm » diffèrent selon les fondeurs. Niveau soutenu et vocabulaire technique ; la date et la durée n'ont pas pu être vérifiées.",
+   "source": "Asianometry",
+   "theme": "Semi-conducteurs · Procédés de gravure",
+   "url": "https://www.youtube.com/watch?v=6dT-h74lPDc",
+   "autres": [],
+   "acces": "ouvert"
+  }
+ ]
+}

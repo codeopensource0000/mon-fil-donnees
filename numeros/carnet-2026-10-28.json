@@ -1,0 +1,87 @@
+{
+ "liste": "carnet",
+ "date": "2026-10-28",
+ "numero": 6,
+ "articles": [
+  {
+   "id": "carnet-2026-10-28-01",
+   "titre": "Cernay-lès-Reims : un site de batteries de 240 MW / 480 MWh inauguré dans la Marne",
+   "resume": "TagEnergy et la Banque des Territoires ont inauguré 140 conteneurs de batteries Tesla qui injectent 240 MW pendant deux heures, pour régler la fréquence et décaler l'énergie solaire de midi vers la pointe du soir. Les chiffres viennent des opérateurs, et ce record de taille en France devrait être éphémère.",
+   "source": "Connaissance des énergies (AFP)",
+   "theme": "Énergie · Stockage par batteries",
+   "url": "https://www.connaissancedesenergies.org/afp/le-plus-grand-site-de-stockage-delectricite-par-batteries-en-france-inaugure-pres-de-reims-261001",
+   "autres": [],
+   "acces": "ouvert"
+  },
+  {
+   "id": "carnet-2026-10-28-02",
+   "titre": "Un laboratoire robotisé guidé par apprentissage actif cherche des revêtements anti-chaleur",
+   "resume": "Le centre CE-CSE a relié deux bras robotisés, un doseur de liquides et un four pour préparer, traiter et récupérer des échantillons de pyrochlores, candidats à des barrières thermiques de moteurs ; un algorithme d'apprentissage actif choisit les compositions suivantes. La chaîne complète fonctionne, mais l'article ne donne ni conductivité thermique, ni gain de débit face à la main.",
+   "source": "Phys.org (communiqué Université de Nottingham)",
+   "theme": "Matériaux · Laboratoire autonome",
+   "url": "https://phys.org/news/2026-10-ai-powered-robotic-laboratory-paves.html",
+   "autres": [],
+   "acces": "ouvert"
+  },
+  {
+   "id": "carnet-2026-10-28-03",
+   "titre": "Détecter un drone par le champ magnétique très basse fréquence de ses moteurs",
+   "resume": "Une équipe de Florida International University enregistre passivement le champ magnétique émis par les moteurs d'un drone avec une antenne dédiée, puis un modèle d'apprentissage en identifie le modèle. La précision atteint 98,52 % en extérieur, mais jusqu'à 15 mètres seulement, sur des micro-drones, sans comparaison chiffrée avec un radar.",
+   "source": "Tech Xplore · étude IEEE Sensors Journal",
+   "theme": "Mobilité · Détection de drones",
+   "url": "https://techxplore.com/news/2026-10-stealthy-tech-drones.html",
+   "autres": [],
+   "acces": "indetermine"
+  },
+  {
+   "id": "carnet-2026-10-28-04",
+   "titre": "Rubisco : 15 000 variantes bactériennes criblées pour réduire la réaction parasite avec l'oxygène",
+   "resume": "L'équipe de KTH a étiqueté chaque variante par un court code ADN pour suivre environ 15 000 mutants de l'enzyme qui fixe le CO₂, et deux d'entre eux réagissent moins avec l'oxygène. Ils perdent en efficacité sur le CO₂, les mutations utiles s'annulent souvent une fois combinées, et rien n'est encore testé dans une plante.",
+   "source": "Phys.org · étude Science Advances",
+   "theme": "Vivant · Enzymes de la photosynthèse",
+   "url": "https://phys.org/news/2026-10-climate-resilient-crops-mind-tackles.html",
+   "autres": [],
+   "acces": "ouvert"
+  },
+  {
+   "id": "carnet-2026-10-28-05",
+   "titre": "Un nez électronique testé à côté de chiens pisteurs sur une tombe clandestine",
+   "resume": "Des chercheurs de l'Université de technologie de Sydney ont fait échantillonner par leur nez électronique NOS.E un site de sépulture, pendant que des chiens policiers le fouillaient indépendamment. L'étude pilote ne publie aucun taux de détection ; ses auteurs demandent davantage de donneurs, de chiens et de visites, et voient l'appareil comme un complément aux chiens.",
+   "source": "Phys.org (communiqué UTS) · étude PLOS One",
+   "theme": "Instruments · Nez électronique",
+   "url": "https://phys.org/news/2026-10-electronic-nose-police-dogs.html",
+   "autres": [],
+   "acces": "indetermine"
+  },
+  {
+   "id": "carnet-2026-10-28-06",
+   "titre": "Fibres optiques en ZBLAN tirées sur l'ISS : 11,8 km, mais des impuretés qui limitent le gain",
+   "resume": "Flawless Photonics et l'Université d'Adélaïde ont tiré pendant un mois des préformes de ZBLAN sur l'ISS et obtenu 11,8 km de fibre dont 1,1 km continu. Les fibres à saut d'indice sont 80 % plus résistantes et perdent moins de lumière (gain estimé ×2, contre ×100 en théorie), mais les impuretés métalliques subsistent.",
+   "source": "IEEE Spectrum",
+   "theme": "Espace · Fabrication en orbite",
+   "url": "https://spectrum.ieee.org/zblan-fiber-optic-cables-iss",
+   "autres": [],
+   "acces": "ouvert"
+  },
+  {
+   "id": "carnet-2026-10-28-v1",
+   "titre": "Grid-Scale Energy Storage: 5 Technologies Explained",
+   "resume": "La vidéo compare cinq technologies de stockage à l'échelle du réseau avec leurs avantages et inconvénients, dans le cadre d'un cours sur les systèmes de stockage par batteries. Elle replace les batteries du site de Cernay-lès-Reims face aux autres filières ; le contenu détaillé et la date n'ont pas pu être vérifiés.",
+   "source": "Gaurav J - TheElectricalGuy",
+   "theme": "Énergie · Stockage par batteries",
+   "url": "https://www.youtube.com/watch?v=Q_3HIVWxJCw",
+   "autres": [],
+   "acces": "ouvert"
+  },
+  {
+   "id": "carnet-2026-10-28-v2",
+   "titre": "How RF Drone Detection Works",
+   "resume": "La vidéo présente la détection de drones par écoute de leurs liaisons radio avec le pilote, l'approche passive la plus répandue. Elle vient d'un fournisseur de systèmes de détection, donc à prendre comme présentation de principe, sans comparaison indépendante ; le contenu détaillé n'a pas pu être vérifié.",
+   "source": "AeroDefense",
+   "theme": "Mobilité · Détection de drones",
+   "url": "https://www.youtube.com/watch?v=PXRK_T-4Hh8",
+   "autres": [],
+   "acces": "ouvert"
+  }
+ ]
+}

@@ -1,0 +1,87 @@
+{
+ "liste": "carnet",
+ "date": "2026-12-16",
+ "numero": 22,
+ "articles": [
+  {
+   "id": "carnet-2026-12-16-01",
+   "titre": "Un crayon de combustible instrumenté réirradié dans le réacteur BR2 avant des essais de fusion",
+   "resume": "Dans le projet P2M de l'OCDE-AEN, un crayon d'UO2 à haut taux de combustion, doté d'un thermocouple, a été réirradié dans BR2 à environ 180 W/cm contre 120 W/cm avant. Il est resté étanche et a relevé jusqu'à 1 000 °C, mais un câble de capteur de pression a cédé ; les fusions sont prévues en 2028-2029.",
+   "source": "Nuclear News (ANS)",
+   "theme": "Nucléaire · Combustible irradié",
+   "url": "https://www.ans.org/news/article-8649/qualification-testing-advances-nea-fuel-melting-project/",
+   "autres": [],
+   "acces": "ouvert"
+  },
+  {
+   "id": "carnet-2026-12-16-02",
+   "titre": "Ballons stratosphériques ou satellites : deux architectures pour relier directement les téléphones",
+   "resume": "Margo Anderson compare des ballons à environ 20 km d'altitude et des satellites en orbite basse (330 à 600 km) pour relayer des téléphones ordinaires ; un essai SoftBank-Sceye a atteint 36 Mbit/s en descente et 4,8 en montée. La liaison montante reste faible et l'intérieur, où se fait 80 % de l'usage, est mal couvert.",
+   "source": "IEEE Spectrum",
+   "theme": "Télécoms · Connexion directe téléphone-satellite",
+   "url": "https://spectrum.ieee.org/direct-to-device-satellite-airship",
+   "autres": [],
+   "acces": "ouvert"
+  },
+  {
+   "id": "carnet-2026-12-16-03",
+   "titre": "Vitesse de flamme de mélanges décane-isooctane, pour modéliser les carburants d'aviation durables",
+   "resume": "À UBC Okanagan, des mesures laser de vitesse de flamme sur des mélanges de n-décane et d'iso-octane, qui imitent des carburants synthétiques, ont servi à tester un modèle chimique simplifié. En mélange pauvre, l'iso-octane ralentit la flamme et le modèle suit les tendances ; deux composés remplacent des carburants réels, sans valeurs chiffrées.",
+   "source": "Tech Xplore (étude Fuel)",
+   "theme": "Aéronautique · Combustion des carburants durables",
+   "url": "https://techxplore.com/news/2026-12-laser-aid-aviation-fuels.html",
+   "autres": [],
+   "acces": "ouvert"
+  },
+  {
+   "id": "carnet-2026-12-16-04",
+   "titre": "Récupérer l'or et le platine de déchets électroniques avec du gallium liquide et de la lumière",
+   "resume": "À l'université de Sydney, du gallium liquide remplace le mercure de l'amalgamation : il capte les métaux de composants électroniques, puis une réaction photothermique dans l'eau les sépare. Un cycle récupère en moyenne 95 % de l'or, 92 % du palladium, 85 % de l'argent et 84 % du platine ; essais de laboratoire, sans données de coût.",
+   "source": "Tech Xplore (étude Advanced Functional Materials)",
+   "theme": "Recyclage · Métaux précieux des déchets électroniques",
+   "url": "https://techxplore.com/news/2026-12-precious-metals-liquid-metal.html",
+   "autres": [],
+   "acces": "ouvert"
+  },
+  {
+   "id": "carnet-2026-12-16-05",
+   "titre": "Comment l'hydrogène fragilise un acier à haute résistance selon son état de déformation",
+   "resume": "À l'université Sophia, un acier martensitique chargé en hydrogène est déformé, figé à -196 °C, puis testé en traction et analysé par désorption thermique. La perte de ductilité reste de 5 à 10 % et se résorbe après vieillissement à 30 °C ; un seul acier et une seule teneur en hydrogène sont étudiés.",
+   "source": "Tech Xplore (étude International Journal of Plasticity)",
+   "theme": "Métallurgie · Fragilisation par l'hydrogène",
+   "url": "https://techxplore.com/news/2026-12-hydrogen-embrittlement-mechanisms-deformation-state.html",
+   "autres": [],
+   "acces": "ouvert"
+  },
+  {
+   "id": "carnet-2026-12-16-06",
+   "titre": "Une membrane au palladium détruit six PFAS au lieu de seulement les filtrer",
+   "resume": "À Arizona State University, des fibres creuses revêtues de palladium transforment de l'hydrogène en hydrogène réactif, qui casse les liaisons carbone-fluor des PFAS captés. En 58 jours, plus de 90 % de six PFAS ont été éliminés, avec 83 % du fluor retiré ; le palladium coûte cher et six composés sur des milliers sont testés.",
+   "source": "ScienceDaily (communiqué ASU, étude PNAS)",
+   "theme": "Dépollution · Destruction des PFAS",
+   "url": "https://sciencedaily.com/releases/2026/12/261207182504.htm",
+   "autres": [],
+   "acces": "ouvert"
+  },
+  {
+   "id": "carnet-2026-12-16-v1",
+   "titre": "Embracing Hydrogen Safely: Paving the Way to a Carbon-Free Industry",
+   "resume": "Rasa Changizi, ancienne de l'institut, y explique comment l'hydrogène se comporte dans les métaux et comment limiter les risques pour canalisations, réservoirs et fours. Elle donne le cadre de la fragilisation évoquée aujourd'hui ; la vidéo date de 2023 et sa durée n'a pas été vérifiée.",
+   "source": "Max Planck Institute for Sustainable Materials",
+   "theme": "Métallurgie · Hydrogène et matériaux",
+   "url": "https://www.youtube.com/watch?v=gynJ1x5-0Zc",
+   "autres": [],
+   "acces": "ouvert"
+  },
+  {
+   "id": "carnet-2026-12-16-v2",
+   "titre": "Starlink Explained",
+   "resume": "La chaîne présente l'architecture d'un satellite Starlink (réseau d'antennes, propulseurs ioniques) et pourquoi une orbite à 550 km donne 25 à 35 ms de latence contre environ 600 ms en orbite géostationnaire. Elle précède la connexion directe aux téléphones, et ses chiffres de déploiement sont anciens (60 satellites en 2019).",
+   "source": "Two Bit da Vinci",
+   "theme": "Télécoms · Constellations en orbite basse",
+   "url": "https://www.youtube.com/watch?v=LRayRAw465Q",
+   "autres": [],
+   "acces": "ouvert"
+  }
+ ]
+}

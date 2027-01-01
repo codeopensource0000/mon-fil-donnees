@@ -1,0 +1,87 @@
+{
+ "liste": "carnet",
+ "date": "2026-11-22",
+ "numero": 14,
+ "articles": [
+  {
+   "id": "carnet-2026-11-22-01",
+   "titre": "Petits robots agricoles à batterie : une modélisation de coûts et d'émissions, sans essais au champ",
+   "resume": "Des chercheurs modélisent un robot d'environ 200 kg qui prépare le sol, sème, désherbe, irrigue et fertilise, pour fraises, oignons, laitues et arachides. Les coûts modélisés vont de 76 % en dessous à 17 % au-dessus des références de la littérature, mais il s'agit d'un modèle sans récolte robotisée ni essais de terrain.",
+   "source": "Université de Münster, étude Nature Communications",
+   "theme": "Agriculture · Robots légers",
+   "url": "https://www.uni-muenster.de/news/view.php?cmdid=15737&lang=en",
+   "autres": [],
+   "acces": "ouvert"
+  },
+  {
+   "id": "carnet-2026-11-22-02",
+   "titre": "Euclid : première livraison de données DR1-Foundation, 1 900 degrés carrés de ciel",
+   "resume": "L'ESA et le consortium Euclid publient environ 10 000 images dans le visible (caméra VIS) et le proche infrarouge (spectrophotomètre NISP), avec des catalogues de plus de 900 millions de galaxies et plus de 160 millions de spectres. Cela couvre environ 14 % du ciel prévu ; les résultats cosmologiques attendent la version complète de juin 2027.",
+   "source": "Observatoire de Paris – PSL",
+   "theme": "Astronomie · Relevés du ciel",
+   "url": "https://observatoiredeparis.psl.eu/euclid-dr1-foundation-first.html",
+   "autres": [],
+   "acces": "ouvert"
+  },
+  {
+   "id": "carnet-2026-11-22-03",
+   "titre": "Moteur Prometheus : essais à feu avec une chambre fabriquée par projection à froid",
+   "resume": "Le moteur méthane-oxygène réutilisable d'ArianeGroup a effectué plusieurs essais à feu le 29 octobre sur le banc P5 du DLR, avec une chambre fabriquée en projetant de la poudre métallique à grande vitesse sur le corps de chambre. L'ESA annonce des réallumages sans démarreur haute pression, sans donner de poussée ni de durée.",
+   "source": "ESA",
+   "theme": "Fabrication · Projection à froid",
+   "url": "https://www.esa.int/media/first-prometheus-hot-fire-with-newly-produced-combustion-chamber",
+   "autres": [],
+   "acces": "ouvert"
+  },
+  {
+   "id": "carnet-2026-11-22-04",
+   "titre": "RMN de surface : polariser sans mettre l'agent en contact avec un catalyseur très réactif",
+   "resume": "L'équipe du CRMN adapte la polarisation nucléaire dynamique : la polarisation passe de particules polarisantes à la surface étudiée par relais solide-solide, sans que le radical touche l'échantillon. La méthode a été testée sur un seul catalyseur très réactif, et la page ne donne aucun facteur d'amplification du signal.",
+   "source": "ENS de Lyon, d'après un communiqué du CNRS",
+   "theme": "Instrumentation · RMN de surface",
+   "url": "https://www.ens-lyon.fr/actualite/recherche/caracteriser-la-surface-des-materiaux-sans-lalterer",
+   "autres": [],
+   "acces": "indetermine"
+  },
+  {
+   "id": "carnet-2026-11-22-05",
+   "titre": "Châssis de conteneurs de combustible usé : un alliage d'aluminium vieilli 10 000 heures à 150–240 °C",
+   "resume": "Le KIMS maintient un alliage d'aluminium de stockage à sec entre 150 et 240 °C pendant environ 10 000 heures et observe une baisse de résistance et de dureté. Un modèle d'équivalence temps-température doit prédire des décennies de vieillissement par des essais courts, mais l'article ne donne ni valeurs ni validation.",
+   "source": "Interesting Engineering, étude Int. J. Energy Research",
+   "theme": "Nucléaire · Stockage à sec",
+   "url": "https://interestingengineering.com/energy/10000-hours-degrades-aluminum-nuclear-fuel-casks",
+   "autres": [],
+   "acces": "payant"
+  },
+  {
+   "id": "carnet-2026-11-22-06",
+   "titre": "Ferries danois : 165 MWh de batteries LFP pour trois catamarans rapides en construction en Tasmanie",
+   "resume": "AYK Energy fournira trois systèmes de 55 MWh à chimie LFP pour les catamarans de Molslinjen (Jutland–Seeland), construits par Incat, avec Wärtsilä pour la propulsion. Le poids a décidé du choix, avec une offre concurrente de plus de 700 tonnes contre moins de 400 ; premier navire en service au premier trimestre 2028.",
+   "source": "electrive",
+   "theme": "Maritime · Batteries de navires",
+   "url": "https://electrive.com/2026/11/17/ayk-energy-expands-business-with-large-marine-battery-systems",
+   "autres": [],
+   "acces": "ouvert"
+  },
+  {
+   "id": "carnet-2026-11-22-v1",
+   "titre": "How Earthquake Bearings Work",
+   "resume": "Practical Engineering explique l'isolation à la base d'un bâtiment : allonger sa période propre avec des appuis en caoutchouc stratifié ou des appuis à pendule à friction, avec amortissement. On en retire aussi les contraintes pratiques (joints périphériques, raccords souples, réglage face aux séismes à longue période) ; le niveau reste introductif.",
+   "source": "Practical Engineering",
+   "theme": "Génie civil · Isolation parasismique",
+   "url": "https://www.youtube.com/watch?v=qt2j2gn0yWc",
+   "autres": [],
+   "acces": "ouvert"
+  },
+  {
+   "id": "carnet-2026-11-22-v2",
+   "titre": "The Wild Story of the Teton Dam Failure",
+   "resume": "Practical Engineering revient sur la rupture du barrage de Teton (États-Unis, 1976), à l'occasion de son cinquantième anniversaire. Je n'ai pas lu de description détaillée : à regarder pour l'étude d'un cas de défaillance d'ouvrage, en gardant à l'esprit que le contenu exact n'est pas vérifié.",
+   "source": "Practical Engineering",
+   "theme": "Eau · Barrages",
+   "url": "https://www.youtube.com/watch?v=J7ieKmP96Hc",
+   "autres": [],
+   "acces": "ouvert"
+  }
+ ]
+}

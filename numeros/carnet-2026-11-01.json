@@ -1,0 +1,87 @@
+{
+ "liste": "carnet",
+ "date": "2026-11-01",
+ "numero": 7,
+ "articles": [
+  {
+   "id": "carnet-2026-11-01-01",
+   "titre": "Vélocimétrie laser FLEET : mesurer un écoulement de plasma hypersonique sans sonde",
+   "resume": "Des impulsions laser femtoseconde dissocient l'azote de l'air dans une soufflerie à arc, et une caméra rapide suit la ligne lumineuse pour en déduire la vitesse, sans sonde. L'article ne donne pas de vitesses chiffrées ; le plasma peut saturer les capteurs et les essais au sol sont plus turbulents qu'en vol.",
+   "source": "Tech Xplore · étude Communications Engineering",
+   "theme": "Aéronautique · Mesure en écoulement hypersonique",
+   "url": "https://techxplore.com/news/2026-10-laser-pulses-track-extreme-airflow.html",
+   "autres": [],
+   "acces": "indetermine"
+  },
+  {
+   "id": "carnet-2026-11-01-02",
+   "titre": "Réseau électrique : des creux de fréquence chaque minute liés aux tests de batteries",
+   "resume": "Le centre de Jülich relie le creux de fréquence que TenneT observe chaque minute aux sites équipés de grands stockages par batteries, sur 80 points de mesure. En Irlande, l'amplitude a quadruplé entre 2016 et 2021 ; l'effet reste sans risque pour le réseau et d'autres appareils pilotés ne sont pas exclus.",
+   "source": "Tech Xplore · étude Nature Energy",
+   "theme": "Énergie · Fréquence du réseau",
+   "url": "https://techxplore.com/news/2026-10-mystery-fluctuations-power-grids.html",
+   "autres": [],
+   "acces": "indetermine"
+  },
+  {
+   "id": "carnet-2026-11-01-03",
+   "titre": "Dalles en béton armé : des équations pour prévoir le poinçonnement après perte d'un poteau",
+   "resume": "L'Université de Surrey propose des équations explicites estimant l'armature qui évite le poinçonnement d'une dalle après la perte soudaine d'un poteau. Elles reproduisent le type de rupture du parking de Santander (2020) ; la validation repose sur ce seul cas réel, sans erreur chiffrée.",
+   "source": "Tech Xplore · étude Structural Concrete",
+   "theme": "Construction · Effondrement progressif",
+   "url": "https://techxplore.com/news/2026-10-method-collapsing-column-failure.html",
+   "autres": [],
+   "acces": "indetermine"
+  },
+  {
+   "id": "carnet-2026-11-01-04",
+   "titre": "Drone et vision par ordinateur pour suivre la croissance de bovins sans pesée",
+   "resume": "Embrapa a filmé par drone, à 15 m, 110 bovins pendant 112 jours : un modèle détecte chaque animal (95,56 % de précision), un second suit le rapport largeur/longueur. La fenêtre d'abattage est repérée jusqu'à une semaine plus tôt ; un seul élevage, et l'économie extrapolée est une projection.",
+   "source": "Phys.org · étude Computers and Electronics in Agriculture",
+   "theme": "Agriculture · Élevage de précision",
+   "url": "https://phys.org/news/2026-10-drone-based-ai-tracks-cattle.html",
+   "autres": [],
+   "acces": "ouvert"
+  },
+  {
+   "id": "carnet-2026-11-01-05",
+   "titre": "Diamant : cartographier la contrainte autour d'une dislocation avec des centres NV, à 1 MPa près",
+   "resume": "Le NIMS lit la contrainte autour d'une dislocation avec les centres azote-lacune d'un film de diamant, par microscopie confocale et micro-ondes. La précision est d'environ 1 MPa, dix fois mieux que les méthodes usuelles selon l'article, et les constantes ajustées concordent avec le diamant massif ; une seule dislocation.",
+   "source": "Phys.org · étude Applied Physics Letters",
+   "theme": "Sciences · Capteurs quantiques en diamant",
+   "url": "https://phys.org/news/2026-10-diamond-defects-year-theory-crystal.html",
+   "autres": [],
+   "acces": "ouvert"
+  },
+  {
+   "id": "carnet-2026-11-01-06",
+   "titre": "Un écran tactile tissé dans une manche : 96 × 54 pixels en fibres LED, lavables",
+   "resume": "L'Université nationale de Singapour a thermo-étiré des LED soudées au laser en fibres de 1 mm ; 54 fibres de 96 LED forment un écran de 96 × 54 pixels à 30 images par seconde. Peu de changement après 50 lavages et 1 000 pliages à 5 mm de rayon ; prototype, sans données de consommation.",
+   "source": "Newswise (NUS) · étude Nature",
+   "theme": "Textile technique · Fibres électroniques",
+   "url": "https://www.newswise.com/articles/nus-researchers-thread-the-world-s-first-touchscreen-into-a-garment",
+   "autres": [],
+   "acces": "ouvert"
+  },
+  {
+   "id": "carnet-2026-11-01-v1",
+   "titre": "The Most Confusing Part of the Power Grid",
+   "resume": "Practical Engineering aborde le facteur de puissance, la notion qui distingue puissance utile et puissance échangée dans un réseau alternatif. Elle complète l'article sur la fréquence du réseau ; le niveau suppose quelques bases d'électricité et la date de mise en ligne varie selon les sources.",
+   "source": "Practical Engineering",
+   "theme": "Énergie · Facteur de puissance",
+   "url": "https://www.youtube.com/watch?v=ZwkNTwWJP5k",
+   "autres": [],
+   "acces": "ouvert"
+  },
+  {
+   "id": "carnet-2026-11-01-v2",
+   "titre": "How Electricity Gets to You",
+   "resume": "Wendover Productions présente, d'après son titre, le trajet de l'électricité jusqu'au consommateur, des centrales aux lignes de transport puis à la distribution. Vue d'ensemble utile avant les articles du jour, mais elle date de 2021 et ne couvre pas les évolutions récentes du stockage.",
+   "source": "Wendover Productions",
+   "theme": "Énergie · Transport et distribution",
+   "url": "https://www.youtube.com/watch?v=xhxo2oXRiio",
+   "autres": [],
+   "acces": "ouvert"
+  }
+ ]
+}

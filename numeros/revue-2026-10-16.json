@@ -1,0 +1,179 @@
+{
+ "liste": "revue",
+ "date": "2026-10-16",
+ "numero": 17,
+ "articles": [
+  {
+   "id": "revue-2026-10-16-01",
+   "titre": "Ukraine : Kiev reprend ses frappes sur des raffineries russes et abandonne la trêve énergétique",
+   "resume": "Des drones ukrainiens ont provoqué un incendie dans la raffinerie de Riazan le 15 octobre, selon les autorités russes, et Volodymyr Zelensky a déclaré que l'Ukraine en avait « fini » avec la trêve énergétique annoncée par Donald Trump. Reuters décrit la plus grave brouille entre Kiev et Washington depuis février 2022.",
+   "source": "NPR (AP)",
+   "theme": "Ukraine · Conflit",
+   "url": "https://www.npr.org/2026/10/15/g-s1-148194/russia-ukraine-war",
+   "autres": [
+    {
+     "source": "The Globe and Mail",
+     "url": "https://www.theglobeandmail.com/world/article-ukraine-resumes-strikes-on-russian-refineries/"
+    },
+    {
+     "source": "The Standard (Reuters)",
+     "url": "https://www.thestandard.com.hk/world/article/345649/Ukraine-hits-Russian-refinery-as-Zelensky-says-were-done-with-Trumps-energy-truce"
+    },
+    {
+     "source": "Washington Times (AP)",
+     "url": "https://www.washingtontimes.com/news/2026/oct/15/ukraine-abandons-truce-attacks-russian-oil-refinery-zelenskyy-says/"
+    }
+   ],
+   "acces": "ouvert"
+  },
+  {
+   "id": "revue-2026-10-16-02",
+   "titre": "Indonésie : les feux de forêt étendent leur brume à la Malaisie, à Singapour et au Timor oriental",
+   "resume": "Plus de 280 000 troubles respiratoires ont été recensés depuis le 18 août, selon les autorités indonésiennes ; le Timor oriental a fermé ses écoles trois jours dès le 15 octobre. L'Indonésie espère éteindre tous les feux en un mois et prévoit un essai de glace carbonique au Sumatra du Sud.",
+   "source": "ABC News (Australie)",
+   "theme": "Indonésie · Climat",
+   "url": "https://www.abc.net.au/news/2026-10-15/indonesian-fires-smoke-haze-dry-ice-deployment/107271748",
+   "autres": [
+    {
+     "source": "Bloomberg",
+     "url": "https://www.bloomberg.com/news/articles/2026-10-13/haze-from-indonesia-fires-hinders-efforts-to-battle-the-blazes"
+    },
+    {
+     "source": "Mothership",
+     "url": "https://mothership.sg/2026/10/indonesia-fires-haze-one-month/"
+    }
+   ],
+   "acces": "ouvert"
+  },
+  {
+   "id": "revue-2026-10-16-03",
+   "titre": "Éthiopie : l'armée atteint Zalambessa, à la frontière érythréenne ; Asmara dément toute incursion",
+   "resume": "Les troupes éthiopiennes sont arrivées le 13 octobre à Zalambessa, à la frontière érythréenne, selon six sources citées par Reuters, après la reprise des combats le 23 septembre avec la coalition dirigée par le TPLF. Des diplomates cherchent à éviter une guerre plus large entre les deux pays.",
+   "source": "BusinessDay (Reuters)",
+   "theme": "Éthiopie · Conflit",
+   "url": "https://www.businessday.co.za/world/africa/2026-10-13-ethiopian-troops-enter-town-on-border-with-eritrea-stoking-war-fears/",
+   "autres": [
+    {
+     "source": "Arab News Pakistan (Reuters)",
+     "url": "https://www.arabnews.pk/world/ethiopian-troops-enter-town-on-border-with-eritrea-stoking-war-fears-3004054"
+    },
+    {
+     "source": "Oman Observer",
+     "url": "https://www.omanobserver.om/ampArticle/1197831"
+    },
+    {
+     "source": "Africanews",
+     "url": "https://www.africanews.com/amp/2026/10/07/eritrean-troops-deploy-in-ethiopias-tigray-region-witnesses-say/"
+    }
+   ],
+   "acces": "ouvert"
+  },
+  {
+   "id": "revue-2026-10-16-04",
+   "titre": "Kenya : un deuxième cas d'Ebola (virus Bundibugyo) confirmé, l'Africa CDC envoie une équipe",
+   "resume": "Le ministère kényan de la Santé a confirmé le 14 octobre le cas d'un homme de 39 ans, proche parent du premier patient, mort après un voyage depuis la RDC via l'Ouganda ; l'homme est pris en charge dans un centre de traitement. Les autorités ont identifié 28 contacts et recherchent 23 passagers et membres d'équipage du même vol.",
+   "source": "Nairobi Law Monthly",
+   "theme": "Afrique · Kenya · Santé publique",
+   "url": "https://nairobilawmonthly.com/kenya-confirms-second-ebola-case/",
+   "autres": [
+    {
+     "source": "CNN",
+     "url": "https://www.cnn.com/2026/10/10/africa/kenya-ebola-cross-border-spread-intl"
+    },
+    {
+     "source": "Africa CDC",
+     "url": "https://africacdc.org/news-item/africa-cdc-expresses-solidarity-with-kenya-and-calls-for-stronger-regional-ebola-preparedness/"
+    },
+    {
+     "source": "East African Herald",
+     "url": "https://www.eastafricanherald.com/lifestyle/2026/10/14/kenya-confirms-second-ebola-case"
+    }
+   ],
+   "acces": "ouvert"
+  },
+  {
+   "id": "revue-2026-10-16-05",
+   "titre": "Pérou : un décret crée la commission permanente « Perú en Orden » contre l'insécurité",
+   "resume": "Le décret suprême 141-2026-PCM, publié le 14 octobre, crée une commission multisectorielle présidée par le président du Conseil des ministres, chargée de coordonner la réponse à l'insécurité citoyenne. Elle doit être installée sous dix jours ouvrables ; selon le Rio Times, elle propose des mesures mais ne conduit pas d'opérations de police.",
+   "source": "El Peruano",
+   "theme": "Amériques · Pérou · Sécurité",
+   "url": "https://elperuano.pe/noticia/306794-ejecutivo-crea-comision-multisectorial-de-alto-nivel-para-recuperar-la-seguridad-y-el-orden-publico",
+   "autres": [
+    {
+     "source": "Rio Times",
+     "url": "https://www.riotimesonline.com/peru-security-commission-2026/"
+    }
+   ],
+   "acces": "indetermine"
+  },
+  {
+   "id": "revue-2026-10-16-06",
+   "titre": "Russie : un journaliste japonais du Hokkaido Shimbun placé en détention pour espionnage présumé",
+   "resume": "Le FSB a annoncé l'arrestation de Yuki Imai, 34 ans, correspondant du Hokkaido Shimbun, remis en détention jusqu'au 12 décembre selon Interfax cité par la BBC. Tokyo a convoqué l'ambassadeur de Russie, demande un accès consulaire, et le journal dit vérifier les informations.",
+   "source": "Al Jazeera",
+   "theme": "Asie-Pacifique · Japon · Diplomatie",
+   "url": "https://www.aljazeera.com/news/2026/10/13/russia-arrests-japanese-reporter-for-alleged",
+   "autres": [
+    {
+     "source": "CPJ",
+     "url": "https://cpj.org/2026/10/russia-detains-japanese-journalist-on-suspicion-of-espionage/"
+    },
+    {
+     "source": "South China Morning Post",
+     "url": "https://www.scmp.com/news/world/russia-central-asia/article/3370789/russia-detains-japanese-journalist-suspicion-spying"
+    },
+    {
+     "source": "Meduza",
+     "url": "https://meduza.io/en/news/2026/10/13/russian-court-orders-japanese-journalist-held-on-espionage-charges"
+    }
+   ],
+   "acces": "ouvert"
+  },
+  {
+   "id": "revue-2026-10-16-07",
+   "titre": "Mer Noire : deux navires-citernes en feu près de la côte roumaine après des frappes de drones",
+   "resume": "Le Wine Trader (pavillon de Saint-Marin) a perdu sept de ses 12 membres d'équipage, portés disparus selon l'autorité navale roumaine, et les 17 marins du Yara J ont survécu. Au moins cinq autres cargos ont été touchés près des côtes roumaines et bulgares ces dix derniers jours, avec au moins 23 marins disparus ou morts.",
+   "source": "ABC News (Australie)",
+   "theme": "Europe · Roumanie · Mer Noire",
+   "url": "https://www.abc.net.au/news/2026-10-15/two-ships-ablaze-romanian-black-sea-sailors-missing/107272674",
+   "autres": [
+    {
+     "source": "Arab News",
+     "url": "https://www.arabnews.com/world/two-ships-ablaze-off-romanian-black-sea-coast-7-sailors-missing-3006550"
+    },
+    {
+     "source": "Kyiv Independent",
+     "url": "https://kyivindependent.com/7-sailors-missing-as-two-ships-off-romanian-black-sea-coast-catch-fire-amid-drone-incursion/"
+    },
+    {
+     "source": "Dawn",
+     "url": "https://www.dawn.com/news/2037483/7-sailors-missing-after-drones-hit-two-ships-near-romania"
+    }
+   ],
+   "acces": "ouvert"
+  },
+  {
+   "id": "revue-2026-10-16-08",
+   "titre": "Liban : le président Aoun demande à l'ONU de prolonger d'un an la FINUL, qui doit s'achever fin 2026",
+   "resume": "Le président Aoun a fait cette demande le 14 octobre à Jean-Pierre Lacroix, chef des opérations de paix de l'ONU ; Nabih Berri, président du Parlement, parle d'un « consensus » libanais. La résolution 2790 fixe la fin des opérations au 31 décembre 2026 ; les discussions au Conseil de sécurité commencent, sans vote rapporté.",
+   "source": "Arab News",
+   "theme": "Moyen-Orient · Liban · ONU",
+   "url": "https://www.arabnews.com/middle-east/lebanons-aoun-urges-unifil-mandate-extension-for-another-year-3006274",
+   "autres": [
+    {
+     "source": "Naharnet",
+     "url": "https://www.naharnet.com/stories/en/323107-un-peacekeeping-chief-meets-top-lebanese-leaders-as-unifil-mandate-nears-end"
+    },
+    {
+     "source": "Free Malaysia Today (AFP)",
+     "url": "https://www.freemalaysiatoday.com/category/world/2026/10/15/un-says-wants-stability-in-lebanon-as-end-of-peacekeepers-mandate-looms"
+    },
+    {
+     "source": "Nations unies",
+     "url": "https://press.un.org/en/2025/sc16159.doc.htm"
+    }
+   ],
+   "acces": "indetermine"
+  }
+ ]
+}

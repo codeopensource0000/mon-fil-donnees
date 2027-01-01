@@ -1,0 +1,175 @@
+{
+ "liste": "revue",
+ "date": "2026-11-13",
+ "numero": 29,
+ "articles": [
+  {
+   "id": "revue-2026-11-13-01",
+   "titre": "Iran : les Gardiens disent avoir visé un radar américain à Bahreïn ; Trump diffère des frappes",
+   "resume": "Les Gardiens de la révolution affirment avoir détruit un radar d'alerte avancée américain à Bahreïn, en représailles à une frappe contre une tour de télécommunications à Sirik. Donald Trump dit avoir différé de nouvelles frappes à la demande de pays du Golfe ; le blocus naval américain se poursuit.",
+   "source": "Al Jazeera",
+   "theme": "Iran · Bahreïn · Guerre",
+   "url": "https://www.aljazeera.com/news/2026/11/13/iran-says-it-struck-us-radar-site-in-bahrain",
+   "autres": [
+    {
+     "source": "Asharq Al-Awsat",
+     "url": "https://english.aawsat.com/gulf/5340688-irans-guards-say-they-targeted-us-radar-system-bahrain"
+    },
+    {
+     "source": "Al-Monitor",
+     "url": "https://www.al-monitor.com/originals/2026/11/irans-guards-say-they-targeted-us-early-warning-radar-bahrain"
+    }
+   ],
+   "acces": "ouvert"
+  },
+  {
+   "id": "revue-2026-11-13-02",
+   "titre": "Espagne : première grève générale en 14 ans sur le logement et les salaires, plus de 70 arrestations",
+   "resume": "Les syndicats CCOO et UGT ont mené le 11 novembre une grève de 24 heures sur le logement et les salaires, la première de cette ampleur depuis 2012 ; plus de 70 personnes ont été arrêtées lors d'affrontements à Madrid et Barcelone. Les syndicats parlent de succès, le patronat d'échec, avant les élections anticipées du 29 novembre.",
+   "source": "Euronews",
+   "theme": "Espagne · Social",
+   "url": "https://www.euronews.com/2026/11/12/spain-holds-its-first-general-strike-in-14-years-amid-mass-protests-and-police-charges",
+   "autres": [
+    {
+     "source": "Al Jazeera",
+     "url": "https://www.aljazeera.com/news/2026/11/11/spains-first-general-strike-in-14-years-begins"
+    },
+    {
+     "source": "France 24",
+     "url": "https://www.france24.com/en/europe/20261111-spain-general-strike-puts-housing-crisis-centre-upcoming-elections"
+    }
+   ],
+   "acces": "ouvert"
+  },
+  {
+   "id": "revue-2026-11-13-03",
+   "titre": "Indonésie : le vice-président Gibran Rakabuming Raka démissionne après un litige sur ses diplômes",
+   "resume": "Gibran Rakabuming Raka a remis le 12 novembre sa démission, acceptée « le cœur lourd » par le président Prabowo Subianto ; la Cour constitutionnelle et la Cour suprême avaient jugé en octobre que ses documents d'études ne remplissaient pas les conditions requises. L'Assemblée consultative doit élire un successeur, parmi deux candidats proposés par le président, sous 60 jours.",
+   "source": "Al Jazeera",
+   "theme": "Indonésie · Politique",
+   "url": "https://www.aljazeera.com/news/2026/11/12/indonesia-vice-president-resigns-amid-dispute-over-eligibility",
+   "autres": [
+    {
+     "source": "Antara",
+     "url": "https://en.antaranews.com/news/442083/mpr-says-gibrans-resignation-leaves-indonesias-vp-post-vacant"
+    },
+    {
+     "source": "South China Morning Post",
+     "url": "https://www.scmp.com/news/asia/southeast-asia/article/3374164/gibran-officially-resigns-indonesias-vice-president-after-degree-scandal"
+    },
+    {
+     "source": "The Star",
+     "url": "https://www.thestar.com.my/news/world/2026/11/12/indonesia-vp-gibran-hands-in-his-resignation-to-upper-house"
+    }
+   ],
+   "acces": "ouvert"
+  },
+  {
+   "id": "revue-2026-11-13-04",
+   "titre": "Afrique du Sud : l'ANC en tête des municipales mais à son plus bas niveau, coalitions à former",
+   "resume": "Les résultats définitifs des élections locales placent l'ANC en tête au niveau national, mais à son plus bas score en élection locale depuis 1994, environ 14 points sous celui de 2021 ; la DA est deuxième, le parti MK troisième. Les coalitions seront décisives dans les conseils sans majorité nette.",
+   "source": "Africanews",
+   "theme": "Afrique · Afrique du Sud · Élections",
+   "url": "https://www.africanews.com/2026/11/08/anc-leads-south-africas-local-polls-but-records-all-time-election-low-final-results/",
+   "autres": [
+    {
+     "source": "Al Jazeera",
+     "url": "https://www.aljazeera.com/news/2026/11/8/south-africas-anc-suffers-setback-in-local-elections"
+    },
+    {
+     "source": "EWN",
+     "url": "https://ewn.co.za/2026/11/09/anc-loses-significant-ground-in-2026-local-govt-elections"
+    },
+    {
+     "source": "Nation Africa",
+     "url": "https://nation.africa/africa/news/south-africa-s-anc-battered-by-local-election-losses-ahead-of-coalition-talks-5662746"
+    }
+   ],
+   "acces": "ouvert"
+  },
+  {
+   "id": "revue-2026-11-13-05",
+   "titre": "Haïti : la police dit reprendre le stade Sylvio-Cator aux gangs, des soldats salvadoriens le gardent",
+   "resume": "Selon France 24, la police haïtienne affirme avoir pris le 12 novembre le « plein contrôle » du stade Sylvio-Cator, tenu par des gangs depuis deux ans, avant que des soldats salvadoriens n'en prennent la garde. Le président salvadorien Nayib Bukele a envoyé environ 2 000 soldats après la disparition de quatre Salvadoriens de la force onusienne, le 18 octobre.",
+   "source": "France 24",
+   "theme": "Amériques · Haïti · Sécurité",
+   "url": "https://www.france24.com/en/americas/20261113-haitian-police-retake-national-stadium-from-gangs-after-two-years",
+   "autres": [
+    {
+     "source": "Al Jazeera",
+     "url": "https://www.aljazeera.com/news/2026/11/5/el-salvadors-bukele-touts-military-intervention-in-haiti"
+    },
+    {
+     "source": "South China Morning Post",
+     "url": "https://scmp.com/news/world/americas/article/3371862/el-salvador-deploys-special-forces-haiti-after-soldiers-seized-gangs"
+    },
+    {
+     "source": "Prensa Latina",
+     "url": "https://www.prensa-latina.cu/?p=1298890"
+    }
+   ],
+   "acces": "ouvert"
+  },
+  {
+   "id": "revue-2026-11-13-06",
+   "titre": "Malaisie : Najib Razak purge son reste de peine à domicile après une grâce conditionnelle",
+   "resume": "Najib Razak a été transféré le 10 novembre de prison à son domicile de Kuala Lumpur après une décision de la Haute Cour, un premier transfert ayant été suspendu le 6. L'assignation, jusqu'au 23 août 2028, ne couvre que sa peine réduite de six ans ; une condamnation à 15 ans dans un autre procès 1MDB est en appel.",
+   "source": "The Week (dépêche PTI/AP)",
+   "theme": "Asie-Pacifique · Malaisie · Justice",
+   "url": "https://www.theweek.in/wire-updates/international/2026/11/10/malaysia-s-ex-leader-najib-moved-from-prison-to-house-arrest-after-court-clears-transfer.html",
+   "autres": [
+    {
+     "source": "Al Jazeera",
+     "url": "https://www.aljazeera.com/news/2026/11/6/courts-grant-ex-malaysian-pm-najib-house-arrest-after-12m-royal-pardon"
+    },
+    {
+     "source": "South China Morning Post",
+     "url": "https://www.scmp.com/week-asia/politics/article/3373504/malaysias-najib-closer-house-arrest-umno-pays-us123-million-fine"
+    }
+   ],
+   "acces": "ouvert"
+  },
+  {
+   "id": "revue-2026-11-13-07",
+   "titre": "Italie : environ 6 300 écoles reçoivent des menaces d'attentat par courriel, nouvelle vague le 12",
+   "resume": "Le 11 novembre, environ 6 300 écoles italiennes ont reçu des courriels de menace d'attentat signés « Mikhail Andropov », et des centaines ont été évacuées ; une nouvelle vague a touché l'Italie et, selon le ministère de l'Éducation, deux écoles françaises le 12. Emmanuel Macron juge « trop tôt » pour dire si des puissances étrangères sont en cause.",
+   "source": "Euronews",
+   "theme": "Europe · Italie · France · Sécurité",
+   "url": "https://www.euronews.com/2026/11/12/italy-hit-by-second-day-of-school-bomb-threats-as-meloni-summons-opposition",
+   "autres": [
+    {
+     "source": "France 24",
+     "url": "https://www.france24.com/en/video/20261112-thousands-of-schools-evacuated-in-italy-as-bomb-threats-spread-across-europe"
+    },
+    {
+     "source": "BBC News",
+     "url": "https://www.bbc.co.uk/news/articles/cwz0k79pr8z2o"
+    },
+    {
+     "source": "Reuters",
+     "url": "https://www.reuters.com/world/several-italian-schools-evacuated-after-more-bomb-warnings-report-2026-11-12/"
+    }
+   ],
+   "acces": "ouvert"
+  },
+  {
+   "id": "revue-2026-11-13-08",
+   "titre": "Liban : l'ancien député irakien Ahmed al-Alwani retrouvé mort à Beyrouth, une enquête est ouverte",
+   "resume": "Le corps d'Ahmed al-Alwani, 57 ans, ancien député sunnite d'Anbar, a été retrouvé le 10 novembre au soir dans un appartement de Beyrouth ; la cause du décès n'est pas précisée. Le Premier ministre libanais Nawaf Salam promet que les responsables rendront des comptes, et Al Jazeera dit que Beyrouth a demandé à Damas l'extradition de suspects.",
+   "source": "Al-Monitor",
+   "theme": "Moyen-Orient · Liban · Irak · Enquête",
+   "url": "https://www.al-monitor.com/originals/2026/11/ex-iraqi-mp-ahmed-alwani-found-dead-lebanon-what-know",
+   "autres": [
+    {
+     "source": "Anadolu",
+     "url": "https://aa.com.tr/en/middle-east/former-iraqi-lawmaker-killed-in-beirut-probe-launched/4119598"
+    },
+    {
+     "source": "Rudaw",
+     "url": "https://rudaw.net/english/categories/iraq/1080111"
+    }
+   ],
+   "acces": "ouvert"
+  }
+ ]
+}

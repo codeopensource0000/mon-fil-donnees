@@ -1,0 +1,179 @@
+{
+ "liste": "revue",
+ "date": "2026-12-28",
+ "numero": 44,
+ "articles": [
+  {
+   "id": "revue-2026-12-28-01",
+   "titre": "Soudan et Éthiopie : Khartoum dénonce des frappes de drones venues d'Éthiopie, Addis-Abeba nie",
+   "resume": "Le ministère soudanais des Affaires étrangères accuse des drones partis d'Éthiopie d'avoir frappé des villages près de Doka (Gedaref) et le Nil Bleu ; selon Africanews, trois personnes sont mortes dans le Gedaref. Le Premier ministre éthiopien Abiy Ahmed refuse toute attaque depuis son territoire et a demandé aux Forces de soutien rapide de rester loin de la frontière.",
+   "source": "Al Jazeera",
+   "theme": "Soudan · Éthiopie · Frontière",
+   "url": "https://www.aljazeera.com/news/2026/12/24/ethiopias-abiy-warns-sudans-paramilitary-rsf-to-stay-away-from-border",
+   "autres": [
+    {
+     "source": "Africanews",
+     "url": "https://www.africanews.com/amp/2026/12/25/three-dead-as-sudan-army-says-rsf-attacked-from-ethiopia/"
+    },
+    {
+     "source": "Anadolu",
+     "url": "https://aa.com.tr/en/africa/sudan-says-2-drones-crossing-from-ethiopia-launched-7-missiles/4169539"
+    },
+    {
+     "source": "Al-Ahram",
+     "url": "https://english.ahram.org.eg/News/586626.aspx"
+    }
+   ],
+   "acces": "ouvert"
+  },
+  {
+   "id": "revue-2026-12-28-02",
+   "titre": "Pakistan et Afghanistan : frappes aériennes dans le Paktika, bilans civils contestés",
+   "resume": "Des frappes pakistanaises sur le district de Barmal, dans la province afghane de Paktika, ont tué 12 personnes, surtout des femmes et des enfants, selon le gouvernement taliban ; la mission de l'ONU (Manua) a confirmé au moins huit civils tués. Islamabad affirme avoir visé des militants du TTP et nie toute victime civile.",
+   "source": "Korea Times",
+   "theme": "Pakistan · Afghanistan · Conflit",
+   "url": "https://www.koreatimes.co.kr/world/20261223/afghan-officials-say-new-pakistani-airstrikes-killed-12-people-mostly-women-and-children",
+   "autres": [
+    {
+     "source": "Saudi Gazette",
+     "url": "https://saudigazette.com.sa/article/667169/world/at-least-12-killed-as-pakistan-launches-deadly-air-raids-on-afghanistan"
+    },
+    {
+     "source": "Kuwait Times",
+     "url": "https://kuwaittimes.com/article/56102/world/pakistani-strikes-kill-civilians-in-afghanistans-paktika-kabul-retaliates/"
+    },
+    {
+     "source": "Al-Ahram",
+     "url": "https://english.ahram.org.eg/News/586604.aspx"
+    }
+   ],
+   "acces": "ouvert"
+  },
+  {
+   "id": "revue-2026-12-28-03",
+   "titre": "États-Unis et Chine : la trêve commerciale est prolongée de six mois, jusqu'au 10 juillet 2027",
+   "resume": "Le secrétaire au Trésor Scott Bessent et la représentante au Commerce Jamieson Greer ont annoncé le 23 décembre la prolongation de la trêve, qui expirait le 10 janvier ; le ministère chinois du Commerce l'a confirmée le lendemain. Les deux pays restent en désaccord sur la technologie, notamment les exportations de puces avancées.",
+   "source": "Al Jazeera",
+   "theme": "États-Unis · Chine · Commerce",
+   "url": "https://aljazeera.com/economy/2026/12/24/us-and-china-extend-trade-truce-by-6-months-trump-administration-says",
+   "autres": [
+    {
+     "source": "Arab News",
+     "url": "https://arabnews.com/world/trump-administration-says-the-us-and-china-have-agreed-to-extend-their-trade-truce-for-6-months-3017591"
+    },
+    {
+     "source": "Anadolu",
+     "url": "https://aa.com.tr/en/economy/us-china-agree-to-extend-trade-truce-by-6-months/4169271"
+    },
+    {
+     "source": "ITV News",
+     "url": "https://www.itv.com/news/2026-12-23/us-and-china-agree-to-extend-their-trade-truce-for-6-months"
+    }
+   ],
+   "acces": "ouvert"
+  },
+  {
+   "id": "revue-2026-12-28-04",
+   "titre": "CEDEAO : la carte d'identité biométrique vaudra document de voyage régional dès le 1er janvier 2027",
+   "resume": "Les chefs d'État de la CEDEAO ont approuvé le 13 décembre à Abuja l'usage de la carte d'identité biométrique comme document de voyage dans l'espace régional, à compter du 1er janvier 2027. Le passeport reste valable ; selon FrontPage Africa, sept pays sont prêts et le Liberia est en retard.",
+   "source": "The Guardian Nigeria",
+   "theme": "Afrique · CEDEAO · Libre circulation",
+   "url": "https://guardian.ng/news/ecowas-to-accept-biometric-identity-cards-for-regional-travels-from-january-2027/",
+   "autres": [
+    {
+     "source": "Benin Web TV",
+     "url": "https://beninwebtv.bj/en/ecowas-biometric-id-card-to-serve-as-travel-document-from-january-2027/"
+    },
+    {
+     "source": "Modern Ghana",
+     "url": "https://www.modernghana.com/news/1553205/ecowas-approves-biometric-id-cards-for-regional.amp"
+    },
+    {
+     "source": "FrontPage Africa",
+     "url": "https://frontpageafricaonline.com/ecowas-biometric-id-to-become-travel-document-january-1-seven-countries-ready-liberia-left-behind/"
+    }
+   ],
+   "acces": "ouvert"
+  },
+  {
+   "id": "revue-2026-12-28-05",
+   "titre": "Argentine : deuxième panne électrique en une semaine dans le nord, environ 4 millions de personnes",
+   "resume": "Le 23 décembre, une coupure a touché six provinces du nord-ouest et brièvement quatre du nord-est, soit environ 4 millions de personnes selon Contexto, après l'ouverture simultanée de transformateurs à Cobos, El Bracho et Santiago del Estero, selon l'opérateur Cammesa. Transener juge l'origine extérieure à ses installations ; Salta et Jujuy demandent un audit.",
+   "source": "Contexto Tucumán",
+   "theme": "Argentine · Énergie",
+   "url": "https://www.contextotucuman.com/nota/432283/el-sistema-electrico-nacional-se-cayo-por-segunda-vez-en-una-semana-y-10-provincias-se-quedaron-sin-luz-en-medio-de-la-brutal-ola-de-calor",
+   "autres": [
+    {
+     "source": "Ámbito",
+     "url": "https://www.ambito.com/energia/apagon-masivo-salta-y-el-norte-argentino-medio-una-fuerte-ola-calor-un-dia-la-navidad-n6359238/amp"
+    },
+    {
+     "source": "The Rio Times",
+     "url": "https://riotimesonline.com/argentina-northern-blackout-ten-provinces-december-2026"
+    }
+   ],
+   "acces": "ouvert"
+  },
+  {
+   "id": "revue-2026-12-28-06",
+   "titre": "Bangladesh : retour de Sheikh Hasina annoncé le 28 décembre, Dhaka dit qu'elle sera arrêtée",
+   "resume": "La Ligue Awami indique que l'ex-Première ministre, condamnée à mort par contumace et réfugiée en Inde, rentrera le 28 décembre par le poste de Benapole-Petrapole, après avoir évoqué un retour entre le 25 et le 27. Le gouvernement affirme qu'elle sera arrêtée ; des affrontements ont fait neuf morts depuis l'annonce, selon Khaleej Times.",
+   "source": "Khaleej Times",
+   "theme": "Bangladesh · Politique",
+   "url": "https://www.khaleejtimes.com/world/asia/bangladesh-sheikh-hasina-return-december-28-petrapole-benapole-land-port",
+   "autres": [
+    {
+     "source": "ABC News (AP)",
+     "url": "https://abcnews.com/International/wireStory/bangladeshs-ousted-leader-hasina-plans-end-exile-india-139161482"
+    },
+    {
+     "source": "Deccan Herald",
+     "url": "https://deccanherald.com/world/asia/sheikh-hasina-to-return-to-bangladesh-on-december-28-through-land-port-awami-league-urges-supporters-to-ensure-her-safe-return-4267576"
+    }
+   ],
+   "acces": "ouvert"
+  },
+  {
+   "id": "revue-2026-12-28-07",
+   "titre": "Ukraine : des missiles visent Kyiv environ une heure après la fin de la trêve de Noël",
+   "resume": "La trêve de 48 heures, première de trois annoncées, a pris fin le 25 décembre à 23 h 01 heure de Kyiv ; des journalistes de l'AFP ont entendu au moins deux explosions vers minuit. Moscou a refusé de la prolonger et cite plus de 3 000 violations ukrainiennes ; Kyiv fait état de deux morts dans le Donetsk.",
+   "source": "CP24 (AFP)",
+   "theme": "Ukraine · Russie · Trêve",
+   "url": "https://www.cp24.com/news/world/2026/12/25/russian-missiles-target-kyiv-after-christmas-truce-ends/",
+   "autres": [
+    {
+     "source": "The Kyiv Independent",
+     "url": "https://kyivindependent.com/russia-launches-ballistic-missile-at-kyiv-shortly-after-christmas-ceasefire-ends/"
+    },
+    {
+     "source": "Newsweek",
+     "url": "https://www.newsweek.com/kyiv-mayor-warns-of-ballistic-missile-attack-as-russia-christmas-truce-ends-12874494"
+    }
+   ],
+   "acces": "ouvert"
+  },
+  {
+   "id": "revue-2026-12-28-08",
+   "titre": "Syrie : une explosion dans un taxi à Mezzeh, à Damas, fait au moins trois morts et sept blessés",
+   "resume": "Selon le ministère syrien de la Santé, l'explosion du 24 décembre place al-Huda, près d'un barrage de sécurité, a tué au moins trois personnes et en a blessé sept ; les forces de sécurité intérieure parlent d'un engin placé dans un taxi. Aucun groupe n'a revendiqué l'attaque et les autorités n'ont pas désigné de suspect.",
+   "source": "Al Jazeera",
+   "theme": "Syrie · Sécurité",
+   "url": "https://aljazeera.com/news/2026/12/24/several-injured-in-car-explosion-in-the-syrias-damascus",
+   "autres": [
+    {
+     "source": "The National",
+     "url": "https://thenationalnews.com/news/2026/12/24/three-killed-and-seven-injured-in-damascus-car-bombing"
+    },
+    {
+     "source": "Dawn",
+     "url": "https://www.dawn.com/news/2053597/damascus-car-blast-claims-three-lives"
+    },
+    {
+     "source": "Kurdistan24",
+     "url": "https://www.kurdistan24.net/en/story/962579"
+    }
+   ],
+   "acces": "ouvert"
+  }
+ ]
+}

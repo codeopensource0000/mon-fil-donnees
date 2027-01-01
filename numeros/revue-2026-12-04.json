@@ -1,0 +1,143 @@
+{
+ "liste": "revue",
+ "date": "2026-12-04",
+ "numero": 36,
+ "articles": [
+  {
+   "id": "revue-2026-12-04-01",
+   "titre": "El Niño : l'OMM annonce l'épisode le plus intense depuis 1950, avec un pic en décembre ou janvier",
+   "resume": "L'Organisation météorologique mondiale a déclaré le 3 décembre que l'El Niño en cours est le plus fort depuis 1950, avec une persistance quasi certaine jusqu'en mars 2027. Elle prévoit de décembre à février une température de surface du Pacifique équatorial central supérieure de 3,7 °C à la normale, contre 2,6 °C en 2015-2016.",
+   "source": "ONU Info (UN News)",
+   "theme": "Monde · Climat",
+   "url": "https://news.un.org/en/story/2026/12/1168922",
+   "autres": [
+    {
+     "source": "Euronews",
+     "url": "https://www.euronews.com/video/2026/12/03/strongest-el-nino-on-record-set-to-peak-in-coming-weeks-un-warns"
+    }
+   ],
+   "acces": "ouvert"
+  },
+  {
+   "id": "revue-2026-12-04-02",
+   "titre": "Mauritanie : naufrage d'une pirogue partie du Sénégal, un bilan de 50 à 224 morts selon les sources",
+   "resume": "Une pirogue partie de Bargny, près de Dakar, avec environ 300 migrants vers l'Espagne, a fait naufrage au large de la Mauritanie, selon le maire de Bargny cité par l'AP. Un responsable mauritanien affirme que l'embarcation a été interceptée au large de Nouadhibou avec 160 personnes ; aucun bilan officiel définitif n'est publié.",
+   "source": "Euronews (d'après AP)",
+   "theme": "Mauritanie · Migrations",
+   "url": "https://www.euronews.com/2026/12/02/at-least-150-migrants-dead-as-boat-carrying-300-capsizes-off-mauritania-officials-say",
+   "autres": [
+    {
+     "source": "CP24 (dépêche AP)",
+     "url": "https://www.cp24.com/news/world/2026/12/01/boat-carrying-migrants-capsizes-off-mauritania-with-at-least-50-dead-and-dozens-missing/"
+    },
+    {
+     "source": "Dakaractu",
+     "url": "https://www.dakaractu.com/La-tragedie-du-Barca-Wala-Barsakh-endeuille-Bargny-Dans-une-pirogue-d-environ-314-migrants-seuls-160-ont-atterris-a_a278739.html"
+    }
+   ],
+   "acces": "ouvert"
+  },
+  {
+   "id": "revue-2026-12-04-03",
+   "titre": "Venezuela : l'opposant Edmundo González rentre après plus de deux ans d'exil en Espagne",
+   "resume": "Edmundo González, candidat de l'opposition en 2024, est rentré au Venezuela le 3 décembre, accueilli par María Corina Machado ; il se dit dépositaire d'un mandat du peuple vénézuélien. La présidente par intérim Delcy Rodríguez dit vouloir organiser des élections sans date fixée, l'opposition demandant juillet 2027, selon France 24.",
+   "source": "France 24",
+   "theme": "Venezuela · Transition",
+   "url": "https://www.france24.com/en/americas/20261204-venezuela-opposition-figure-gonz%C3%A1lez-returns-home-after-two-years-in-exile",
+   "autres": [
+    {
+     "source": "Al Jazeera",
+     "url": "https://www.aljazeera.com/news/2026/12/3/venezuelan-opposition-figure-edmundo-gonzalez-returns-from-exile"
+    }
+   ],
+   "acces": "ouvert"
+  },
+  {
+   "id": "revue-2026-12-04-04",
+   "titre": "Éthiopie : le Parlement adopte une révision constitutionnelle instaurant une présidence exécutive",
+   "resume": "Le Parlement éthiopien a approuvé le 3 décembre des amendements à la Constitution de 1995 qui remplacent le régime parlementaire par un régime présidentiel, à la suite d'un dialogue national. Selon Al Jazeera, le Premier ministre Abiy Ahmed doit prêter serment comme président le 9 avril 2027 pour six ans ; ses détracteurs estiment que la réforme concentre le pouvoir.",
+   "source": "Al Jazeera",
+   "theme": "Afrique · Éthiopie · Institutions",
+   "url": "https://www.aljazeera.com/news/2026/12/3/ethiopias-pm-abiy-ahmed-to-become-president-amid-constitutional-overhaul",
+   "autres": [
+    {
+     "source": "Africanews",
+     "url": "https://africanews.com/2026/12/03/constitutional-changes-could-see-abiy-ahmed-become-ethiopias-president/"
+    }
+   ],
+   "acces": "ouvert"
+  },
+  {
+   "id": "revue-2026-12-04-05",
+   "titre": "Amazonie brésilienne : des groupes criminels actifs dans 423 villes, selon le Forum de sécurité",
+   "resume": "Selon un rapport du Forum brésilien de sécurité publique du 3 décembre, des groupes criminels sont actifs dans 423 des 772 municipalités de l'Amazonie légale, soit le double d'il y a trois ans ; le Comando Vermelho est présent dans 346 villes, le PCC dans 120. Le rapport cite le trafic de drogue et l'orpaillage illégal.",
+   "source": "Al Jazeera",
+   "theme": "Amériques · Brésil · Criminalité",
+   "url": "https://www.aljazeera.com/news/2026/12/3/report-finds-illicit-groups-expanding-their-reach-across-brazilian-amazon",
+   "autres": [
+    {
+     "source": "Agência Brasil (édition 2025 du rapport : 344 villes)",
+     "url": "https://www.folhape.com.br/noticias/presenca-de-faccoes-criminosas-na-amazonia-cresce-32-em-um-ano/451266/"
+    }
+   ],
+   "acces": "ouvert"
+  },
+  {
+   "id": "revue-2026-12-04-06",
+   "titre": "Vietnam : la Cour suprême commue des milliers de condamnations à mort en prison à perpétuité",
+   "resume": "La Cour populaire suprême du Vietnam a annoncé la commutation de milliers de peines de mort en perpétuité, sans chiffre exact, notamment pour des détenus de 75 ans ou plus. L'Assemblée nationale a retiré la peine capitale pour six autres infractions le 20 novembre (application le 1er mars 2027) ; Amnesty rappelle que ces données sont secret d'État.",
+   "source": "Euronews",
+   "theme": "Asie-Pacifique · Vietnam · Justice",
+   "url": "https://www.euronews.com/2026/12/02/vietnam-stops-thousands-of-death-sentences-as-country-restricts-capital-punishment",
+   "autres": [
+    {
+     "source": "CTV News (dépêche AFP)",
+     "url": "https://www.ctvnews.ca/world/article/vietnam-court-commutes-thousands-of-death-sentences-state-media"
+    },
+    {
+     "source": "The Star",
+     "url": "https://www.thestar.com.my/aseanplus/aseanplus-news/2026/12/01/vietnam-court-commutes-039thousands039-of-death-sentences-state-media"
+    }
+   ],
+   "acces": "ouvert"
+  },
+  {
+   "id": "revue-2026-12-04-07",
+   "titre": "UE : les ministres de l'Intérieur veulent réduire « au minimum » les visas pour les touristes russes",
+   "resume": "Réunis à Bruxelles le 3 décembre, les ministres de l'Intérieur de l'UE ont pris un engagement non contraignant de réduire les visas pour les touristes russes, sans objectif chiffré. L'UE en a délivré 477 478 l'an dernier, selon Euronews ; une interdiction d'entrée visant les soldats russes est négociée dans un nouveau paquet de sanctions.",
+   "source": "Euronews",
+   "theme": "Europe · UE · Visas",
+   "url": "https://www.euronews.com/2026/12/03/eu-countries-agree-to-curb-visas-for-russian-tourists-to-the-minimum",
+   "autres": [
+    {
+     "source": "Kyiv Post",
+     "url": "https://www.kyivpost.com/amp/post/77515"
+    },
+    {
+     "source": "The Moscow Times",
+     "url": "https://www.themoscowtimes.com/2026/06/04/eu-countries-demand-stricter-visa-rules-for-russians-a92931/pdf"
+    }
+   ],
+   "acces": "ouvert"
+  },
+  {
+   "id": "revue-2026-12-04-08",
+   "titre": "Cisjordanie : l'armée dit avoir démantelé six avant-postes de colons après des attaques d'églises",
+   "resume": "L'armée israélienne affirme avoir démantelé le 2 décembre six avant-postes de colons, après des attaques de nuit contre deux églises et un monastère de Cisjordanie. L'ambassadeur américain Mike Huckabee a réclamé l'arrestation des responsables, et le ministre Bezalel Smotrich, proche des colons, a condamné les attaques, selon Euronews.",
+   "source": "Euronews (avec AFP)",
+   "theme": "Moyen-Orient · Cisjordanie · Colonisation",
+   "url": "https://www.euronews.com/2026/12/02/israel-dismantles-six-west-bank-settler-outposts-after-wave-of-attacks-military-says",
+   "autres": [
+    {
+     "source": "Vatican News",
+     "url": "https://www.vaticannews.va/en/world/news/2026-12/israeli-settlers-attack-catholic-churches-monastery-west-bank.html"
+    },
+    {
+     "source": "Saudi Gazette",
+     "url": "https://saudigazette.com.sa/article/666658/world/israeli-settlers-attack-catholic-churches-orthodox-monastery-in-west-bank"
+    }
+   ],
+   "acces": "ouvert"
+  }
+ ]
+}

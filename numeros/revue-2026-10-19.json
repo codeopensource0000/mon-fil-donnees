@@ -1,0 +1,163 @@
+{
+ "liste": "revue",
+ "date": "2026-10-19",
+ "numero": 20,
+ "articles": [
+  {
+   "id": "revue-2026-10-19-01",
+   "titre": "Ukraine : plus de 1 000 drones lancés contre la Russie ; des missiles russes frappent Kyiv",
+   "resume": "Selon Al Jazeera, l'Ukraine a lancé plus de 1 000 drones contre la Russie le 18 octobre, touchant notamment un terminal pétrolier à Saint-Pétersbourg, où le gouverneur Alexandre Beglov fait état d'un mort. Le Kyiv Independent rapporte que trois vagues de missiles russes ont frappé Kyiv, faisant au moins un mort et huit blessés.",
+   "source": "Al Jazeera",
+   "theme": "Ukraine · Conflit",
+   "url": "https://aljazeera.com/news/2026/10/18/ukrainian-drone-attack-on-russias-st-petersburg-kills-1-hits-energy-sites",
+   "autres": [
+    {
+     "source": "Kyiv Independent",
+     "url": "https://kyivindependent.com/flames-explosions-reported-amid-large-ukrainian-drone-attack-on-st-petersburg/"
+    },
+    {
+     "source": "Kyiv Independent",
+     "url": "https://kyivindependent.com/russian-ballistic-missiles-slam-kyiv-right-as-air-raid-alarms-sound/"
+    },
+    {
+     "source": "RTÉ",
+     "url": "https://www.rte.ie/news/ukraine/2026/1019/1595909-ukraine-russia/"
+    }
+   ],
+   "acces": "ouvert"
+  },
+  {
+   "id": "revue-2026-10-19-02",
+   "titre": "Yémen : frappes houthies sur l'aéroport de Riyad et le palais d'Aden, Riyad promet une riposte",
+   "resume": "Selon l'autorité saoudienne de l'aviation civile, l'attaque du 10 octobre contre l'aéroport de Riyad a fait 12 morts et 309 blessés ; le 15, des missiles houthis ont touché le palais d'Al-Maashiq à Aden, cinq morts selon le ministre yéménite de la Santé. Les combats ont repris en juillet après une trêve et Riyad promet une riposte.",
+   "source": "Al Jazeera",
+   "theme": "Yémen · Conflit",
+   "url": "https://www.aljazeera.com/news/2026/10/15/houthis-target-yemens-presidential-palace-in-aden-with-missiles",
+   "autres": [
+    {
+     "source": "Times of Israel",
+     "url": "https://www.timesofisrael.com/at-least-4-killed-as-houthis-launch-missiles-at-presidential-palace-in-yemens-aden/"
+    },
+    {
+     "source": "Khaleej Times",
+     "url": "https://www.khaleejtimes.com/world/gulf/houthi-attacks-saudi-airports-flight-disruptions-key-events"
+    },
+    {
+     "source": "Hürriyet Daily News",
+     "url": "https://www.hurriyetdailynews.com/houthi-attack-on-aden-presidential-palace-kills-five-228200"
+    }
+   ],
+   "acces": "ouvert"
+  },
+  {
+   "id": "revue-2026-10-19-03",
+   "titre": "Inde : au moins 17 morts dans une bousculade lors d'un rassemblement de Durga Puja à Calcutta",
+   "resume": "Une bousculade a fait 17 morts et 25 blessés lors d'un rassemblement de Durga Puja à Calcutta, selon l'AFP citée par Dawn. Un responsable de la police indique qu'une annonce a provoqué un mouvement de foule quand la pluie a commencé dans la nuit.",
+   "source": "Dawn",
+   "theme": "Inde · Catastrophe",
+   "url": "https://www.dawn.com/news/2037867/17-dead-25-hurt-in-stampede-at-durga-puja-gathering-in-kolkata",
+   "autres": [
+    {
+     "source": "Al Jazeera",
+     "url": "https://www.aljazeera.com/video/newsfeed/2026/10/18/at-least-19-dead-in-stampede-at-kolkata-hindu-festival"
+    }
+   ],
+   "acces": "ouvert"
+  },
+  {
+   "id": "revue-2026-10-19-04",
+   "titre": "Somalie : législatives le 15 avril 2027, présidentielle le 15 mai 2027, l'opposition conteste",
+   "resume": "La commission électorale somalienne a annoncé des législatives le 15 avril 2027 et une présidentielle le 15 mai 2027, après un amendement constitutionnel de mai ayant ouvert une période de transition. L'opposition rejette le calendrier et l'ex-président Sharif Cheikh Ahmed a saisi la Cour suprême, qui a accepté sa requête le 12 octobre.",
+   "source": "Al Jazeera",
+   "theme": "Somalie · Élections",
+   "url": "https://www.aljazeera.com/news/2026/10/15/somalia-says-it-will-hold-elections-in-2027",
+   "autres": [
+    {
+     "source": "Arab News Pakistan",
+     "url": "https://www.arabnews.pk/world/presidential-elections-in-somalia-scheduled-for-2027-3004234"
+    },
+    {
+     "source": "Le360",
+     "url": "https://afrique.le360.ma/politique/la-somalie-annonce-la-presidentielle-le-15-mai-2027-dans-un-paysage-politique-fragmente_THXC7LIDKFFY5OWEGX3JVOGRFI/"
+    }
+   ],
+   "acces": "ouvert"
+  },
+  {
+   "id": "revue-2026-10-19-05",
+   "titre": "Canada : un incendie à la base de Wainwright (Alberta) fait quatre morts et 39 hospitalisés",
+   "resume": "Un incendie, parti d'un feu d'herbe pendant un exercice, a tué quatre militaires canadiens le 17 octobre à Wainwright ; la première ministre de l'Alberta, Danielle Smith, fait état de 39 patients hospitalisés, dont au moins 19 en état critique. La Défense indique que rien ne laisse penser à un acte terroriste.",
+   "source": "CBC News",
+   "theme": "Canada · Accident",
+   "url": "https://www.cbc.ca/news/canada/edmonton/livestory/cfb-wainwright-fire-live-updates-9.7385537",
+   "autres": [
+    {
+     "source": "CNN",
+     "url": "https://www.cnn.com/2026/10/17/americas/canada-wainwright-fire-military-base-intl-hnk"
+    },
+    {
+     "source": "Infobae",
+     "url": "https://www.infobae.com/america/agencias/2026/10/18/canada-confirma-victimas-mortales-por-un-gran-incendio-en-la-base-militar-de-alberta/"
+    }
+   ],
+   "acces": "ouvert"
+  },
+  {
+   "id": "revue-2026-10-19-06",
+   "titre": "Asie du Sud-Est : l'Asean déclenche son niveau d'alerte le plus élevé face à la brume",
+   "resume": "Le centre météorologique de l'Asean a déclenché le 16 octobre son niveau d'alerte 3, le plus élevé, pour le sud de la région face au risque de brume transfrontalière sévère liée aux feux en Indonésie. Jakarta a mobilisé plus de 69 000 pompiers et Singapour dit qu'il adressera des avertissements à sept entreprises.",
+   "source": "The Star",
+   "theme": "Asie du Sud-Est · Climat",
+   "url": "https://www.thestar.com.my/aseanplus/aseanplus-news/2026/10/18/haze-triggers-highest-level-alert-in-parts-of-south-east-asia",
+   "autres": [
+    {
+     "source": "South China Morning Post",
+     "url": "https://www.scmp.com/news/asia/southeast-asia/article/3371235/asean-climate-monitor-issues-highest-alert-level-over-toxic-haze"
+    },
+    {
+     "source": "Al Jazeera",
+     "url": "https://www.aljazeera.com/news/2026/9/1/toxic-haze-from-indonesian-fires-chokes-malaysian-borneo"
+    }
+   ],
+   "acces": "ouvert"
+  },
+  {
+   "id": "revue-2026-10-19-07",
+   "titre": "Serbie : à une semaine des législatives du 25 octobre, Vučić brigue le poste de Premier ministre",
+   "resume": "Les Serbes votent le 25 octobre pour des législatives anticipées, convoquées le 9 septembre par Aleksandar Vučić, qui a quitté la présidence pour conduire la liste de son parti et briguer le poste de Premier ministre. Une liste issue du mouvement étudiant, né des manifestations de Novi Sad, le défie.",
+   "source": "Al Jazeera",
+   "theme": "Serbie · Élection",
+   "url": "https://www.aljazeera.com/news/2026/10/4/serbian-populist-leader-vucic-launches-campaign-for-prime-minister",
+   "autres": [
+    {
+     "source": "N1",
+     "url": "https://n1info.rs/english/news/vucic-calls-parliamentary-elections-for-october-25/"
+    },
+    {
+     "source": "European Western Balkans",
+     "url": "https://europeanwesternbalkans.com/2026/10/06/weekly-campaign-overview-1/"
+    },
+    {
+     "source": "Meduza",
+     "url": "https://meduza.io/en/news/2026/09/09/serbian-president-aleksandar-vucic-says-early-parliamentary-elections-will-be-held-on-october-25-more-than-a-year-ahead-of-schedule"
+    }
+   ],
+   "acces": "ouvert"
+  },
+  {
+   "id": "revue-2026-10-19-08",
+   "titre": "Syrie : la Banque mondiale crée un fonds fiduciaire multidonateurs pour la reconstruction",
+   "resume": "Selon le gouvernement norvégien, la Banque mondiale a décidé, à la demande des autorités syriennes, de créer un fonds fiduciaire multidonateurs pour la Syrie, auquel la Norvège contribuera à hauteur d'environ 90 millions de couronnes, notamment pour la santé et l'énergie. La Banque estime la reconstruction à au moins 216 milliards de dollars et prévoit un fonds opérationnel en 2026.",
+   "source": "Gouvernement norvégien",
+   "theme": "Syrie · Reconstruction",
+   "url": "https://www.regjeringen.no/en/whats-new/nytt-syriafond-for-gjenoppbygging-tar-eierskap-til-egen-fremtid-sier-aukrust/id3177362/",
+   "autres": [
+    {
+     "source": "Banque mondiale",
+     "url": "https://www.worldbank.org/en/news/press-release/2025/11/19/syria-world-bank-group-confirms-reengagement-plans-and-support-for-recovery"
+    }
+   ],
+   "acces": "indetermine"
+  }
+ ]
+}

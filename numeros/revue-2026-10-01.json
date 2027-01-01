@@ -1,0 +1,167 @@
+{
+ "liste": "revue",
+ "date": "2026-10-01",
+ "numero": 2,
+ "articles": [
+  {
+   "id": "revue-2026-10-01-01",
+   "titre": "Vol flydubai pour Tel-Aviv : le copilote aurait poignardé le commandant, avion dérouté en Arabie",
+   "resume": "Selon le Premier ministre israélien Benyamin Netanyahou, le copilote du vol FZ1073 (174 personnes à bord), a poignardé le commandant et tenté de faire s'écraser l'appareil, qui s'est posé à Tabuk (Arabie saoudite) ; flydubai suspend ses vols vers Israël. Le mobile reste inconnu, l'auteur présumé étant de nationalité omanaise selon un responsable omanais.",
+   "source": "Al Jazeera",
+   "theme": "Émirats · Aviation",
+   "url": "https://www.aljazeera.com/news/2026/9/30/netanyahu-praises-indian-pilot-for-saving-lives-on-flydubai-flight",
+   "autres": [
+    {
+     "source": "NPR",
+     "url": "https://www.npr.org/2026/09/30/nx-s1-5985806/flydubai-flight-dubai-tel-aviv-israel"
+    },
+    {
+     "source": "franceinfo",
+     "url": "https://www.franceinfo.fr/monde/israel/vol-de-flydubai-vers-tel-aviv-detourne-israel-denonce-une-tentative-d-attaque-et-salue-le-courage-du-pilote_8217031.html"
+    },
+    {
+     "source": "The National",
+     "url": "https://www.thenationalnews.com/news/gulf/2026/09/30/uaes-civil-aviation-authority-investigates-security-incident-on-flydubai-flight/"
+    }
+   ],
+   "acces": "ouvert"
+  },
+  {
+   "id": "revue-2026-10-01-02",
+   "titre": "Trump annonce 200 milliards de dollars d'investissements sud-coréens dans l'énergie américaine",
+   "resume": "Le président américain a présenté le 30 septembre un plan de 200 milliards de dollars comprenant huit réacteurs nucléaires (120 milliards), un projet de gaz naturel liquéfié en Alaska (50 à 54 milliards) et une centrale à gaz au Texas (22 milliards). Il s'inscrit dans l'accord commercial de 350 milliards conclu l'an dernier.",
+   "source": "The Korea Times",
+   "theme": "Corée du Sud · Économie",
+   "url": "https://www.koreatimes.co.kr/foreignaffairs/20261001/trump-unveils-s-koreas-plans-for-us-investment-including-alaska-lng-project",
+   "autres": [
+    {
+     "source": "CNBC",
+     "url": "https://www.cnbc.com/2026/10/01/trump-south-korea-investment-alaska-lng-nuclear-power.html"
+    },
+    {
+     "source": "Boursorama",
+     "url": "https://boursorama.com/actualite-economique/actualites/trump-devoile-un-plan-de-200-milliards-de-dollars-d-investissements-de-la-coree-du-sud-aux-etats-unis-239a2fece9f20ae88dbccc734424f36f"
+    }
+   ],
+   "acces": "ouvert"
+  },
+  {
+   "id": "revue-2026-10-01-03",
+   "titre": "Kenya : Dangote lance une raffinerie de 16 milliards de dollars, un tribunal suspend le chantier",
+   "resume": "Le groupe nigérian Dangote a posé le 30 septembre, avec le président William Ruto, la première pierre d'une raffinerie de 700 000 barils par jour à Lamu, annoncée pour 2030. Des habitants de Chandavai la contestent pour des droits fonciers ; une décision de justice suspend le chantier jusqu'au 14 octobre.",
+   "source": "Africanews",
+   "theme": "Kenya · Énergie",
+   "url": "https://www.africanews.com/2026/09/30/dangotes-16bn-kenya-refinery-new-chapter-for-africa/",
+   "autres": [
+    {
+     "source": "Boursorama",
+     "url": "https://www.boursorama.com/actualite-economique/actualites/dangote-pose-au-kenya-la-premiere-pierre-de-sa-seconde-megaraffinerie-en-afrique-3b6cd6a5163e15170819ea47018d4044"
+    },
+    {
+     "source": "Semafor",
+     "url": "https://www.semafor.com/article/09/30/2026/work-starts-on-16b-dangote-refinery-in-kenya"
+    },
+    {
+     "source": "allAfrica",
+     "url": "https://fr.allafrica.com/stories/202609300141.html"
+    }
+   ],
+   "acces": "ouvert"
+  },
+  {
+   "id": "revue-2026-10-01-04",
+   "titre": "Afrique du Sud : Cyril Ramaphosa ordonne un plan d'urgence contre les violences faites aux femmes",
+   "resume": "Après la découverte de 11 corps de femmes à Ekurhuleni depuis la mi-juillet, le président a fixé des échéances à 30, 60 et 90 jours : réexamen des affaires non résolues, analyses médico-légales, audits de sécurité municipaux. Un dispositif contre les violences liées à l'alcool est attendu sous 60 jours ; l'opposition juge le plan insuffisant.",
+   "source": "Bénin Web TV",
+   "theme": "Afrique · Afrique du Sud · Société",
+   "url": "https://beninwebtv.bj/afrique-du-sud-11-femmes-retrouvees-mortes-ramaphosa-ordonne-une-riposte-nationale/",
+   "autres": [
+    {
+     "source": "France 24",
+     "url": "https://www.france24.com/fr/vid%C3%A9o/20260930-afrique-du-sud-cyril-ramaphosa-annonce-des-mesures-suites-aux-f%C3%A9minicides"
+    },
+    {
+     "source": "Bénin Web TV",
+     "url": "https://beninwebtv.bj/afrique-du-sud-11-femmes-retrouvees-mortes-ramaphosa-ordonne-une-riposte-nationale/"
+    }
+   ],
+   "acces": "ouvert"
+  },
+  {
+   "id": "revue-2026-10-01-05",
+   "titre": "Guatemala : le Congrès limite la détention provisoire et élargit les alternatives à l'incarcération",
+   "resume": "Le Congrès a adopté le 29 septembre, par 139 voix, le décret 23-2026 : détention provisoire plafonnée à 12 mois dans certains cas, preuve de risques concrets exigée du parquet et audience devant un juge avant toute incarcération. Les prisons accueillent plus de trois fois leur capacité officielle ; le président Bernardo Arévalo n'avait pas encore signé le texte.",
+   "source": "Prensa Libre",
+   "theme": "Amériques · Guatemala · Justice",
+   "url": "https://www.prensalibre.com/guatemala/politica/congreso-aprueba-reformas-a-la-prision-preventiva-que-cambios-fueron-aprobados/",
+   "autres": [
+    {
+     "source": "Infobae",
+     "url": "https://www.infobae.com/guatemala/2026/09/30/el-congreso-de-guatemala-aprueba-ley-que-limita-la-prision-preventiva-a-un-ano-y-amplia-medidas-sustitutivas/"
+    },
+    {
+     "source": "The Rio Times",
+     "url": "https://www.riotimesonline.com/guatemala-congress-approves-pretrial-detention-reform-2026"
+    }
+   ],
+   "acces": "ouvert"
+  },
+  {
+   "id": "revue-2026-10-01-06",
+   "titre": "Chine : l'activité manufacturière repasse en expansion en septembre, indice officiel à 50,1",
+   "resume": "Selon le Bureau national des statistiques, l'indice PMI manufacturier est passé de 49,8 à 50,1, première expansion depuis juin, et l'indice non manufacturier de 49,0 à 50,2 ; l'indice privé RatingDog est à 52,1. La consommation et l'investissement immobilier restent faibles.",
+   "source": "U.S. News",
+   "theme": "Asie-Pacifique · Chine · Économie",
+   "url": "https://www.usnews.com/news/business/articles/2026-09-30/factory-activity-returns-to-expansion-in-a-positive-sign-for-chinas-economy",
+   "autres": [
+    {
+     "source": "Xinhua",
+     "url": "https://english.news.cn/20260930/988df4994f144057b0dd16ae65d14d1b/c.html"
+    },
+    {
+     "source": "FXStreet",
+     "url": "https://www.fxstreet.com/analysis/china-pmis-return-to-expansion-territory-signalling-modest-growth-uptick-202609300648"
+    }
+   ],
+   "acces": "ouvert"
+  },
+  {
+   "id": "revue-2026-10-01-07",
+   "titre": "Le Royaume-Uni met fin au programme « un pour un » de renvois de migrants vers la France",
+   "resume": "Le ministère britannique de l'Intérieur a indiqué le 30 septembre que le dispositif pilote ne traitait plus de nouveaux dossiers ; environ 1 500 personnes ont été renvoyées en France depuis son lancement il y a un peu plus d'un an. Selon la presse, Paris réclamait un accord européen ; les vols de renvoi déjà programmés se poursuivent.",
+   "source": "France 24",
+   "theme": "Europe · Royaume-Uni · Migrations",
+   "url": "https://www.france24.com/en/europe/20260930-uk-france-one-in-one-out-migrant-exchange-deal-is-scrapped",
+   "autres": [
+    {
+     "source": "Bloomberg",
+     "url": "https://www.bloomberg.com/news/articles/2026-09-30/uk-ends-migrant-returns-deal-with-france-tackling-small-boats"
+    },
+    {
+     "source": "AP via ClickOrlando",
+     "url": "https://www.clickorlando.com/news/world/2026/09/30/uk-france-deal-aimed-at-reducing-number-of-migrants-crossing-channel-in-small-boats-is-scrapped/"
+    }
+   ],
+   "acces": "ouvert"
+  },
+  {
+   "id": "revue-2026-10-01-08",
+   "titre": "Gaza : des frappes israéliennes font plusieurs morts malgré le cessez-le-feu d'octobre 2025",
+   "resume": "Al Jazeera rapporte huit morts le 30 septembre dans des attaques israéliennes, portant à au moins 1 431 le nombre de personnes tuées depuis le cessez-le-feu d'octobre 2025. Le cessez-le-feu entre Israël et le Hamas arrive à son premier anniversaire avec des violations signalées presque chaque jour.",
+   "source": "Al Jazeera",
+   "theme": "Moyen-Orient · Gaza · Conflit",
+   "url": "https://www.aljazeera.com/news/2026/9/30/israeli-attacks-on-gaza-kill-several-as-ceasefire-violations-continue",
+   "autres": [
+    {
+     "source": "Anadolu",
+     "url": "https://www.aa.com.tr/en/middle-east/israeli-attacks-kill-palestinian-woman-injure-5-others-in-gaza-despite-ceasefire-/4073237"
+    },
+    {
+     "source": "AP via Audacy",
+     "url": "https://www.audacy.com/kcbsradio/news/world/iran-us-israel-saudi-arabia-uae-war-september-30-2026-449f9e378b8c9bc66fe36712efdfa6b5"
+    }
+   ],
+   "acces": "ouvert"
+  }
+ ]
+}

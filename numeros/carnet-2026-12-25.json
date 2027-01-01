@@ -1,0 +1,87 @@
+{
+ "liste": "carnet",
+ "date": "2026-12-25",
+ "numero": 25,
+ "articles": [
+  {
+   "id": "carnet-2026-12-25-01",
+   "titre": "Alliages aluminium-silicium : comment la vitesse de solidification répartit le silicium",
+   "resume": "L'université du Michigan et Ford simulent à l'échelle atomique (environ 500 000 atomes) un front de solidification entre aluminium pur et liquide à 3–4 % de silicium, pour des vitesses de 0,5 à 30 m/s. Le silicium est le plus inégalement réparti à vitesse intermédiaire, mais la simulation n'inclut ni gradient thermique ni essai en fonderie.",
+   "source": "Tech Xplore · étude Materials Research Letters",
+   "theme": "Industrie · Fonderie d'aluminium",
+   "url": "https://techxplore.com/news/2026-12-solidification-aluminum-alloy-microstructures.html",
+   "autres": [],
+   "acces": "ouvert"
+  },
+  {
+   "id": "carnet-2026-12-25-02",
+   "titre": "Résonateur acoustique à 50 GHz en nitrure d'aluminium-scandium pour les futurs filtres mobiles",
+   "resume": "Carnegie Mellon conçoit un résonateur à ondes de volume « suramorti » à 50 GHz, et le Fraunhofer FEP dépose la couche d'AlScN en limitant la rugosité et les pertes. Le facteur de mérite atteint 22,4 (couplage 8,0 % × facteur de qualité 280), environ le double de dispositifs comparables non détaillés ; ce n'est pas encore un filtre complet.",
+   "source": "Tech Xplore · étude IEEE Microwave and Wireless Technology Letters",
+   "theme": "Sciences · Résonateurs acoustiques RF",
+   "url": "https://techxplore.com/news/2026-12-ghz-acoustic-device-key-benchmark.html",
+   "autres": [],
+   "acces": "ouvert"
+  },
+  {
+   "id": "carnet-2026-12-25-03",
+   "titre": "Hydrogels semi-conducteurs : des transistors souples pour amplifier signaux cardiaques et corticaux",
+   "resume": "Une équipe de l'université de Pékin structure par photolithographie des hydrogels semi-conducteurs (800 nm, 167 000 transistors par cm²) et en tire des amplificateurs. Le rapport signal sur bruit d'un ECG atteint 41,7 dB contre 13,6 dB pour une électrode passive en PEDOT:PSS ; aucun usage clinique n'est rapporté.",
+   "source": "Tech Xplore · étude Science",
+   "theme": "Santé · Électronique souple implantable",
+   "url": "https://techxplore.com/news/2026-12-smart-hydrogel-implantable-bioelectronics.html",
+   "autres": [],
+   "acces": "ouvert"
+  },
+  {
+   "id": "carnet-2026-12-25-04",
+   "titre": "Eve : le prototype d'eVTOL sans pilote réalise la transition complète du vol vertical au vol porté",
+   "resume": "Eve Air Mobility, filiale d'Embraer, fait décoller le prototype avec huit moteurs de sustentation, puis une hélice propulsive pousse l'appareil jusqu'à environ 85 nœuds (157 km/h), seuil où les rotors s'arrêtent ; l'atterrissage suit la séquence inverse. L'appareil est sans pilote et non certifié, avec six prototypes conformes attendus à partir de 2027 et une certification visée fin 2028.",
+   "source": "FlightGlobal",
+   "theme": "Mobilité · eVTOL, phase de transition",
+   "url": "https://www.flightglobal.com/aerospace/2026/12/eve-aces-transition-milestone-with-engineering-prototype/",
+   "autres": [],
+   "acces": "ouvert"
+  },
+  {
+   "id": "carnet-2026-12-25-05",
+   "titre": "Blocs extrudés à 100 % de déchets plastiques pour ouvrages côtiers et murs de soutènement",
+   "resume": "L'université nationale de Séoul et Korea Science Co. extrudent en continu des blocs hexagonaux de plastique usagé, assemblés par des barres de jonction recyclées. La résistance en traction vaut environ cinq fois celle du béton, la compression est jugée comparable ; le bilan carbone n'est pas encore mesuré et chaque usage demande une étude de dimensionnement.",
+   "source": "Tech Xplore · communiqué de l'université nationale de Séoul",
+   "theme": "Industrie · Construction en plastique recyclé",
+   "url": "https://techxplore.com/news/2026-12-plastic-blocks-industrial-scale.html",
+   "autres": [],
+   "acces": "ouvert"
+  },
+  {
+   "id": "carnet-2026-12-25-06",
+   "titre": "Voyager 1 transmet de nouveau ses données scientifiques après six semaines de silence",
+   "resume": "Après l'arrêt de la télémétrie le 14 novembre, le JPL a rétabli les réglages du calculateur de données le 8 décembre, puis relancé les mesures le 17 ; les premières données sont arrivées le 19. Chaque commande met un jour à atteindre la sonde ; la cause exacte n'est pas publiée et deux corrections d'horloge restent prévues en 2027.",
+   "source": "NASA Science",
+   "theme": "Espace · Voyager 1",
+   "url": "https://science.nasa.gov/blogs/voyager/2026/12/22/nasas-voyager-1-returns-science-data-to-earth-again/",
+   "autres": [],
+   "acces": "ouvert"
+  },
+  {
+   "id": "carnet-2026-12-25-v1",
+   "titre": "Pourquoi enrichir l’uranium est si difficile ? (Et comment on y arrive) - Monsieur Bidouille",
+   "resume": "Monsieur Bidouille explique pourquoi la séparation des isotopes de l'uranium est ardue et comment les usines y parviennent, dans une vidéo tournée selon la présentation sur le site Orano du Tricastin. On en retire le principe de l'enrichissement industriel ; le détail des chiffres n'a pas été relu ici et le format est celui de la vulgarisation.",
+   "source": "Monsieur Bidouille",
+   "theme": "Énergie · Enrichissement de l'uranium",
+   "url": "https://www.youtube.com/watch?v=Cirg1NmGaKU",
+   "autres": [],
+   "acces": "ouvert"
+  },
+  {
+   "id": "carnet-2026-12-25-v2",
+   "titre": "Faut-il construire la plus grande expérience du monde ⚛️ ? - Monsieur Bidouille",
+   "resume": "Monsieur Bidouille examine le projet du CERN de futur collisionneur circulaire (FCC), un anneau d'environ 90 km entre la France et la Suisse, successeur du LHC. La vidéo aide à situer l'enjeu scientifique et industriel du projet ; il s'agit d'un point de vue de vulgarisation, daté de l'été 2026.",
+   "source": "Monsieur Bidouille",
+   "theme": "Physique · Grands instruments",
+   "url": "https://www.youtube.com/watch?v=kax3mKAJfIg",
+   "autres": [],
+   "acces": "ouvert"
+  }
+ ]
+}

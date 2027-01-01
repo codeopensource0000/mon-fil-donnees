@@ -1,0 +1,175 @@
+{
+ "liste": "revue",
+ "date": "2026-10-11",
+ "numero": 12,
+ "articles": [
+  {
+   "id": "revue-2026-10-11-01",
+   "titre": "Trump annonce avec Poutine un accord sur du diesel russe, Kiev critique la levée de sanctions",
+   "resume": "Donald Trump a annoncé le 9 octobre, après un appel avec Vladimir Poutine, des livraisons de diesel russe (plus de 300 000 tonnes dans l'immédiat, 500 000 en novembre), le Trésor américain levant temporairement les sanctions sur ce produit. Volodymyr Zelensky parle d'une « décision faible » ; Moscou se dit prête à fournir les marchés américain et mondial.",
+   "source": "CNBC",
+   "theme": "Russie · Énergie et sanctions",
+   "url": "https://www.cnbc.com/2026/10/09/trump-putin-russian-diesel-us-global-markets.html",
+   "autres": [
+    {
+     "source": "Times of Israel",
+     "url": "https://www.timesofisrael.com/zelensky-blasts-trump-putin-diesel-deal-after-russian-strikes-kill-15-in-ukraine/"
+    },
+    {
+     "source": "Axios",
+     "url": "https://www.axios.com/2026/10/09/trump-putin-diesel-agreement-ukraine-war"
+    }
+   ],
+   "acces": "ouvert"
+  },
+  {
+   "id": "revue-2026-10-11-02",
+   "titre": "Aéroport de Riyadh : au moins 12 morts et plus de 300 blessés selon les autorités saoudiennes",
+   "resume": "Une frappe a visé le 10 octobre l'aéroport international King Khalid de Riyadh : au moins 12 personnes, dont un Américain, sont mortes et plus de 300 ont été blessées, selon des responsables saoudiens. Donald Trump dit examiner une participation américaine aux frappes saoudiennes contre les Houthis ; la coalition promet une riposte « décisive ».",
+   "source": "NPR",
+   "theme": "Arabie saoudite · Conflit",
+   "url": "https://www.npr.org/2026/10/10/nx-s1-5997512/saudi-arabia-riyadh-airport-bombing-attack",
+   "autres": [
+    {
+     "source": "NBC News",
+     "url": "https://www.nbcnews.com/world/middle-east/riyadh-airport-attacked-rcna602662"
+    },
+    {
+     "source": "Al Jazeera",
+     "url": "https://www.aljazeera.com/news/liveblog/2026/10/11/iran-war-live-12-killed-in-riyadh-us-weighs-joining-fight-against-houthis"
+    },
+    {
+     "source": "Business Standard",
+     "url": "https://www.business-standard.com/amp/world-news/us-may-join-saudi-strikes-on-houthis-after-riyadh-airport-attack-trump-126101000984_1.html"
+    }
+   ],
+   "acces": "ouvert"
+  },
+  {
+   "id": "revue-2026-10-11-03",
+   "titre": "Mexique : l'ouragan Simon, de catégorie 4, doit toucher terre sur la côte du Jalisco le 11 octobre",
+   "resume": "L'ouragan Simon, avec des vents soutenus de 240 km/h le 10 octobre, doit atteindre la côte du Pacifique le 11 au matin entre La Huerta et Tomatlán (Jalisco), selon la protection civile mexicaine. Le Centre national des ouragans américain prévoit 25 à 51 cm de pluie dans le sud-ouest du pays.",
+   "source": "Mexico News Daily",
+   "theme": "Mexique · Climat",
+   "url": "https://mexiconewsdaily.com/news/simon-strengthening-rapidly-hit-jalisco-or-colima-as-major-hurricane-this-weekend/",
+   "autres": [
+    {
+     "source": "Free Malaysia Today",
+     "url": "https://www.freemalaysiatoday.com/category/world/2026/10/10/hurricane-simon-strengthens-off-mexico-s-pacific-coast"
+    },
+    {
+     "source": "Devdiscourse (Reuters)",
+     "url": "https://www.devdiscourse.com/article/international/3989905-hurricane-simon-rapidly-strengths-off-mexicos-pacific-coast-threatens-tourist-region"
+    }
+   ],
+   "acces": "ouvert"
+  },
+  {
+   "id": "revue-2026-10-11-04",
+   "titre": "Afrique du Sud : retrait d'une directive sur l'asile après des violences anti-migrants",
+   "resume": "Le ministère de l'Intérieur a retiré le 9 octobre une directive du 28 septembre sur les demandes d'asile, au lendemain de violences anti-migrants : 14 véhicules incendiés à Durban et 10 à Soweto. Elle appliquait un arrêt de la Cour constitutionnelle du 7 juillet, qui reste en vigueur ; une nouvelle procédure est annoncée, sans calendrier.",
+   "source": "Al Jazeera",
+   "theme": "Afrique · Afrique du Sud · Migration",
+   "url": "https://www.aljazeera.com/news/2026/10/8/south-africa-protests-turn-violent-amid-rage-over-asylum-ruling",
+   "autres": [
+    {
+     "source": "Al Jazeera",
+     "url": "https://www.aljazeera.com/news/2026/10/8/south-africa-protests-turn-violent-amid-rage-over-asylum-ruling"
+    },
+    {
+     "source": "Club of Mozambique",
+     "url": "https://clubofmozambique.com/news/south-africa-withdraws-asylum-directive-after-anti-migrant-violence/"
+    },
+    {
+     "source": "CNBC Africa",
+     "url": "https://www.cnbcafrica.com/2026/south-africa-withdraws-asylum-directive-after-anti-migrant-violence"
+    }
+   ],
+   "acces": "ouvert"
+  },
+  {
+   "id": "revue-2026-10-11-05",
+   "titre": "Venezuela : nouvelle accusation de complot de torture contre Maduro et son épouse aux États-Unis",
+   "resume": "Un acte d'accusation révisé, rendu public le 8 octobre à New York, ajoute un chef de complot de torture contre Nicolás Maduro et, pour la première fois, Cilia Flores. Les accusés, détenus à Brooklyn, nient les faits ; leur procès est fixé au 1er juin 2027, selon la BBC Mundo.",
+   "source": "La Silla Vacía",
+   "theme": "Amériques · Venezuela · Justice",
+   "url": "https://www.lasillavacia.com/en-vivo/ee-uu-acusa-por-tortura-a-nicolas-maduro-y-su-esposa-cilia-flores/",
+   "autres": [
+    {
+     "source": "BBC Mundo",
+     "url": "https://www.teletica.com/bbc-news-mundo/nueva-york-nuevos-cargos-contra-maduro-y-su-esposa-por-presuntas-torturas-a-ciudadanos-de-ee-uu_418842"
+    },
+    {
+     "source": "Associated Press",
+     "url": "https://www.wlox.com/2026/10/08/new-us-indictment-charges-former-venezuelan-president-nicols-maduro-with-torture/"
+    }
+   ],
+   "acces": "ouvert"
+  },
+  {
+   "id": "revue-2026-10-11-06",
+   "titre": "Philippines : la CPI juge Rodrigo Duterte apte à être jugé, le procès doit s'ouvrir le 30 novembre",
+   "resume": "La chambre de première instance III de la CPI a jugé, dans une décision du 28 septembre rendue publique le 8 octobre, l'ancien président apte à comparaître pour crimes contre l'humanité, sur l'avis unanime de trois experts. Le procès est prévu le 30 novembre, avec des aménagements liés à son âge et à sa santé.",
+   "source": "Al Jazeera",
+   "theme": "Asie-Pacifique · Philippines · Justice",
+   "url": "https://www.aljazeera.com/news/2026/10/8/philippines-ex-president-duterte-fit-to-stand-trial-icc-rules",
+   "autres": [
+    {
+     "source": "Philstar",
+     "url": "https://www.philstar.com/headlines/2026/10/09/2562023/icc-rules-rodrigo-duterte-fit-stand-trial"
+    },
+    {
+     "source": "Tempo",
+     "url": "https://en.tempo.co/read/2121205/rodrigo-duterte-ruled-fit-to-stand-trial-by-icc-judges"
+    },
+    {
+     "source": "Washington Times",
+     "url": "https://www.washingtontimes.com/news/2026/oct/8/philippine-ex-president-rodrigo-duterte-fit-stand-trial-international/"
+    }
+   ],
+   "acces": "ouvert"
+  },
+  {
+   "id": "revue-2026-10-11-07",
+   "titre": "Espagne : l'UGT et les CCOO appellent à une grève générale le 11 novembre sur le logement",
+   "resume": "Les deux principaux syndicats espagnols, l'UGT et les CCOO, ont convenu d'une grève générale le 11 novembre, la première soutenue conjointement par les deux depuis 14 ans, selon Reuters. Elle précède de deux jours le début de la campagne des élections anticipées du 29 novembre, convoquées après le rejet par le Parlement de décrets sur le logement.",
+   "source": "Al Jazeera",
+   "theme": "Europe · Espagne · Social",
+   "url": "https://www.aljazeera.com/news/2026/10/7/spanish-unions-call-general-strike-over-housing-before-snap-election",
+   "autres": [
+    {
+     "source": "Reuters via The Star",
+     "url": "https://www.thestar.com.my/news/world/2026/10/07/spanish-unions-call-general-strike-for-november-11-weeks-before-snap-election"
+    },
+    {
+     "source": "Ara",
+     "url": "https://en.ara.cat/economy/the-general-strike-for-the-housing-crisis-will-be-november-11_1_5872142.html"
+    }
+   ],
+   "acces": "ouvert"
+  },
+  {
+   "id": "revue-2026-10-11-08",
+   "titre": "Liban : Washington lève les restrictions aériennes de 1985, sans reprise imminente des vols",
+   "resume": "Une proclamation américaine signée le 30 septembre et publiée le 5 octobre révoque des ordres présidentiels de 1985 à 2007 limitant les liaisons aériennes avec le Liban ; le président Joseph Aoun a salué la décision le 10 octobre. Une reprise des vols directs reste soumise à des évaluations américaines de sécurité, et aucune compagnie n'a annoncé de ligne.",
+   "source": "L'Orient Today",
+   "theme": "Moyen-Orient · Liban · Transports",
+   "url": "https://today.lorientlejour.com/article/1550346/lebanonus-direct-flights-trump-lifts-40-year-old-restrictions-but-resumption-still-years-away.html",
+   "autres": [
+    {
+     "source": "Haaretz",
+     "url": "https://www.haaretz.com/world-news/2026-10-10/ty-article/u-s-lifts-decades-old-ban-on-direct-flights-to-lebanon/000001a1-25da-d90c-a7bd-addef9640000"
+    },
+    {
+     "source": "Naharnet",
+     "url": "https://www.naharnet.com/stories/en/323035-aoun-hails-trump-move-to-officially-lift-ban-on-direct-us-flights"
+    },
+    {
+     "source": "The New Arab",
+     "url": "https://www.newarab.com/news/trump-ends-decades-old-restrictions-direct-us-lebanon-flights"
+    }
+   ],
+   "acces": "indetermine"
+  }
+ ]
+}

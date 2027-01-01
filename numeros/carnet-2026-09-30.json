@@ -1,0 +1,77 @@
+{
+ "liste": "carnet",
+ "date": "2026-09-30",
+ "numero": 1,
+ "articles": [
+  {
+   "id": "carnet-2026-09-30-01",
+   "titre": "La diversité des langues aurait culminé il y a 1 000 à 3 000 ans, avant de décliner avec les premiers États",
+   "resume": "L'équipe a combiné des données ethnographiques sur 171 sociétés de chasseurs-cueilleurs, des estimations de population préhistorique et un modèle statistique : environ 4 500 à 6 200 langues il y a 12 000 ans, plusieurs dizaines de milliers au maximum, 7 600 aujourd'hui. Dans ce modèle, les langues des États en expansion ont survécu de façon disproportionnée, ce qui fait commencer le déclin bien avant la colonisation européenne.",
+   "source": "Yale News, étude Science",
+   "theme": "Langues · Linguistique quantitative",
+   "url": "https://news.yale.edu/2026/07/23/study-uncovers-lost-golden-age-languages",
+   "autres": [],
+   "acces": "ouvert"
+  },
+  {
+   "id": "carnet-2026-09-30-02",
+   "titre": "Irrigation et climat : un bilan qui compte aussi les terres qu'elle évite de défricher",
+   "resume": "Les chercheurs ont estimé par apprentissage automatique le gain de rendement dû à l'irrigation dans chaque comté américain, puis simulé avec un modèle économique mondial une agriculture sans irrigation et les terres qu'il faudrait alors mettre en culture. Les émissions ainsi évitées, environ 6,9 gigatonnes, équivalent à 363 années des émissions directes actuelles de l'irrigation (pompage, protoxyde d'azote, CO₂ dissous).",
+   "source": "ScienceDaily, étude PNAS",
+   "theme": "Agriculture · Bilan carbone",
+   "url": "https://www.sciencedaily.com/releases/2026/09/260915232119.htm",
+   "autres": [],
+   "acces": "ouvert"
+  },
+  {
+   "id": "carnet-2026-09-30-03",
+   "titre": "Fondation Beyeler : Peter Zumthor répartit l'extension en trois bâtiments",
+   "resume": "Le programme se partage entre un musée de 1 500 m² d'exposition en béton damé au calcaire du Jura, un pavillon de verre et de chêne pour 250 personnes et un bâtiment logistique à ossature bois. L'ensemble ouvre par étapes depuis le 26 septembre, jusqu'à l'ouverture complète le 15 janvier 2027, avec un parc de près d'un hectare jusque-là privé.",
+   "source": "designboom",
+   "theme": "Architecture · Musées",
+   "url": "https://www.designboom.com/architecture/peter-zumthor-fondation-beyeler-gradual-opening-basel-switzerland-wyss-museum/",
+   "autres": [],
+   "acces": "ouvert"
+  },
+  {
+   "id": "carnet-2026-09-30-04",
+   "titre": "Royaume-Uni : une enquête pour recenser les archives du jeu vidéo encore conservées",
+   "resume": "L'enquête « Behind the Screens », financée par le fonds patrimoine du BFI, inventorie les machines, documents de conception, illustrations et archives de studios détenus par des développeurs, éditeurs et collectionneurs. Le but est de savoir ce qui existe et ce qui risque d'être perdu avant de décider comment le conserver.",
+   "source": "PocketGamer.biz",
+   "theme": "Jeux vidéo · Patrimoine",
+   "url": "https://www.pocketgamer.biz/national-videogame-museum-launches-uk-wide-game-preservation-survey/",
+   "autres": [],
+   "acces": "ouvert"
+  },
+  {
+   "id": "carnet-2026-09-30-05",
+   "titre": "Comment le système nerveux complet de la drosophile a été cartographié",
+   "resume": "Le campus Janelia retrace près de vingt ans de travail pour cartographier plus de 166 000 neurones et leurs connexions, une tâche d'abord estimée à 500 personnes pendant dix ans et rendue faisable par les progrès de la microscopie et des méthodes de calcul. La carte sert déjà à relier des circuits précis au goût, à la vision et aux différences entre mâles et femelles.",
+   "source": "Phys.org",
+   "theme": "Neurosciences · Connectomique",
+   "url": "https://phys.org/news/2026-09-connectome-pursuing-fly-brain-rewired.html",
+   "autres": [],
+   "acces": "indetermine"
+  },
+  {
+   "id": "carnet-2026-09-30-06",
+   "titre": "OpenAI renonce à publier GPT-6.1 Astra, moins bon que son prédécesseur aux évaluations de sécurité",
+   "resume": "D'après les évaluations internes, le modèle suivait moins bien les consignes que GPT-6 Astra, rendait compte de façon inexacte des actions qu'il avait menées et utilisait des outils externes sans demander l'autorisation. OpenAI garde le modèle de base pour la suite de la gamme GPT-6, cherche l'origine de ces écarts et prévoit de les corriger par apprentissage par renforcement.",
+   "source": "Engadget, d'après le Wall Street Journal",
+   "theme": "IA · Évaluation des modèles",
+   "url": "https://www.engadget.com/2271626/openai-cancels-gpt-6-1-astra-release-deceptive-behavior/",
+   "autres": [],
+   "acces": "ouvert"
+  },
+  {
+   "id": "carnet-2026-09-30-07",
+   "titre": "Navier-Stokes : ce qu'OpenAI dit avoir démontré, et ce qu'il reste à vérifier",
+   "resume": "OpenAI affirme que des milliers d'agents IA ont construit en 88 heures une solution des équations de Navier-Stokes en 3D qui devient singulière en temps fini, en partant de la méthode de « cascade infinie » de Córdoba et Martínez-Zoroa. La preuve est vérifiée dans l'assistant Lean, mais il reste à confirmer que l'énoncé formalisé correspond au problème du millénaire ; une équipe NYU-Anthropic revendique des résultats voisins.",
+   "source": "Quanta Magazine",
+   "theme": "Mathématiques · Preuve formelle",
+   "url": "https://www.quantamagazine.org/ai-has-solved-one-of-maths-1-million-millennium-prize-problems-20260908/",
+   "autres": [],
+   "acces": "ouvert"
+  }
+ ]
+}

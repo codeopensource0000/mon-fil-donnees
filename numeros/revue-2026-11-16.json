@@ -1,0 +1,155 @@
+{
+ "liste": "revue",
+ "date": "2026-11-16",
+ "numero": 30,
+ "articles": [
+  {
+   "id": "revue-2026-11-16-01",
+   "titre": "Ukraine : Zelensky dit que Washington a évoqué un retrait du Donbass contre l'adhésion à l'OTAN",
+   "resume": "Volodymyr Zelensky affirme que des négociateurs américains lui ont demandé si l'Ukraine se retirerait du Donbass en échange d'une adhésion à l'OTAN ; il dit refuser de céder des territoires et n'organiser un référendum que si Washington et l'OTAN confirmaient une offre complète. Al Jazeera ne cite aucune réaction officielle américaine ou russe.",
+   "source": "Al Jazeera",
+   "theme": "Ukraine · Négociations",
+   "url": "https://www.aljazeera.com/news/2026/11/14/us-suggested-ukraine-cede-parts-of-donbas-to-russia-to-become-part-of-nato",
+   "autres": [
+    {
+     "source": "CNN",
+     "url": "https://www.cnn.com/2026/11/14/europe/us-ukraine-zelensky-nato-intl"
+    },
+    {
+     "source": "Kyiv Post",
+     "url": "https://www.kyivpost.com/post/90115"
+    }
+   ],
+   "acces": "ouvert"
+  },
+  {
+   "id": "revue-2026-11-16-02",
+   "titre": "Chine : Xi Jinping, Donald Trump et Vladimir Poutine doivent se réunir le 19 novembre à Shenzhen",
+   "resume": "Le Kremlin, la Maison-Blanche puis le ministère chinois des Affaires étrangères ont confirmé une rencontre à trois en marge du sommet de l'APEC, le jeudi 19 novembre, la première réunissant ces dirigeants. Donald Trump doit aussi voir Xi Jinping en tête-à-tête le même jour, et une trêve commerciale sino-américaine arrive à échéance en janvier.",
+   "source": "CNBC",
+   "theme": "Chine · Diplomatie",
+   "url": "https://www.cnbc.com/2026/11/16/trump-xi-putin-ukraine-nuclear-tariffs-russia-iran-.html",
+   "autres": [
+    {
+     "source": "Anadolu",
+     "url": "https://www.aa.com.tr/en/eurasia/kremlin-says-putin-xi-trump-to-hold-trilateral-meeting-in-shenzhen-on-nov-19/4125290"
+    },
+    {
+     "source": "Bernama",
+     "url": "https://www.bernama.com/en/world/news.php?id=2634960"
+    }
+   ],
+   "acces": "ouvert"
+  },
+  {
+   "id": "revue-2026-11-16-03",
+   "titre": "Soudan du Sud : les premières élections nationales reportées du 22 décembre 2026 au 11 février 2027",
+   "resume": "La commission électorale nationale a fixé le scrutin au 11 février 2027, au lieu du 22 décembre 2026 ; selon l'AP, elle n'a pas donné de raison, les préoccupations citées étant l'insécurité, le manque de financement et l'état des préparatifs. Selon Anadolu, l'inscription des électeurs est prévue du 14 au 28 novembre et les résultats définitifs le 15 février.",
+   "source": "CGTN",
+   "theme": "Soudan du Sud · Élections",
+   "url": "https://newsaf.cgtn.com/news/2026-11-15/South-Sudan-pushes-general-elections-to-February-2027-1S4rZynRmZq/p.html",
+   "autres": [
+    {
+     "source": "Anadolu",
+     "url": "https://aa.com.tr/en/africa/south-sudan-s-long-awaited-elections-delayed-again-as-nec-sets-feb-11-2027-poll-date/4125040"
+    },
+    {
+     "source": "CGTN",
+     "url": "https://newsaf.cgtn.com/news/2026-11-15/South-Sudan-pushes-general-elections-to-February-2027-1S4rZynRmZq/p.html"
+    }
+   ],
+   "acces": "ouvert"
+  },
+  {
+   "id": "revue-2026-11-16-04",
+   "titre": "Soudan : frappes de drones de l'armée au Kordofan occidental, 10 civils tués à Al-Nuhud",
+   "resume": "Selon Sudan Tribune, l'armée a mené dimanche une campagne « intensive » de frappes de drones contre des positions des Forces de soutien rapide (FSR) au Kordofan occidental, en progressant vers Al-Nuhud, d'où des milliers de civils fuiraient. Selon un groupe de secours local cité par Anadolu, les FSR ont tué 10 civils dans cette ville depuis jeudi.",
+   "source": "Sudan Tribune",
+   "theme": "Afrique · Soudan · Conflit",
+   "url": "https://sudantribune.com/article/321257",
+   "autres": [
+    {
+     "source": "Anadolu",
+     "url": "https://www.aa.com.tr/en/world/morning-briefing-nov-15-2026/4125489"
+    }
+   ],
+   "acces": "indetermine"
+  },
+  {
+   "id": "revue-2026-11-16-05",
+   "titre": "Pérou : le pape Léon XIV en visite à Lima, Chiclayo, Cusco et Pucallpa",
+   "resume": "Le pape Léon XIV poursuit sa visite au Pérou, accueilli à Lima par la présidente Keiko Fujimori selon l'AP, avec des étapes à Chiclayo, Cusco et Pucallpa, en Amazonie ; selon le Rio Times, il y a célébré une messe dimanche. Le déplacement s'inscrit dans une tournée sud-américaine commencée en Uruguay le 6 novembre.",
+   "source": "ITV News",
+   "theme": "Amériques · Pérou · Visite du pape",
+   "url": "https://www.itv.com/news/2026-11-11/popemania-hits-peru-as-the-pontiff-returns-to-his-second-homeland",
+   "autres": [
+    {
+     "source": "CTV News",
+     "url": "https://www.ctvnews.ca/world/article/pope-leo-returns-to-what-is-expected-to-be-a-national-party-in-his-second-homeland-of-peru/"
+    },
+    {
+     "source": "Rio Times",
+     "url": "https://www.riotimesonline.com/latin-american-pulse-for-monday-november-16-2026"
+    }
+   ],
+   "acces": "ouvert"
+  },
+  {
+   "id": "revue-2026-11-16-06",
+   "titre": "ASEAN : sommet à Manille, les dirigeants de la junte birmane toujours exclus",
+   "resume": "Selon l'Irrawaddy, les Philippines, qui président l'ASEAN, ont confirmé que les dirigeants du régime birman restent exclus du 49e sommet à Manille ; la Birmanie y est représentée par le directeur général de ses affaires ASEAN. À l'ouverture, les dirigeants ont dit ne pas normaliser leurs relations avec le gouvernement militaire, selon l'AP.",
+   "source": "The Irrawaddy",
+   "theme": "Asie-Pacifique · ASEAN · Birmanie",
+   "url": "https://www.irrawaddy.com/?p=156488",
+   "autres": [
+    {
+     "source": "Bernama",
+     "url": "https://bernama.com/en/news.php?id=2631403"
+    },
+    {
+     "source": "Human Rights Watch",
+     "url": "https://hrw.org/news/2026/11/11/letter-to-philippine-president-on-upcoming-asean-meetings-and-myanmar"
+    }
+   ],
+   "acces": "ouvert"
+  },
+  {
+   "id": "revue-2026-11-16-07",
+   "titre": "Estonie : fermeture de tous les postes-frontières avec la Russie à partir du 1er décembre",
+   "resume": "Le ministre Margus Tsahkna annonce la fermeture des trois postes (Narva, Luhamaa, Koidula) après une tentative d'incendie contre le fabricant de drones Threod Systems, que Tallinn attribue au renseignement militaire russe (GRU) ; huit personnes résidant en Lettonie ont été arrêtées. La porte-parole du ministère russe, Maria Zakharova, dit que Moscou va vérifier l'information et parle de « russophobie ».",
+   "source": "Euronews",
+   "theme": "Europe · Estonie · Russie · Sécurité",
+   "url": "https://www.euronews.com/2026/11/16/estonia-to-close-russia-border-after-sabotage-bid-on-drone-maker-foreign-minister-says",
+   "autres": [
+    {
+     "source": "Al Jazeera",
+     "url": "https://www.aljazeera.com/news/2026/11/15/estonia-to-close-border-crossings-with-russia-after-attack-on-drone-maker"
+    },
+    {
+     "source": "Estonian World",
+     "url": "https://estonianworld.com/security/estonia-plans-to-close-its-road-crossings-with-russia-after-an-attack-on-drone-maker-threod/"
+    }
+   ],
+   "acces": "ouvert"
+  },
+  {
+   "id": "revue-2026-11-16-08",
+   "titre": "Israël : Netanyahou renouvelle son offre d'union à Eisenkot, qui parle d'un « bluff »",
+   "resume": "Le Premier ministre sortant Benyamin Netanyahou a renouvelé son offre de gouvernement d'union à Gadi Eisenkot, qui parle d'un « bluff » mais confirme des discussions entre son parti Yashar et le Likoud. Le président Herzog lui a donné jusqu'au 6 décembre, prolongeable jusqu'au 20, pour former une coalition.",
+   "source": "Al Jazeera",
+   "theme": "Moyen-Orient · Israël · Gouvernement",
+   "url": "https://www.aljazeera.com/news/2026/11/15/can-netanyahu-and-eisenkot-form-a-unity-government-in-israel",
+   "autres": [
+    {
+     "source": "Haaretz",
+     "url": "https://www.haaretz.com/israel-news/israel-politics/2026-11-16/ty-article/.premium/haredi-party-sources-report-significant-progress-in-talks-with-eisenkot-bloc/000001a1-e110-ddc9-abb7-edd28f4b0000"
+    },
+    {
+     "source": "The New Arab",
+     "url": "https://www.newarab.com/news/eisenkot-says-netanyahu-cannot-stay-office-minute-longer"
+    }
+   ],
+   "acces": "ouvert"
+  }
+ ]
+}

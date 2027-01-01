@@ -1,0 +1,144 @@
+{
+ "liste": "revue",
+ "date": "2026-11-07",
+ "numero": 27,
+ "articles": [
+  {
+   "id": "revue-2026-11-07-01",
+   "titre": "Paraguay : Santiago Peña quitte la présidence après la faillite d'Ueno Bank, Alliana lui succède",
+   "resume": "Santiago Peña a annoncé sa démission le 5 novembre, après la mise en résolution d'Ueno Bank (environ 3 millions de clients sans accès à leurs comptes), et le vice-président Pedro Alliana a prêté serment le 6. Alliana doit achever le mandat, qui court jusqu'au 15 août 2028, tandis que des poursuites pénales visent les dirigeants de la banque.",
+   "source": "Euronews",
+   "theme": "Paraguay · Politique",
+   "url": "https://www.euronews.com/2026/11/05/paraguayan-president-resigns-amid-bank-collapse-leaving-3m-people-without-access-to-bank-a",
+   "autres": [
+    {
+     "source": "Reuters (via Yahoo Noticias)",
+     "url": "https://es-us.noticias.yahoo.com/pedro-alliana-asume-presidencia-paraguay-233213791.html"
+    },
+    {
+     "source": "CNN Chile (EFE)",
+     "url": "https://www.cnnchile.com/mundo/pedro-alliana-asume-la-presidencia-de-paraguay-tras-destitucion-de-santiago-pena-por-caso-ueno-bank/"
+    },
+    {
+     "source": "AP (via News4Jax)",
+     "url": "https://www.news4jax.com/business/2026/11/03/paraguay-seizes-major-digital-bank-tied-to-president-leaving-millions-of-customers-in-limbo/"
+    }
+   ],
+   "acces": "ouvert"
+  },
+  {
+   "id": "revue-2026-11-07-02",
+   "titre": "RDC : au moins 33 civils tués à Cantine, zone touchée par Ebola, dans une attaque attribuée aux ADF",
+   "resume": "Des combattants présumés des ADF, groupe lié à l'État islamique, ont tué au moins 33 civils dans la nuit à Cantine, à environ 50 km à l'ouest de Beni, selon la société civile citée par Reuters. Des patients atteints ou suspectés d'Ebola ont fui un centre de santé voisin ; le Nord-Kivu concentre la moitié des nouveaux cas.",
+   "source": "ThePrint (Reuters)",
+   "theme": "RDC · Violences",
+   "url": "https://theprint.in/world/islamist-militants-force-ebola-patients-to-flee-in-deadly-congo-raid/3092732",
+   "autres": [
+    {
+     "source": "Anadolu (via UA.News)",
+     "url": "https://ua.news/en/dovkolo-svitu/u-dr-kongo-kilkist-zhertv-napadu-imovirnikh-boiovikiv-adf-zrosla-do-33-anadolu-agency"
+    },
+    {
+     "source": "Daily Pioneer (Reuters)",
+     "url": "https://dailypioneer.com/world/is-linked-militants-kill-33-in-congo-says-civil-society"
+    }
+   ],
+   "acces": "a_verifier"
+  },
+  {
+   "id": "revue-2026-11-07-03",
+   "titre": "Bulgarie : Iliana Iotova remporte la présidentielle avec environ 57,6 % des voix face à Gyourov",
+   "resume": "Selon les résultats quasi définitifs rapportés par Reuters, la présidente par intérim Iliana Iotova a obtenu environ 57,6 % des voix au second tour du 1er novembre, contre 39,5 % pour Andreï Gyourov, qui a reconnu sa défaite. Elle serait la première femme élue cheffe de l'État bulgare.",
+   "source": "The Star (Reuters)",
+   "theme": "Bulgarie · Élection",
+   "url": "https://www.thestar.com.my/news/world/2026/11/02/bulgaria039s-iotova-wins-presidential-runoff-near-final-results-show",
+   "autres": [
+    {
+     "source": "Al Jazeera",
+     "url": "https://aljazeera.com/news/2026/11/1/bulgarian-president-yotova-leads-runoff-exit-polls-show"
+    },
+    {
+     "source": "Kuwait Times",
+     "url": "https://kuwaittimes.com/article/52846/world/bulgarian-president-iotova-wins-runoff-by-wide-margin/"
+    }
+   ],
+   "acces": "ouvert"
+  },
+  {
+   "id": "revue-2026-11-07-04",
+   "titre": "Tanzanie : Tundu Lissu acquitté de trahison mais condamné à quatre ans de prison pour incitation",
+   "resume": "La Haute Cour de Dar es Salaam a acquitté le 6 novembre le chef de l'opposition Tundu Lissu de l'accusation de trahison, passible de la peine de mort, mais l'a condamné à quatre ans de prison pour incitation, pour des propos sur les réformes électorales avant la présidentielle contestée de l'an dernier. Son parti annonce un appel.",
+   "source": "The Citizen",
+   "theme": "Afrique · Tanzanie · Justice",
+   "url": "https://www.thecitizen.co.tz/tanzania/news/national/lissu-acquitted-of-treason-but-convicted-of-incitement-5660696",
+   "autres": [
+    {
+     "source": "Bloomberg",
+     "url": "https://www.bloomberg.com/news/articles/2026-11-06/tanzania-court-acquits-opposition-chief-of-treason-charges"
+    },
+    {
+     "source": "Club of Mozambique",
+     "url": "https://clubofmozambique.com/news/tanzania-opposition-leader-lissu-acquitted-of-treason-but-sentenced-to-four-years-in-prison-for-incitement-watch/"
+    }
+   ],
+   "acces": "a_verifier"
+  },
+  {
+   "id": "revue-2026-11-07-05",
+   "titre": "Bangladesh : grève du textile, un conseil des salaires convient d'un relèvement du minimum",
+   "resume": "Des milliers d'ouvriers du textile ont bloqué des routes et affronté la police autour de Dacca pour réclamer 30 000 takas de salaire minimum, contre 12 500 depuis décembre 2023 ; environ 500 usines ont fermé temporairement. Le conseil des salaires créé le 1er novembre a convenu le 4 d'un relèvement, dont le montant n'est pas confirmé.",
+   "source": "Democracy Now",
+   "theme": "Asie-Pacifique · Bangladesh · Social",
+   "url": "https://www.democracynow.org/2026/11/3/headlines/bangladeshi_garment_workers_strike_demands_end_to_poverty_wages",
+   "autres": [
+    {
+     "source": "All India Radio",
+     "url": "https://newsonair.gov.in/garment-workers-in-bangladesh-protest-demand-minimum-monthly-wage-of-30000-taka/"
+    },
+    {
+     "source": "Kuwait Times",
+     "url": "https://kuwaittimes.com/article/52849/world/bangladesh-garment-workers-clash-with-police-over-pay/"
+    }
+   ],
+   "acces": "ouvert"
+  },
+  {
+   "id": "revue-2026-11-07-06",
+   "titre": "Belgique : la Chambre adopte la loi sur les visites domiciliaires pour expulsions",
+   "resume": "La Chambre a approuvé, après un débat nocturne, le texte de la ministre Anneleen Van Bossuyt (N-VA) permettant, avec l'accord d'un juge d'instruction, d'entrer au domicile de personnes en séjour irrégulier qui refusent de partir et menacent l'ordre public. Amnesty International et des ONG critiquent le texte, que la ministre défend.",
+   "source": "Brussels Times",
+   "theme": "Europe · Belgique · Migration",
+   "url": "https://www.brusselstimes.com/belgium/2392721/belgian-parliament-approves-controversial-home-entries-bill-after-firey-debate",
+   "autres": [
+    {
+     "source": "Amnesty International",
+     "url": "https://www.amnesty.org/en/latest/news/2026/11/no-to-home-raids-in-belgium/"
+    },
+    {
+     "source": "EUobserver",
+     "url": "https://euobserver.com/246021/belgian-parliament-to-vote-on-divisive-new-law-allowing-police-raids-on-peoples-homes-if-they-are-suspected-of-harbouring-an-undocumented-migrant/"
+    }
+   ],
+   "acces": "ouvert"
+  },
+  {
+   "id": "revue-2026-11-07-07",
+   "titre": "Yémen : au moins 30 morts dans des frappes sur un marché de Taëz, chaque camp accuse l'autre",
+   "resume": "Selon les Houthis, trois frappes aériennes saoudiennes ont tué au moins 30 civils et fait huit blessés sur le marché d'al-Hadara, dans le district d'al-Waziiya (Taëz). Le gouvernement reconnu accuse les Houthis d'avoir tiré des missiles balistiques et les autorités locales nient toute frappe aérienne ; Al Jazeera n'a pu vérifier aucune version.",
+   "source": "Al Jazeera",
+   "theme": "Moyen-Orient · Yémen · Conflit",
+   "url": "https://www.aljazeera.com/news/2026/11/6/yemeni-govt-forces-houthis-trade-blame-for-deadly-strikes-on-taiz-market",
+   "autres": [
+    {
+     "source": "Xinhua",
+     "url": "https://english.news.cn/20261107/cd7ed01493e44fd88d1e695f137ce7ab/c.html"
+    },
+    {
+     "source": "NBC News",
+     "url": "https://www.nbcnews.com/world/yemen/airstrikes-market-southwestern-yemen-kill-least-30-houthis-say-rcna607908"
+    }
+   ],
+   "acces": "ouvert"
+  }
+ ]
+}

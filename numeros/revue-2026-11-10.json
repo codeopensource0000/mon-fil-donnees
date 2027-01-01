@@ -1,0 +1,171 @@
+{
+ "liste": "revue",
+ "date": "2026-11-10",
+ "numero": 28,
+ "articles": [
+  {
+   "id": "revue-2026-11-10-01",
+   "titre": "Ukraine : pourparlers américano-russo-ukrainiens à Abou Dabi, après une frappe russe sur un village du front",
+   "resume": "Des négociateurs américains, russes et ukrainiens ouvrent le 10 novembre à Abou Dabi deux jours de pourparlers, les premiers à trois depuis février, avec Steve Witkoff et Jared Kushner comme médiateurs. Moscou demande le retrait ukrainien des zones du Donetsk qu'il contrôle encore, Kyiv l'exclut, et Kyiv affirme qu'une frappe russe a tué 55 personnes dans un village du front avant l'ouverture.",
+   "source": "France 24",
+   "theme": "Ukraine · Négociations",
+   "url": "https://www.france24.com/en/live-news/20261110-us-mediated-talks-with-russia-and-ukraine-to-start-in-abu-dhabi",
+   "autres": [
+    {
+     "source": "CNBC",
+     "url": "https://www.cnbc.com/2026/11/10/trump-russia-ukraine-abu-dhabi-war-talks.html"
+    },
+    {
+     "source": "Kuwait Times",
+     "url": "https://kuwaittimes.com/article/53348/world/us-mediated-russia-ukraine-talks-open-in-abu-dhabi/"
+    }
+   ],
+   "acces": "ouvert"
+  },
+  {
+   "id": "revue-2026-11-10-02",
+   "titre": "Israël : le président Herzog charge Gadi Eisenkot de former le gouvernement",
+   "resume": "Le président Isaac Herzog a chargé le 7 novembre Gadi Eisenkot, chef du parti Yashar!, de former le prochain gouvernement, après des recommandations de 67 députés contre 46 pour Benyamin Nétanyahou, selon Israel Hayom. Il dispose de 28 jours, prolongeables de 14, pour réunir une coalition, et Nétanyahou appelle à un gouvernement d'union nationale.",
+   "source": "Israel Hayom",
+   "theme": "Israël · Gouvernement",
+   "url": "https://www.israelhayom.com/2026/11/07/herzog-taps-eisenkot-to-form-next-government-after-securing-backing-of-67-mks/",
+   "autres": [
+    {
+     "source": "Boston Globe (AP)",
+     "url": "https://www.bostonglobe.com/2026/11/07/world/eisenkot-israel-form-government/"
+    },
+    {
+     "source": "The Jakarta Post",
+     "url": "https://thejakartapost.com/world/2026/11/06/eisenkot-tipped-to-form-israel-government-with-backing-of-arab-lists"
+    },
+    {
+     "source": "Gulf News",
+     "url": "https://gulfnews.com/world/mena/gadi-eisenkot-gets-first-shot-at-forming-israels-next-government-1.500739876"
+    }
+   ],
+   "acces": "ouvert"
+  },
+  {
+   "id": "revue-2026-11-10-03",
+   "titre": "COP31 : ouverture de la conférence sur le climat à Antalya, avec un ordre du jour arrêté",
+   "resume": "La COP31 s'est ouverte le 9 novembre à Antalya (Turquie) et doit durer jusqu'au 20 novembre ; Murat Kurum (Turquie) préside la conférence et Chris Bowen (Australie) les négociations. Selon Climate Home News, l'ordre du jour a été arrêté dès l'ouverture, avec plus de 160 points et une soixantaine de mandats de négociation, le groupe africain ayant obtenu trois priorités de finance et de commerce.",
+   "source": "ONU Info",
+   "theme": "Monde · Climat · COP31",
+   "url": "https://news.un.org/en/story/2026/11/1168763",
+   "autres": [
+    {
+     "source": "Climate Home News",
+     "url": "https://www.climatechangenews.com/2026/11/09/cop31-bulletin-day-1-australia-says-cover-decision-wont-spring-surprises/"
+    },
+    {
+     "source": "Daily Sabah",
+     "url": "https://www.dailysabah.com/turkiye/cop31-opens-in-turkiye-with-push-to-turn-climate-pledges-into-action/news/amp"
+    },
+    {
+     "source": "3News",
+     "url": "https://3news.com/world/cop31-antalya-super-el-nino-africa-climate-finance"
+    }
+   ],
+   "acces": "ouvert"
+  },
+  {
+   "id": "revue-2026-11-10-04",
+   "titre": "Cameroun : Paul Biya fixe au 7 février 2027 les législatives et municipales, déjà reportées deux fois",
+   "resume": "Le président Paul Biya a convoqué par décret du 9 novembre les élections législatives et municipales pour le 7 février 2027, selon BaretaNews. Ces scrutins avaient déjà été reportés deux fois ; le mandat des députés est prolongé jusqu'au 20 décembre 2026 et celui des conseillers municipaux jusqu'au 28 février 2027.",
+   "source": "BaretaNews",
+   "theme": "Afrique · Cameroun · Élections",
+   "url": "https://www.bareta.news/biya-decree-cameroon-parliamentary-municipal-elections-february-2027/",
+   "autres": [
+    {
+     "source": "234Radio",
+     "url": "https://234radio.com/cameroon-sets-date-for-twice-delayed-legislative-and-local-elections/"
+    },
+    {
+     "source": "Cameroon Intelligence Report",
+     "url": "https://www.cameroonintelligencereport.com/cpdm-crime-syndicate-date-for-twice-delayed-legislative-and-local-elections-revealed/"
+    }
+   ],
+   "acces": "ouvert"
+  },
+  {
+   "id": "revue-2026-11-10-05",
+   "titre": "Colombie : trois soldats tués dans une attaque de drones contre une base militaire à Santa Rosa del Sur",
+   "resume": "Des drones chargés d'explosifs ont frappé le 7 novembre une base de l'armée à Santa Rosa del Sur (département de Bolívar) : trois soldats sont morts, selon l'armée, qui compte huit blessés. Personne n'a revendiqué l'attaque, et le président Abelardo de la Espriella a affirmé que les auteurs n'auraient « nulle part où se cacher ».",
+   "source": "CTV News (AP)",
+   "theme": "Amériques · Colombie · Sécurité",
+   "url": "https://www.ctvnews.ca/world/article/drone-attack-on-a-colombian-military-base-leaves-3-soldiers-dead/",
+   "autres": [
+    {
+     "source": "Vanguardia",
+     "url": "https://www.vanguardia.com/colombia/2026/11/07/ataque-con-drones-en-el-sur-de-bolivar-deja-tres-militares-muertos-y-16-heridos/"
+    },
+    {
+     "source": "Panamá América",
+     "url": "https://www.panamaamerica.com.pa/mundo/ataque-con-drones-contra-militares-en-colombia-deja-16-heridos-graves-y-3-muertos-1281757"
+    }
+   ],
+   "acces": "ouvert"
+  },
+  {
+   "id": "revue-2026-11-10-06",
+   "titre": "Nouvelle-Zélande : les législatives du 7 novembre ne dégagent pas de majorité claire, les votes spéciaux décideront",
+   "resume": "Le dépouillement des élections générales néo-zélandaises du 7 novembre était achevé à environ 86 % le 8 novembre, avec quelque 399 000 votes spéciaux à compter. Le Premier ministre Christopher Luxon estime que la coalition dirigée par le National a « un chemin » pour gouverner mais que le résultat est « trop serré » ; les résultats officiels sont attendus le 27 novembre.",
+   "source": "Khaleej Times",
+   "theme": "Asie-Pacifique · Nouvelle-Zélande · Élections",
+   "url": "https://www.khaleejtimes.com/world/new-zealand-pm-sees-path-back-to-office-but-vote-too-close-to-call-2",
+   "autres": [
+    {
+     "source": "The Spinoff",
+     "url": "https://thespinoff.co.nz/politics/08-11-2026/who-won-the-2026-election"
+    },
+    {
+     "source": "Bernama",
+     "url": "https://bernama.com/en/news.php?id=2631508"
+    }
+   ],
+   "acces": "ouvert"
+  },
+  {
+   "id": "revue-2026-11-10-07",
+   "titre": "Pologne : fusillade sur la place du Marché de Cracovie, six morts",
+   "resume": "Un homme a ouvert le feu depuis sa voiture sur la place du Marché de Cracovie le 7 novembre, tuant six personnes et en blessant 15 ou 16 selon les sources, avant d'être blessé et arrêté par la police. Le ministre de l'Intérieur Marcin Kierwinski dit qu'il semblait attiré par des idéologies d'extrême droite ; le Premier ministre Donald Tusk parle d'un acte de terrorisme, et aucun mobile n'est confirmé.",
+   "source": "Al Jazeera",
+   "theme": "Europe · Pologne · Sécurité",
+   "url": "https://www.aljazeera.com/news/2026/11/7/casualties-reported-after-shooting-in-polands-krakow",
+   "autres": [
+    {
+     "source": "Times of Israel",
+     "url": "https://www.timesofisrael.com/six-killed-as-polish-gunman-opens-fire-in-krakows-main-square/"
+    },
+    {
+     "source": "ITV News",
+     "url": "https://www.itv.com/news/2026-11-07/gunman-opens-fire-from-car-in-krakow-main-square-killing-six"
+    },
+    {
+     "source": "The Nightly",
+     "url": "https://thenightly.com.au/world/poland-shooting-six-people-killed-by-gunman-in-krakows-square-15-others-injured-c-23130528"
+    }
+   ],
+   "acces": "ouvert"
+  },
+  {
+   "id": "revue-2026-11-10-08",
+   "titre": "Arabie saoudite : la coalition dit avoir intercepté des missiles houthis vers Riyadh, incendie sur l'oléoduc Est-Ouest",
+   "resume": "La coalition conduite par l'Arabie saoudite dit avoir détruit le 10 novembre un missile balistique et un missile de croisière tirés vers Riyadh, ainsi qu'un missile vers la région sud et un drone dans l'est, et les attribue aux Houthis. La veille, un incendie maîtrisé a touché l'oléoduc Est-Ouest près de Médine sans faire de blessé, selon le ministère saoudien de l'Énergie, et l'auteur n'a pas été officiellement identifié.",
+   "source": "Asharq Al-Awsat",
+   "theme": "Moyen-Orient · Arabie saoudite · Yémen · Conflit",
+   "url": "https://english.aawsat.com/gulf/5339524-coalition-air-defenses-destroy-ballistic-cruise-missiles-fired-houthis-riyadh",
+   "autres": [
+    {
+     "source": "Reuters (via StreetInsider)",
+     "url": "https://www.streetinsider.com/Reuters/Saudi-led+coalition+says+it+intercepts+two+Houthi+missiles+fired+towards+Riyadh/27316914.html"
+    },
+    {
+     "source": "Finwire (reprise Al Jazeera)",
+     "url": "https://finwire.io/news/world-news/saudi-arabia-downs-missiles-fired-at-riyadh-after-houthi-attack-on-pipeline"
+    }
+   ],
+   "acces": "ouvert"
+  }
+ ]
+}

@@ -1,0 +1,167 @@
+{
+ "liste": "revue",
+ "date": "2026-10-06",
+ "numero": 7,
+ "articles": [
+  {
+   "id": "revue-2026-10-06-01",
+   "titre": "Espagne : Pedro Sánchez avance les législatives au 29 novembre après un rejet sur le logement",
+   "resume": "Le chef du gouvernement Pedro Sánchez a annoncé le 5 octobre des élections générales anticipées le 29 novembre, après le rejet par le Congrès de deux décrets sur le logement. Les syndicats UGT et CCOO préparent une grève générale sur le logement, selon elEconomista.",
+   "source": "Infobae",
+   "theme": "Espagne · Politique",
+   "url": "https://www.infobae.com/espana/2026/10/05/pedro-sanchez-adelanta-las-elecciones-generales-al-29-de-noviembre-debemos-movilizarnos-y-que-el-parlamento-nos-dote-con-una-mayoria/",
+   "autres": [
+    {
+     "source": "El Imparcial",
+     "url": "https://www.elimparcial.com/mundo/2026/10/05/pedro-sanchez-adelanta-las-elecciones-en-espana-al-29-de-noviembre-y-apuesta-su-continuidad-en-plena-crisis-de-vivienda/"
+    },
+    {
+     "source": "La República",
+     "url": "https://larepublica.pe/mundo/2026/10/05/pedro-sanchez-convoca-elecciones-anticipadas-en-espana-tras-el-rechazo-de-la-oposicion-a-su-reforma-de-vivienda-443240"
+    }
+   ],
+   "acces": "ouvert"
+  },
+  {
+   "id": "revue-2026-10-06-02",
+   "titre": "Caraïbes : une nouvelle frappe militaire américaine contre une embarcation fait quatre morts",
+   "resume": "Le Commandement Sud américain affirme avoir tué quatre « narcoterroristes » le 4 octobre dans une frappe contre une embarcation, sans preuve publique d'un chargement de drogue, selon plusieurs médias. Le bilan cumulé des opérations serait d'au moins 235 morts en 70 frappes, et des experts de l'ONU ont mis en cause leur légalité le 22 septembre.",
+   "source": "Al Jazeera",
+   "theme": "Caraïbes · Sécurité",
+   "url": "https://www.aljazeera.com/news/2026/10/5/latest-us-military-strike-on-alleged-drug-boat-kills-four-in-caribbean",
+   "autres": [
+    {
+     "source": "CNN en Español",
+     "url": "https://cnnespanol.cnn.com/2026/10/05/eeuu/caribe-ataque-embarcacion-narcotrafico-trax"
+    },
+    {
+     "source": "Infobae (EFE)",
+     "url": "https://www.infobae.com/america/agencias/2026/10/05/el-mando-sur-de-eeuu-mata-a-cuatro-narcoterroristas-en-un-ataque-contra-una-lancha-en-el-caribe/"
+    },
+    {
+     "source": "El Imparcial",
+     "url": "https://www.elimparcial.com/mundo/2026/10/05/ejercito-de-estados-unidos-ataca-presunta-narcolancha-en-el-mar-caribe-y-reporta-4-muertos-no-mostro-pruebas-publicas-de-que-llevara-droga/"
+    }
+   ],
+   "acces": "ouvert"
+  },
+  {
+   "id": "revue-2026-10-06-03",
+   "titre": "Russie : décès d'une employée d'un institut antipeste à Irkoutsk, quarantaines à l'hôpital",
+   "resume": "Une laborantine de 28 ans de l'Institut antipeste d'Irkoutsk, hospitalisée le 29 septembre, est morte le 2 octobre ; des quarantaines de trois semaines touchent plusieurs hôpitaux, selon Meduza et Euronews. L'agence sanitaire Rospotrebnadzor évoque une pneumonie de cause inconnue et juge la situation stable.",
+   "source": "Meduza",
+   "theme": "Russie · Santé publique",
+   "url": "https://meduza.io/en/feature/2026/10/05/hospitals-in-irkutsk-impose-quarantines-after-an-employee-at-an-anti-plague-institute-dies-russia-s-public-health-agency-says-she-died-of-pneumonia-and-the-epidemiological-situation-remains-stable",
+   "autres": [
+    {
+     "source": "Euronews",
+     "url": "https://www.euronews.com/2026/10/05/situation-under-control-russian-authorities-reassure-public-after-plague-reports-in-siberi"
+    },
+    {
+     "source": "The Irish Times",
+     "url": "https://www.irishtimes.com/world/middle-east/2026/10/05/mystery-death-at-russian-plague-research-institute-sparks-quarantine-measures-across-siberia/"
+    }
+   ],
+   "acces": "ouvert"
+  },
+  {
+   "id": "revue-2026-10-06-04",
+   "titre": "RDC–Congo-Brazzaville : Tshisekedi présente ses regrets et promet d'indemniser les victimes",
+   "resume": "Reçu à Brazzaville par Denis Sassou Nguesso, Félix Tshisekedi a exprimé ses « profonds regrets » pour l'incident survenu dans la nuit du 26 au 27 août entre forces congolaises de Brazzaville et une patrouille fluviale de la RDC. Il a annoncé une indemnisation des victimes après le rapport conjoint des deux délégations ; aucun bilan chiffré n'est précisé.",
+   "source": "Actualite.cd",
+   "theme": "Afrique · RDC · Diplomatie",
+   "url": "https://actualite.cd/2026/10/04/rdc-congo-tshisekedi-propose-dindemniser-les-victimes-dun-incident-entre-patrouilles",
+   "autres": [
+    {
+     "source": "Congo Quotidien",
+     "url": "https://www.congoquotidien.com/2026/10/04/tshisekedi-regrets-incident-ile-makoloko/"
+    },
+    {
+     "source": "ChimpReports",
+     "url": "https://chimpreports.com/tshisekedi-pledges-compensation-after-deadly-incident-with-congo-brazzaville-forces/"
+    }
+   ],
+   "acces": "ouvert"
+  },
+  {
+   "id": "revue-2026-10-06-05",
+   "titre": "Paraguay : l'opposition remporte Asunción et Ciudad del Este aux élections municipales",
+   "resume": "Selon les résultats préliminaires à 99,92 % des urnes, Soledad Núñez (opposition) l'emporte à Asunción avec 47,78 % contre 45,98 % pour Camilo Pérez, du Parti Colorado au pouvoir. Les colorados restent majoritaires dans le reste du pays, selon Infobae.",
+   "source": "ABC Color",
+   "theme": "Amériques · Paraguay · Élection",
+   "url": "https://www.abc.com.py/politica/2026/10/05/soledad-nunez-virtual-intendenta-de-asuncion-gane-con-votos-colorados/",
+   "autres": [
+    {
+     "source": "Misiones Online",
+     "url": "https://misionesonline.net/2026/10/04/elecciones-municipales-en-paraguay-la-oposicion-se-queda-con-ciudad-del-este-y-asuncion-mientras-los-colorados-ganaron-en-la-mayor-parte-del-pais/"
+    },
+    {
+     "source": "Infobae",
+     "url": "https://www.infobae.com/america/agencias/2026/10/05/la-oposicion-gana-dos-ciudades-principales-de-paraguay-segun-datos-preliminares/"
+    }
+   ],
+   "acces": "ouvert"
+  },
+  {
+   "id": "revue-2026-10-06-06",
+   "titre": "Thaïlande : les inondations touchent plus de 3 millions de personnes dans 27 provinces et à Bangkok",
+   "resume": "Selon le département de prévention des catastrophes (DDPM), cité par The Nation, 3,26 millions de personnes étaient touchées le 4 octobre dans 27 provinces et à Bangkok ; The Star (Malaisie) rapportait 24 morts au 1er octobre. De nouvelles pluies étaient attendues du 4 au 7 octobre, avec un pic prévu à Bangkok les 5 et 6.",
+   "source": "The Nation",
+   "theme": "Asie-Pacifique · Thaïlande · Catastrophe",
+   "url": "https://www.nationthailand.com/news/general/40071861",
+   "autres": [
+    {
+     "source": "The Star",
+     "url": "https://www.thestar.com.my/aseanplus/aseanplus-news/2026/10/01/thailand-floods-kill-24-as-water-recedes-in-bangkok"
+    },
+    {
+     "source": "Le Petit Journal",
+     "url": "https://lepetitjournal.com/thailande/actualites/inondations-thailande-bangkok-29-regions-sous-eau-gouvernement-sous-pression-454741"
+    }
+   ],
+   "acces": "ouvert"
+  },
+  {
+   "id": "revue-2026-10-06-07",
+   "titre": "UE : Paris et Berlin demandent à la Commission un outil pour restreindre l'accès au marché unique",
+   "resume": "Dans une lettre à Ursula von der Leyen le 5 octobre, Paris et Berlin proposent un instrument de réponse rapide permettant de limiter l'accès au marché unique en cas de « distorsions graves et systématiques » (dumping, subventions). Le sujet doit figurer au Conseil européen de la semaine suivante ; la Chine, visée selon la presse, n'est pas nommée.",
+   "source": "Euronews",
+   "theme": "Europe · UE · Commerce",
+   "url": "https://www.euronews.com/2026/10/05/germany-and-france-agree-new-trade-tool-to-counter-china",
+   "autres": [
+    {
+     "source": "Bloomberg",
+     "url": "https://www.bloomberg.com/news/articles/2026-10-05/germany-and-france-push-trade-weapon-to-bar-china-market-access"
+    },
+    {
+     "source": "South China Morning Post",
+     "url": "https://www.scmp.com/news/china/diplomacy/article/3369828/france-germany-call-new-weapon-allowing-immediate-cut-china-eu-market"
+    }
+   ],
+   "acces": "ouvert"
+  },
+  {
+   "id": "revue-2026-10-06-08",
+   "titre": "Golfe : les flux pétroliers via Ormuz dépassent l'avant-guerre selon des données de suivi",
+   "resume": "Selon des données de suivi citées par Al Jazeera et Oilprice, les flux de brut sortant d'Ormuz dépassent le niveau d'avant-guerre, tandis que le Brent s'établissait autour de 102 dollars le baril le 5 octobre, selon Gulf News. Le président du Parlement iranien, Mohammad Bagher Ghalibaf, affirme que le détroit reste fermé tant que sept conditions ne sont pas remplies.",
+   "source": "Al Jazeera",
+   "theme": "Moyen-Orient · Golfe · Énergie",
+   "url": "https://aljazeera.com/news/2026/10/5/middle-east-oil-exports-surpass-pre-war-levels-despite-tensions-data-shows",
+   "autres": [
+    {
+     "source": "Gulf News",
+     "url": "https://gulfnews.com/world/americas/oil-prices-split-as-brent-tops-102-murban-hits-110-per-barrel-on-oct-5-2026-1.500698305"
+    },
+    {
+     "source": "Oilprice",
+     "url": "https://oilprice.com/Latest-Energy-News/World-News/Oil-Prices-Fall-as-Hormuz-Crude-Flows-Top-Pre-War-Levels.html"
+    },
+    {
+     "source": "Al Jazeera (déclaration de Ghalibaf)",
+     "url": "https://www.aljazeera.com/news/2026/10/4/iran-says-strait-of-hormuz-to-remain-closed-until-us-meets-conditions"
+    }
+   ],
+   "acces": "ouvert"
+  }
+ ]
+}

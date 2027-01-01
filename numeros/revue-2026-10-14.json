@@ -1,0 +1,175 @@
+{
+ "liste": "revue",
+ "date": "2026-10-14",
+ "numero": 15,
+ "articles": [
+  {
+   "id": "revue-2026-10-14-01",
+   "titre": "RDC : l'ex-président Joseph Kabila annonce à Goma un front politico-militaire avec l'AFC/M23",
+   "resume": "Joseph Kabila, condamné à mort par contumace en 2025, a annoncé le 12 octobre à Goma le Front pour la refondation de la nation, avec Corneille Nangaa et Bertrand Bisimwa comme vice-présidents. Le texte évoque la fin de la « tyrannie » par tous les moyens, force comprise ; le gouvernement n'avait pas réagi, selon l'AP.",
+   "source": "France 24",
+   "theme": "RDC · Politique",
+   "url": "https://www.france24.com/fr/afrique/20261012-rd-congo-ex-president-joseph-kabila-m23-alliance-front-refondation-nation-tshisekedi",
+   "autres": [
+    {
+     "source": "Radio Okapi",
+     "url": "https://www.radiookapi.net/2026/10/13/actualite/politique/joseph-kabila-la-tete-du-mouvement-politico-militaire-frn-qui-succede"
+    },
+    {
+     "source": "AP (ABC News)",
+     "url": "https://abcnews.com/International/wireStory/congos-former-president-kabila-launches-anti-government-front-137208186"
+    },
+    {
+     "source": "Al Jazeera",
+     "url": "https://www.aljazeera.com/news/2026/10/13/former-dr-congo-president-kabila-joins-m23-rebels-in-a-new-coalition"
+    }
+   ],
+   "acces": "ouvert"
+  },
+  {
+   "id": "revue-2026-10-14-02",
+   "titre": "Ukraine : Kiev dit que la Russie a frappé six sites énergétiques malgré la trêve annoncée",
+   "resume": "Selon Volodymyr Zelensky, les forces russes ont frappé au moins six installations énergétiques ukrainiennes depuis l'annonce, le 11 octobre, d'un cessez-le-feu énergétique par Donald Trump, dont la centrale CHP-5 de Kharkiv. Ni Moscou ni Kiev n'ont confirmé la trêve ; Trump dit « ils ont accepté » et évoque des violations « des deux côtés ».",
+   "source": "Al Jazeera",
+   "theme": "Ukraine · Conflit",
+   "url": "https://www.aljazeera.com/economy/2026/10/13/trump-insists-energy-ceasefire-holds-as-ukraine-reports-new-russian-strikes",
+   "autres": [
+    {
+     "source": "Kyiv Independent",
+     "url": "https://kyivindependent.com/trump-says-ukraine-russia-agree-to-energy-strike-ceasefire-because-i-said-they-agreed/"
+    },
+    {
+     "source": "The Hill",
+     "url": "https://thehill.com/policy/international/6142689-russia-targets-ukraine-energy-ceasefire/"
+    }
+   ],
+   "acces": "ouvert"
+  },
+  {
+   "id": "revue-2026-10-14-03",
+   "titre": "FMI : croissance mondiale prévue à 3,1 % en 2026 et 3,4 % en 2027",
+   "resume": "Publiées le 13 octobre à Bangkok, les prévisions du FMI relèvent la croissance mondiale 2026 à 3,1 % (3,0 % en juillet) et gardent 3,4 % pour 2027. Elles supposent un baril autour de 96 dollars et une reprise du transit par Ormuz d'ici mars ; le Fonds avertit qu'un conflit prolongé pèserait sur la croissance.",
+   "source": "Euronews",
+   "theme": "Économie mondiale · FMI",
+   "url": "https://www.euronews.com/2026/10/13/imf-forecasts-31-global-growth-in-2026-with-eurozone-at-11",
+   "autres": [
+    {
+     "source": "Fortune",
+     "url": "https://fortune.com/2026/10/13/imf-global-growth-forecast-2026-ai-economic-divide/"
+    },
+    {
+     "source": "The Star",
+     "url": "https://www.thestar.com.my/business/business-news/2026/10/13/global-economy-to-decelerate-to-31-in-2026-in-2026-before-recovering-to-34-in-2027---imf"
+    },
+    {
+     "source": "CNBC",
+     "url": "https://www.cnbc.com/2026/10/12/imf-world-bank-annual-meetings-october-bangkok-asia-.html"
+    }
+   ],
+   "acces": "ouvert"
+  },
+  {
+   "id": "revue-2026-10-14-04",
+   "titre": "Mali : une mission du FMI à Bamako prépare des négociations sur un nouveau programme de financement",
+   "resume": "Selon le ministère malien de l'Économie et des Finances, une délégation du FMI a séjourné à Bamako du 5 au 9 octobre pour examiner les conditions d'une éventuelle Facilité élargie de crédit. Aucun accord n'est conclu : montant et durée restent à définir, et un accord technique devra précéder l'examen par le conseil d'administration du Fonds.",
+   "source": "APA",
+   "theme": "Afrique · Mali · Économie",
+   "url": "https://fr.apanews.net/not-to-be-missed/mali-vers-des-negociations-sur-un-nouveau-programme-avec-le-fmi/",
+   "autres": [
+    {
+     "source": "Bamada",
+     "url": "https://bamada.net/mali-le-fmi-et-les-autorites-maliennes-examinent-la-situation-macroeconomique-et-les-perspectives-dun-nouveau-programme-financier"
+    },
+    {
+     "source": "Madar",
+     "url": "https://fr.madar.mr/mali/mali-imf-negotiations-preparation-20261009"
+    }
+   ],
+   "acces": "ouvert"
+  },
+  {
+   "id": "revue-2026-10-14-05",
+   "titre": "Colombie : un décret encadrant la protestation sociale doit s'appliquer aux marches du 14 octobre",
+   "resume": "Selon Semana, le décret du gouvernement d'Abelardo de la Espriella interdit les blocages permanents de routes et les atteintes aux transports de masse, et s'applique le jour des marches de la CUT et de Fecode. Le sénateur Iván Cepeda craint une criminalisation de la protestation ; le gouvernement dit vouloir la garantir.",
+   "source": "Infobae",
+   "theme": "Amériques · Colombie · Protestation",
+   "url": "https://www.infobae.com/colombia/2026/10/13/marchas-y-protestas-en-contra-del-gobierno-de-abelardo-de-la-espriella-este-miercoles-14-de-octubre-estos-son-los-puntos-de-concentracion-horarios-y-recorridos/",
+   "autres": [
+    {
+     "source": "Infobae",
+     "url": "https://www.infobae.com/colombia/2026/10/13/marchas-y-protestas-en-contra-del-gobierno-de-abelardo-de-la-espriella-este-miercoles-14-de-octubre-estos-son-los-puntos-de-concentracion-horarios-y-recorridos/"
+    },
+    {
+     "source": "Radio Santa Fe",
+     "url": "https://www.radiosantafe.com/2026/10/13/el-nuevo-protocolo-que-rige-la-protesta-social-en-colombia-no-mas-vandalismo-y-nunca-mas-bloqueos-permanentes-de-carreteras-ni-de-carriles-de-transmilenio/"
+    },
+    {
+     "source": "Rio Times",
+     "url": "https://www.riotimesonline.com/colombia-readies-protest-decree-before-rallies/"
+    }
+   ],
+   "acces": "ouvert"
+  },
+  {
+   "id": "revue-2026-10-14-06",
+   "titre": "Corée du Sud : le Kospi chute de 5,5 % à la clôture, entraîné par les valeurs des puces mémoire",
+   "resume": "L'indice Kospi a clôturé le 13 octobre à 6 035,35 points (-5,46 %), SK hynix perdant 10,09 % et Samsung Electronics 7,39 %, selon The Korea Times. Les médias coréens citent l'annonce de mémoires serveur par le chinois CXMT et des craintes sur les valorisations de l'IA ; un analyste juge la réaction disproportionnée.",
+   "source": "The Korea Times",
+   "theme": "Asie-Pacifique · Corée du Sud · Marchés",
+   "url": "https://www.koreatimes.co.kr/economy/20261013/kospi-plunges-546-as-foreign-selling-drives-valuations-to-record-low",
+   "autres": [
+    {
+     "source": "Korea JoongAng Daily",
+     "url": "https://www.koreajoongangdaily.com/business/kospi-plunges-5-as-tech-stocks-tumble/12918482"
+    },
+    {
+     "source": "Korea Herald",
+     "url": "https://www.koreaherald.com/article/10901317"
+    },
+    {
+     "source": "AP (News4Jax)",
+     "url": "https://www.news4jax.com/news/2026/10/13/south-koreas-kospi-index-sinks-more-than-7-on-sell-off-of-semiconductor-shares-over-ai-boom-worries/"
+    }
+   ],
+   "acces": "ouvert"
+  },
+  {
+   "id": "revue-2026-10-14-07",
+   "titre": "Royaume-Uni : Andy Burnham fixe ses objectifs avec l'UE avant le sommet de Bruxelles du 20 novembre",
+   "resume": "Le Premier ministre Andy Burnham a présenté le 12 octobre aux Communes ses demandes pour le sommet bilatéral du 20 novembre : accord agroalimentaire, programme de mobilité des jeunes et accord sur les échanges de quotas. Il juge le projet européen « Made in Europe » « un risque pour l'industrie manufacturière britannique ».",
+   "source": "ITV News",
+   "theme": "Europe · Royaume-Uni · Diplomatie",
+   "url": "https://www.itv.com/news/2026-10-12/burnham-to-use-key-uk-eu-summit-next-month-to-seek-new-post-brexit-deals",
+   "autres": [
+    {
+     "source": "Al Jazeera",
+     "url": "https://www.aljazeera.com/news/2026/10/12/uk-pm-andy-burnham-vows-to-renegotiate-post-brexit-trade-deal-with-eu"
+    },
+    {
+     "source": "News Anyway",
+     "url": "https://www.newsanyway.com/2026/10/13/burnham-sets-out-post-brexit-deal-push-ahead-of-november-eu-summit"
+    }
+   ],
+   "acces": "ouvert"
+  },
+  {
+   "id": "revue-2026-10-14-08",
+   "titre": "Turquie : le PKK se retire de quatre camps du nord de l'Irak, selon des sources de sécurité turques",
+   "resume": "Des sources de sécurité turques indiquent que des combattants du PKK ont quitté depuis le 8 octobre quatre camps de la région de Metina, première étape de la dissolution du groupe. Le Parlement turc a adopté en août une loi encadrant dissolution et réintégration ; ni l'Irak ni le PKK n'avaient commenté.",
+   "source": "Arab News",
+   "theme": "Moyen-Orient · Turquie · Paix",
+   "url": "https://www.arabnews.com/middle-east/kurdistan-workers-party-militants-quit-some-camps-in-north-iraq-turkish-sources-say-3005932",
+   "autres": [
+    {
+     "source": "Cyprus Mail",
+     "url": "https://cyprus-mail.com/2026/10/12/kurdish-pkk-militants-quit-some-camps-in-north-iraq-turkish-sources-say"
+    },
+    {
+     "source": "L'Orient Today",
+     "url": "https://today.lorientlejour.com/article/1550573/kurdish-pkk-militants-quit-some-camps-in-north-iraq-turkish-sources-say.html"
+    }
+   ],
+   "acces": "indetermine"
+  }
+ ]
+}

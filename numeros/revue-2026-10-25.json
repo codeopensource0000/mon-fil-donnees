@@ -1,0 +1,167 @@
+{
+ "liste": "revue",
+ "date": "2026-10-25",
+ "numero": 23,
+ "articles": [
+  {
+   "id": "revue-2026-10-25-01",
+   "titre": "Jordanie : une attaque armée contre des obsèques dans une église de Karak fait au moins sept morts",
+   "resume": "Des hommes armés ont ouvert le feu le 23 octobre pendant des obsèques dans une église grecque-orthodoxe du village de Hammoud, gouvernorat de Karak ; le ministre de l'Intérieur fait état d'au moins sept morts et 34 blessés. Le roi Abdallah II parle d'un attentat terroriste, une chasse à l'homme est en cours et aucun groupe n'a revendiqué l'attaque.",
+   "source": "Al Jazeera",
+   "theme": "Jordanie · Attentat",
+   "url": "https://www.aljazeera.com/news/2026/10/23/at-least-seven-killed-after-gunmen-open-fire-at-church-in-jordan",
+   "autres": [
+    {
+     "source": "CBS News",
+     "url": "https://www.cbsnews.com/news/jordan-shooting-greek-orthodox-church-karak/"
+    },
+    {
+     "source": "Anadolu",
+     "url": "https://www.aa.com.tr/en/middle-east/death-toll-from-church-attack-in-jordan-rises-to-8/4099297"
+    },
+    {
+     "source": "The Washington Post",
+     "url": "https://www.washingtonpost.com/world/2026/10/23/shooting-church-jordan-leaves-least-7-people-dead-34-injured/"
+    }
+   ],
+   "acces": "ouvert"
+  },
+  {
+   "id": "revue-2026-10-25-02",
+   "titre": "France : 410 000 manifestants selon le ministère de l'Intérieur, près de 1 000 interpellations",
+   "resume": "Le ministère de l'Intérieur a compté 410 000 manifestants en France le 24 octobre, dont 110 000 à Paris, et le ministre Laurent Nuñez a fait état de près de 1 000 interpellations. La CGT avance des chiffres près de deux fois supérieurs ; le mouvement, né de blocages de lycées en septembre, s'est étendu au coût de la vie.",
+   "source": "Al Jazeera",
+   "theme": "France · Social",
+   "url": "https://www.aljazeera.com/news/2026/10/24/france-braces-for-another-day-of-mass-protests-as-security-on-high-alert",
+   "autres": [
+    {
+     "source": "CNN",
+     "url": "https://www.cnn.com/2026/10/24/world/live-news/france-protests-paris-europe-intl"
+    }
+   ],
+   "acces": "ouvert"
+  },
+  {
+   "id": "revue-2026-10-25-03",
+   "titre": "RDC : début à Bunia de l'essai vaccinal Tumaini contre Ebola Bundibugyo, soutenu par la CEPI",
+   "resume": "Les premières doses de l'essai de phase 2/3 Tumaini ont été administrées le 23 octobre à Bunia, en vaccination en anneau, avec Ervebo, homologué contre la souche Zaïre mais pas démontré efficace contre Bundibugyo. Selon les autorités congolaises, on compte 9 704 cas confirmés et 4 687 décès au 20 octobre, et deux candidats vaccins spécifiques doivent rejoindre l'essai.",
+   "source": "The Peninsula",
+   "theme": "RDC · Santé publique",
+   "url": "https://thepeninsulaqatar.com/article/24/10/2026/dr-congo-launches-major-ebola-vaccine-trial-amid-outbreak",
+   "autres": [
+    {
+     "source": "Sharjah24",
+     "url": "https://sharjah24.ae/en/Articles/2026/10/24/WHO-announces-launch-of-first-Ebola-vaccine-clinical-trial-in-DR-Congo"
+    },
+    {
+     "source": "Sahara Reporters",
+     "url": "https://saharareporters.com/2026/10/24/who-begins-ebola-vaccine-trial-dr-congo-death-toll-exceeds-4600"
+    },
+    {
+     "source": "Daijiworld",
+     "url": "https://daijiworld.com/news/newsDisplay?newsID=1333359"
+    }
+   ],
+   "acces": "ouvert"
+  },
+  {
+   "id": "revue-2026-10-25-04",
+   "titre": "Nigeria : le projet de polices d'État soumis aux assemblées locales, Enugu et Rivers ont voté pour",
+   "resume": "Le projet de révision constitutionnelle autorisant des polices d'État, transmis aux assemblées des 36 États le 16 septembre, doit être approuvé par au moins 24 d'entre elles puis promulgué par le président. Les assemblées d'Enugu, vers le 20 octobre, et de Rivers l'ont approuvé ; aucun décompte officiel des États ayant voté n'a été trouvé.",
+   "source": "allAfrica",
+   "theme": "Afrique · Nigeria · Institutions",
+   "url": "https://allafrica.com/stories/202610200602.html",
+   "autres": [
+    {
+     "source": "Polity.org.za",
+     "url": "https://www.polity.org.za/article/nigeria-sends-state-police-amendment-bill-to-state-assemblies-for-ratification-2026-09-17"
+    },
+    {
+     "source": "Arise TV",
+     "url": "https://www.arise.tv/rivers-assembly-backs-state-police-gives-fresh-boost-to-tinubus-security-reform/"
+    }
+   ],
+   "acces": "ouvert"
+  },
+  {
+   "id": "revue-2026-10-25-05",
+   "titre": "Brésil : second tour le 25 octobre entre Lula et Flávio Bolsonaro, sondages dans la marge d'erreur",
+   "resume": "Les Brésiliens votent le 25 octobre pour départager Flávio Bolsonaro (47,2 % au premier tour) et Lula (44,9 %), selon l'Agência Senado. Les derniers sondages cités donnent 47 % contre 45 % à Flávio Bolsonaro selon Datafolha mi-octobre, et 49,9 % contre 46 % selon Alfa Inteligência, avec une marge d'erreur de 1,9 point.",
+   "source": "Al Jazeera",
+   "theme": "Amériques · Brésil · Élection",
+   "url": "https://www.aljazeera.com/news/2026/10/16/latest-poll-shows-bolsonaro-maintaining-edge-over-lula-in-brazil-run-off",
+   "autres": [
+    {
+     "source": "The Rio Times",
+     "url": "https://www.riotimesonline.com/latin-american-pulse-for-saturday-october-24-2026/"
+    },
+    {
+     "source": "The Star (Reuters)",
+     "url": "https://www.thestar.com.my/news/world/2026/10/09/flavio-bolsonaro-slightly-ahead-of-lula-in-brazil-runoff-datafolha-poll-shows"
+    }
+   ],
+   "acces": "ouvert"
+  },
+  {
+   "id": "revue-2026-10-25-06",
+   "titre": "Indonésie : manifestations étudiantes dans cinq villes contre les feux de forêt et la vie chère",
+   "resume": "Des étudiants ont manifesté le 20 octobre à Jakarta, Bandung, Yogyakarta, Pekanbaru et Makassar, pour les deux ans du président Prabowo Subianto, pour réclamer l'extinction des feux et la lutte contre la corruption. Selon le site Nusantara Atlas, les feux ont brûlé plus de 1,9 million d'hectares en neuf mois ; l'agence des catastrophes mobilise plus de 60 000 pompiers.",
+   "source": "The Star",
+   "theme": "Asie-Pacifique · Indonésie · Protestation",
+   "url": "https://www.thestar.com.my/aseanplus/aseanplus-news/2026/10/20/indonesian-anger-builds-over-wildfires-toxic-haze",
+   "autres": [
+    {
+     "source": "The Jakarta Post",
+     "url": "https://www.thejakartapost.com/indonesia/2026/10/21/growing-discontent-spills-into-streets-as-prabowo-marks-two-years-in-office"
+    },
+    {
+     "source": "Devdiscourse",
+     "url": "https://www.devdiscourse.com/article/international/3995447-student-protests-erupt-across-indonesia-over-rising-living-costs-forest-fires"
+    }
+   ],
+   "acces": "ouvert"
+  },
+  {
+   "id": "revue-2026-10-25-07",
+   "titre": "Serbie et Bulgarie : législatives et présidentielle le 25 octobre, résultats attendus ensuite",
+   "resume": "En Serbie, 250 sièges sont en jeu (126 pour la majorité) : la liste de Vučić est donnée à 47,4 % contre 40,0 % à la liste étudiante par Ipsos, sondage commandé par la liste au pouvoir. En Bulgarie, 27 candidats se présentent à la présidentielle et un second tour le 1er novembre est probable selon AP.",
+   "source": "The Rio Times",
+   "theme": "Europe · Serbie · Bulgarie · Élections",
+   "url": "https://www.riotimesonline.com/serbia-votes-ruling-list-favored",
+   "autres": [
+    {
+     "source": "AP (Local10)",
+     "url": "https://www.local10.com/news/world/2026/10/25/polls-open-for-presidential-election-in-bulgaria-dominated-by-economic-hardship-and-ukraine-war/"
+    },
+    {
+     "source": "Sofia Globe",
+     "url": "https://sofiaglobe.com/2026/10/05/bulgarias-2026-presidential-elections-yotova-44-5-gyurov-26-1-alpha-research-poll/"
+    }
+   ],
+   "acces": "ouvert"
+  },
+  {
+   "id": "revue-2026-10-25-08",
+   "titre": "Arabie saoudite : les Houthis revendiquent des frappes, la coalition dit avoir détruit deux missiles",
+   "resume": "Un porte-parole houthi a annoncé le 24 octobre sept opérations contre huit cibles, dont des installations Aramco à Yanbu, la raffinerie de Rabigh et l'aéroport de Riyad. La coalition dirigée par l'Arabie saoudite dit avoir détruit deux missiles balistiques tirés vers Taëf et Yanbu, sans victimes ni dégâts signalés dans l'immédiat.",
+   "source": "Daily Pakistan",
+   "theme": "Moyen-Orient · Arabie saoudite · Yémen",
+   "url": "https://en.dailypakistan.com.pk/25-Oct-2026/saudi-arabia-faces-houthi-attacks-targeting-riyadh-airport-dammam-yanbu-oil-hub-rabigh-refinery",
+   "autres": [
+    {
+     "source": "CNBC",
+     "url": "https://www.cnbc.com/2026/10/24/saudi-led-coalition-says-it-intercepted-houthi-ballistic-missiles-.html"
+    },
+    {
+     "source": "The Week",
+     "url": "https://www.theweek.in/news/india/2026/10/25/saudi-arabia-intercepts-houthi-missiles-mecca-medina.html"
+    },
+    {
+     "source": "Al Jazeera",
+     "url": "https://www.aljazeera.com/news/2026/10/22/one-killed-eight-injured-in-attack-on-saudi-arabias-king-fahd-airport-2"
+    }
+   ],
+   "acces": "ouvert"
+  }
+ ]
+}

@@ -1,0 +1,159 @@
+{
+ "liste": "revue",
+ "date": "2026-11-01",
+ "numero": 25,
+ "articles": [
+  {
+   "id": "revue-2026-11-01-01",
+   "titre": "Pologne : crise à la Cour constitutionnelle après la suspension de son président",
+   "resume": "Le 30 octobre, la juge Anna Korwin-Piotrowska a annoncé la suspension du président de la Cour constitutionnelle, Bogdan Święczkowski ; le président Karol Nawrocki a dénoncé une « prise de contrôle par la force » et réuni les partis le 31. La Commission européenne lui demande de nommer les juges élus par le Parlement, et aucune sortie de crise n'était annoncée.",
+   "source": "Notes from Poland",
+   "theme": "Pologne · Institutions",
+   "url": "https://notesfrompoland.com/2026/10/31/polish-president-in-physical-confrontation-with-judges-amid-power-struggle-at-constitutional-court/",
+   "autres": [
+    {
+     "source": "France 24 / AFP",
+     "url": "https://www.france24.com/en/live-news/20261031-polish-riot-police-deployed-as-deposed-court-chief-sets-off-crisis"
+    },
+    {
+     "source": "Yeni Şafak",
+     "url": "https://en.yenisafak.com/world/nawrocki-returns-to-warsaw-amid-constitutional-tribunal-standoff-3725015"
+    }
+   ],
+   "acces": "ouvert"
+  },
+  {
+   "id": "revue-2026-11-01-02",
+   "titre": "Binance : le FBI attribue à la Corée du Nord le vol de 6,3 milliards de dollars d'actifs numériques",
+   "resume": "Le FBI affirme que le groupe nord-coréen TraderTraitor est à l'origine du vol de 6,3 milliards de dollars sur la plateforme Binance, convertis surtout en ether, et demande aux prestataires de bloquer les adresses liées. Binance dit avoir remplacé 90 % des fonds avec ses réserves et prévoir la reprise des retraits dimanche.",
+   "source": "Al Jazeera",
+   "theme": "Corée du Nord · Cybercriminalité",
+   "url": "https://www.aljazeera.com/news/2026/11/1/fbi-blames-north-korea-for-record-6-3bn-crypto-heist",
+   "autres": [
+    {
+     "source": "NBC News",
+     "url": "https://www.nbcnews.com/business/business-news/fbi-says-north-korea-was-6-billion-binance-crypto-hack-rcna606758"
+    },
+    {
+     "source": "ABC News",
+     "url": "https://www.abc.net.au/news/2026-11-01/fbi-blames-north-korea-binance-cryptocurrency-exchange-hack/107333446"
+    }
+   ],
+   "acces": "ouvert"
+  },
+  {
+   "id": "revue-2026-11-01-03",
+   "titre": "Yémen : plus de 290 000 déplacés depuis août par la reprise des combats, selon l'ONU",
+   "resume": "Selon l'ONU, plus de 290 000 personnes ont été déplacées depuis début août, en plus de 5,2 millions de déplacés déjà recensés ; le FNUAP compte près de 6 100 femmes enceintes parmi elles, dont 600 attendues à terme sous deux semaines. Le HCR juge la situation de plus de 65 000 réfugiés et demandeurs d'asile en détérioration rapide.",
+   "source": "Arab News",
+   "theme": "Yémen · Humanitaire",
+   "url": "https://www.arabnews.com/middle-east/displacement-in-yemen-tops-290000-including-hundreds-of-women-about-to-give-birth-un-warns-3009048",
+   "autres": [
+    {
+     "source": "Bangladesh Pratidin",
+     "url": "https://en.bd-pratidin.com/international/2026/11/01/72719"
+    },
+    {
+     "source": "Al Jazeera (via Yahoo)",
+     "url": "https://www.yahoo.com/news/world/articles/yemen-fighting-displaces-290-000-124549833.html"
+    }
+   ],
+   "acces": "indetermine"
+  },
+  {
+   "id": "revue-2026-11-01-04",
+   "titre": "Somalie : la mission politique de l'ONU (UNTMIS) met fin à ses activités le 31 octobre",
+   "resume": "La Mission d'assistance transitoire des Nations unies en Somalie cesse son mandat le 31 octobre, après plus de trois décennies de missions onusiennes, à la demande du gouvernement fédéral somalien et sur décision du Conseil de sécurité. Ses fonctions passent aux institutions somaliennes et aux agences de l'ONU présentes, et António Guterres appelle à un soutien au dialogue politique.",
+   "source": "Yeni Şafak",
+   "theme": "Afrique · Somalie · ONU",
+   "url": "https://en.yenisafak.com/world/un-mission-in-somalia-ends-oct-31-after-three-decades-of-support-3724859",
+   "autres": [
+    {
+     "source": "Citizen Digital",
+     "url": "https://citizen.digital/article/un-mission-in-somalia-ends-october-31-after-successful-two-year-transition-n392798"
+    },
+    {
+     "source": "APA News",
+     "url": "https://fr.apanews.net/?p=330263"
+    }
+   ],
+   "acces": "ouvert"
+  },
+  {
+   "id": "revue-2026-11-01-05",
+   "titre": "Bolivie : état d'urgence national face à El Niño, sécheresse sur 78 000 familles",
+   "resume": "Le président Rodrigo Paz a signé le 31 octobre un décret d'urgence nationale ; selon un rapport gouvernemental, la sécheresse touche 78 000 familles dans six départements sur neuf et plus de 75 000 bovins sont morts. Le décret prévoit des équipes de secours supplémentaires, et l'OMM estime à près de 100 % la probabilité qu'El Niño dure jusqu'en février 2027.",
+   "source": "Al Jazeera",
+   "theme": "Amériques · Bolivie · Climat",
+   "url": "https://www.aljazeera.com/news/2026/11/1/bolivia-declares-state-of-emergency-over-el-nino-weather-pattern",
+   "autres": [
+    {
+     "source": "Xinhua",
+     "url": "https://english.news.cn/20261101/078ea8377fb7464281a7d2194482c927/c.html"
+    },
+    {
+     "source": "Channel NewsAsia (via ua.news)",
+     "url": "https://ua.news/en/dovkolo-svitu/u-boliviyi-ogolosili-nadzvichainii-stan-cherez-el-ninio-channel-newsasia"
+    }
+   ],
+   "acces": "ouvert"
+  },
+  {
+   "id": "revue-2026-11-01-06",
+   "titre": "Corée du Sud : le parquet spécial requiert la peine de mort en appel contre l'ex-président Yoon",
+   "resume": "Le 29 octobre, les procureurs spéciaux ont demandé à la Haute Cour de Séoul de condamner à mort Yoon Suk-yeol pour l'insurrection liée à la loi martiale de décembre 2024, après sa condamnation à la prison à vie en première instance. La date du jugement d'appel devrait être fixée le 5 novembre, une décision pouvant tomber dès décembre.",
+   "source": "Seoul Economic Daily",
+   "theme": "Asie-Pacifique · Corée du Sud · Justice",
+   "url": "https://en.sedaily.com/society/2026/10/29/prosecutors-again-seek-death-penalty-for-yoon-over",
+   "autres": [
+    {
+     "source": "UPI",
+     "url": "https://www.upi.com/Top_News/World-News/2026/10/29/yoon-suk-yeol-death-penalty-martial-law/5221793317542/"
+    },
+    {
+     "source": "Bernama",
+     "url": "https://www.bernama.com/en/world/news.php?id=2627265"
+    }
+   ],
+   "acces": "ouvert"
+  },
+  {
+   "id": "revue-2026-11-01-07",
+   "titre": "Europe : manifestations contre la vie chère en Allemagne, en France et ailleurs le 31 octobre",
+   "resume": "Le 31 octobre, des jeunes ont manifesté dans plus de 30 villes allemandes à l'appel du collectif « Gen Z regelt », et en France, où le ministère de l'Intérieur compte 320 000 manifestants et plus de 560 interpellations, selon NBC News. Les revendications portent sur l'éducation, le coût de la vie et, en Allemagne, le service militaire obligatoire.",
+   "source": "NBC News",
+   "theme": "Europe · Allemagne · France · Protestation",
+   "url": "https://www.nbcnews.com/world/europe/europe-braces-massive-halloween-protests-cost-living-public-services-rcna606671",
+   "autres": [
+    {
+     "source": "hessenschau",
+     "url": "https://www.hessenschau.de/gesellschaft/gen-z-steht-auf-demo-polizei-in-frankfurt-wird-konsequent-handeln-v1,gen-z-proteste-104.html"
+    },
+    {
+     "source": "franceinfo",
+     "url": "https://www.franceinfo.fr/societe/manifestations/"
+    }
+   ],
+   "acces": "ouvert"
+  },
+  {
+   "id": "revue-2026-11-01-08",
+   "titre": "Syrie : Damas évalue une adhésion au pacte de défense de La Mecque, dit son ministre",
+   "resume": "Asaad al-Shaibani a déclaré le 31 octobre au Dialogue de Manama que des discussions évaluent l'entrée de la Syrie dans le pacte signé en août par l'Arabie saoudite, la Turquie et le Pakistan. Aucune décision n'est prise ; des responsables turcs disent qu'un soutien à Riyad n'inclurait pas l'envoi de troupes au Yémen.",
+   "source": "Al Jazeera",
+   "theme": "Moyen-Orient · Syrie · Défense",
+   "url": "https://www.aljazeera.com/news/2026/10/31/syria-considering-entry-into-mecca-defence-pact-says-foreign-minister",
+   "autres": [
+    {
+     "source": "Dawn",
+     "url": "https://www.dawn.com/news/2041182"
+    },
+    {
+     "source": "Türkiye Today",
+     "url": "https://www.turkiyetoday.com/region/syria-considers-joining-mecca-pact-with-turkiye-saudi-arabia-pakistan-3231422"
+    }
+   ],
+   "acces": "ouvert"
+  }
+ ]
+}

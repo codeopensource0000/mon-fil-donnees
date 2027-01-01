@@ -1,0 +1,140 @@
+{
+ "liste": "revue",
+ "date": "2026-10-02",
+ "numero": 3,
+ "articles": [
+  {
+   "id": "revue-2026-10-02-01",
+   "titre": "Éthiopie : les combats reprennent au Tigré, l'armée dit avoir pris la ville d'Alamata",
+   "resume": "Les combats ont repris le 23 septembre entre l'armée fédérale et le TPLF, qui a attaqué l'Amhara et l'Afar selon Reuters ; l'armée et des milices alliées affirment avoir pris Alamata, au sud du Tigré, le 28 septembre. Ces combats remettent en cause l'accord de Pretoria de 2022, qui avait clos une guerre ayant fait environ 600 000 morts.",
+   "source": "The Star (Reuters)",
+   "theme": "Éthiopie · Conflit",
+   "url": "https://www.thestar.com.my/news/world/2026/09/28/ethiopian-pro-government-forces-claim-capture-of-strategic-tigray-town",
+   "autres": [
+    {
+     "source": "Africanews",
+     "url": "https://www.africanews.com/2026/09/28/ethiopia-fighting-intensifies-as-government-forces-retake-alamata/"
+    },
+    {
+     "source": "Le360 Afrique (AFP)",
+     "url": "https://afrique.le360.ma/politique/ethiopie-les-forces-federales-ont-pris-une-premiere-localite-importante-au-tigre_5QEF2ADL4ZAHXMODITV4FAXHKM/"
+    }
+   ],
+   "acces": "ouvert"
+  },
+  {
+   "id": "revue-2026-10-02-02",
+   "titre": "Inde : un mouvement de jeunes appelle à manifester à Mumbai pour le départ du chef électoral",
+   "resume": "Le Cockroach Janta Party a annoncé une manifestation à Mumbai le 2 octobre pour exiger la démission du commissaire électoral en chef Gyanesh Kumar, et la police a refusé l'autorisation du lieu prévu. Le 25 septembre, la police avait dispersé au gaz lacrymogène des manifestants du Congrès qui réclamaient le même départ.",
+   "source": "Siasat",
+   "theme": "Inde · Politique",
+   "url": "https://www.siasat.com/sir-row-cjp-denied-permission-for-oct-2-stir-at-shivaji-park-3549185/",
+   "autres": [
+    {
+     "source": "Siasat",
+     "url": "https://www.siasat.com/sir-row-cjp-denied-permission-for-oct-2-stir-at-shivaji-park-3549185/"
+    },
+    {
+     "source": "Emirates 24|7",
+     "url": "https://www.emirates247.com/world/indias-cockroach-youth-movement-threatens-nationwide-protests-on-oct-2-over-poll-chief-resignation-demand/6025"
+    }
+   ],
+   "acces": "ouvert"
+  },
+  {
+   "id": "revue-2026-10-02-03",
+   "titre": "Serbie : le président Vučić démissionne pour se présenter au poste de Premier ministre",
+   "resume": "Aleksandar Vučić a démissionné le 27 septembre, huit mois avant la fin de son mandat, pour être candidat au poste de Premier ministre aux législatives du 25 octobre. Il ne pouvait pas briguer un troisième mandat présidentiel ; son parti affronte un mouvement étudiant né après la mort de 16 personnes à Novi Sad en 2024.",
+   "source": "WSB-TV (AP)",
+   "theme": "Serbie · Politique",
+   "url": "https://www.wsbtv.com/news/world/serbias-populist/4JCIZIY6IEYX5NWY2OGHEQDJKQ/",
+   "autres": [
+    {
+     "source": "Meduza",
+     "url": "https://meduza.io/en/feature/2026/09/28/aleksandar-vucic-resigns-as-serbia-s-president-eight-months-early-to-run-for-prime-minister-instead"
+    },
+    {
+     "source": "European Western Balkans",
+     "url": "https://europeanwesternbalkans.com/2026/09/27/vucic-resigns-as-president-to-run-for-prime-minister/"
+    }
+   ],
+   "acces": "a_verifier"
+  },
+  {
+   "id": "revue-2026-10-02-04",
+   "titre": "Venezuela : gouvernement et opposition concluent un deuxième cycle de dialogue",
+   "resume": "Le gouvernement vénézuélien et la délégation de l'opposition conduite par Dinorah Figuera ont conclu le 25 septembre un deuxième cycle de dialogue, avec des accords sur la levée de mesures visant des médias en ligne et sur le renouvellement de la Cour suprême. La commission préliminaire des nominations judiciaires doit être désignée à la prochaine session de l'Assemblée nationale.",
+   "source": "Telesur",
+   "theme": "Venezuela · Politique",
+   "url": "https://www.telesurtv.net/venezuela-segundo-ciclo-gobierno-exdiputados/",
+   "autres": [
+    {
+     "source": "El Comercio",
+     "url": "https://www.elcomercio.com/actualidad/mundo/chavismo-oposicion-continuan-segundo-ciclo-dialogo/"
+    },
+    {
+     "source": "RTP",
+     "url": "https://www.rtp.pt/noticias/mundo/venezuela-governo-e-oposicao-criam-comissao-para-discutir-liberdade-de-expressao_n1766426"
+    }
+   ],
+   "acces": "ouvert"
+  },
+  {
+   "id": "revue-2026-10-02-05",
+   "titre": "Japon : le typhon Dujuan a fait 14 morts, surtout à Chiba et à Kanagawa",
+   "resume": "Le bilan du typhon Dujuan s'élève à 14 morts au 28 septembre selon Jiji, une semaine après les pluies qui ont touché les préfectures de Chiba et de Kanagawa, près de Tokyo. Le typhon avait touché terre vers le 21 septembre ; le bilan était de quatre morts et six disparus le lendemain selon Euronews.",
+   "source": "Euronews",
+   "theme": "Asie-Pacifique · Japon · Catastrophe",
+   "url": "https://euronews.com/2026/09/22/at-least-four-dead-and-six-missing-in-japan-day-after-typhoon-dujuan-made-landfall",
+   "autres": [
+    {
+     "source": "Euronews",
+     "url": "https://euronews.com/2026/09/22/at-least-four-dead-and-six-missing-in-japan-day-after-typhoon-dujuan-made-landfall"
+    },
+    {
+     "source": "Business Today",
+     "url": "https://www.businesstoday.com.my/2026/09/25/typhoon-kills-11-in-japan/"
+    }
+   ],
+   "acces": "ouvert"
+  },
+  {
+   "id": "revue-2026-10-02-06",
+   "titre": "Lettonie : élections législatives le 3 octobre après la chute du gouvernement en mai",
+   "resume": "La Lettonie élit samedi 3 octobre les 100 députés de la Saeima, avec 14 listes et 1 428 candidats ; les résultats préliminaires sont attendus le lendemain. Le gouvernement précédent est tombé en mai après l'intrusion de drones écartés de leur trajectoire depuis l'Ukraine, et Andris Kulbergs dirige depuis le 28 mai un gouvernement transitoire.",
+   "source": "LSM (Latvijas Sabiedriskie Mediji)",
+   "theme": "Europe · Lettonie · Élection",
+   "url": "https://eng.lsm.lv/article/politics/election/02.09.2026-latvian-saeima-elections-2026-how-the-election-works.a658525/",
+   "autres": [
+    {
+     "source": "OSW – Centre d'études orientales",
+     "url": "https://osw.waw.pl/en/publikacje/analyses/2026-06-02/latvia-andris-kulbergs-caretaker-government"
+    },
+    {
+     "source": "Meduza",
+     "url": "https://meduza.io/en/news/2026/05/28/new-latvian-government-confirmed-after-ukrainian-drone-incursion-from-russia-collapses-coalition"
+    }
+   ],
+   "acces": "indetermine"
+  },
+  {
+   "id": "revue-2026-10-02-07",
+   "titre": "Yémen : l'offensive gouvernementale contre les Houthis lancée le 7 septembre se poursuit",
+   "resume": "Les forces du gouvernement yéménite, soutenues par l'Arabie saoudite, mènent depuis le 7 septembre une offensive à Taëz, al-Bayda et al-Jawf ; le vice-ministre de la défense affirme que le gouvernement a décidé de « reprendre Sanaa ». Plus de 300 personnes ont été tuées selon i24NEWS.",
+   "source": "Al Jazeera",
+   "theme": "Yémen · Conflit",
+   "url": "https://www.aljazeera.com/news/2026/9/8/yemeni-forces-launch-counteroffensive-against-houthis-vow-to-retake-sanaa",
+   "autres": [
+    {
+     "source": "i24NEWS",
+     "url": "https://www.i24news.tv/en/news/middle-east/the-gulf/artc-yemen-war-escalates-as-saudi-aligned-forces-and-houthis-clash-in-deadly-offensive"
+    },
+    {
+     "source": "Le360 (AFP)",
+     "url": "https://fr.le360.ma/monde/les-houthis-font-etat-dune-cinquantaine-de-frappes-saoudiennes-au-yemen_PVDKCJZPWVHWDLIRXQWPXM3C4Y/"
+    }
+   ],
+   "acces": "ouvert"
+  }
+ ]
+}

@@ -1,0 +1,147 @@
+{
+ "liste": "revue",
+ "date": "2026-12-10",
+ "numero": 38,
+ "articles": [
+  {
+   "id": "revue-2026-12-10-01",
+   "titre": "Réserve fédérale : relèvement du taux directeur de 0,25 point, à une fourchette de 4 % à 4,25 %",
+   "resume": "Le 9 décembre, la Réserve fédérale américaine a relevé son taux directeur d'un quart de point, à 4 %-4,25 %, contre 3,75 %-4 % depuis septembre, sans dissidence rapportée par Al Jazeera. Son président, Kevin Warsh, a dit que les conditions financières s'étaient resserrées pour certains ménages et entreprises depuis septembre.",
+   "source": "Al Jazeera",
+   "theme": "États-Unis · Économie",
+   "url": "https://www.aljazeera.com/economy/2026/12/9/us-federal-reserve-raises-interest-rates-in-final-meeting-of-the-year",
+   "autres": [
+    {
+     "source": "Anadolu",
+     "url": "https://www.aa.com.tr/en/americas/us-stocks-finish-mixed-as-fed-raises-interest-rates/4153741"
+    },
+    {
+     "source": "Kiplinger",
+     "url": "https://www.kiplinger.com/investing/live/december-fed-meeting-2026-updates-and-commentary"
+    }
+   ],
+   "acces": "ouvert"
+  },
+  {
+   "id": "revue-2026-12-10-02",
+   "titre": "Saxe-Anhalt : Ulrich Siegmund (AfD) élu ministre-président, une première pour ce parti en Allemagne",
+   "resume": "Le 8 décembre, le Landtag de Saxe-Anhalt a élu Ulrich Siegmund (AfD) ministre-président au deuxième tour de scrutin secret, après un échec au premier, avec au moins cinq voix venues d'autres groupes selon France 24. Le président fédéral a rappelé au nouveau chef de gouvernement que la Constitution s'applique partout ; plus de 2 000 personnes ont manifesté à Magdebourg.",
+   "source": "France 24",
+   "theme": "Allemagne · Politique",
+   "url": "https://www.france24.com/en/europe/20261208-far-right-afd-on-brink-of-taking-power-in-east-german-state",
+   "autres": [
+    {
+     "source": "Anadolu",
+     "url": "https://www.aa.com.tr/en/europe/german-president-tells-new-afd-state-premier-constitution-applies-everywhere-/4153203"
+    }
+   ],
+   "acces": "ouvert"
+  },
+  {
+   "id": "revue-2026-12-10-03",
+   "titre": "Afghanistan et Pakistan : frappes croisées après l'attaque de la mine de Reko Diq",
+   "resume": "Le ministère afghan de la Défense affirme avoir frappé dans la nuit du 8 décembre des sites des services de renseignement et de l'armée pakistanais à Nushki (Baloutchistan), en riposte à un raid pakistanais, et revendique 24 officiers tués ou blessés. Ces échanges suivent l'attaque de la mine de Reko Diq, qui a fait huit morts dont trois étrangers.",
+   "source": "France 24",
+   "theme": "Afghanistan · Pakistan · Conflit",
+   "url": "https://www.france24.com/en/middle-east/20261209-afghanistan-launches-retaliatory-strikes-on-pakistan-as-conflict-intensifies",
+   "autres": [
+    {
+     "source": "Anadolu",
+     "url": "https://www.aa.com.tr/en/asia-pacific/afghanistan-launches-retaliatory-airstrikes-against-pakistan-following-attack/4152574"
+    }
+   ],
+   "acces": "ouvert"
+  },
+  {
+   "id": "revue-2026-12-10-04",
+   "titre": "RDC : l'OMS demande au Conseil de sécurité une trêve humanitaire de six mois face à l'Ebola",
+   "resume": "Le 9 décembre, le directeur général de l'OMS, Tedros Adhanom Ghebreyesus, a demandé au Conseil de sécurité d'exiger une trêve de six mois dans l'est de la RDC, où l'OMS recense plus de 12 700 cas d'Ebola confirmés et plus de 6 300 décès depuis mai. Elle dit avoir vérifié 119 attaques contre des soignants ou des structures.",
+   "source": "Al Jazeera",
+   "theme": "Afrique · RDC · Santé publique",
+   "url": "https://www.aljazeera.com/news/2026/12/10/who-calls-for-six-month-truce-to-contain-dr-congo-ebola-outbreak",
+   "autres": [
+    {
+     "source": "Anadolu",
+     "url": "https://www.aa.com.tr/en/africa/escalating-fighting-hampers-ebola-response-in-dr-congo-as-cases-near-13-000-who/4152508"
+    }
+   ],
+   "acces": "ouvert"
+  },
+  {
+   "id": "revue-2026-12-10-05",
+   "titre": "Colombie : le président De la Espriella dit avoir été visé par un drone à Pasto, une personne tuée",
+   "resume": "Le 9 décembre, le président Abelardo de la Espriella a affirmé qu'un drone visant son hélicoptère avait manqué sa cible près d'un héliport de Pasto (Nariño) et tué une femme, une autre personne étant gravement blessée. Il a qualifié l'acte d'attaque terroriste sans désigner de responsable à ce stade, et promis de poursuivre l'offensive contre les groupes armés.",
+   "source": "Al Jazeera",
+   "theme": "Amériques · Colombie · Sécurité",
+   "url": "https://www.aljazeera.com/news/2026/12/9/one-killed-in-drone-attack-that-colombian-president-says-targeted-him",
+   "autres": [
+    {
+     "source": "Associated Press (via KSL)",
+     "url": "https://www.ksl.com/article/51650945/colombian-president-says-he-was-targeted-in-a-drone-attack-that-killed-one-person"
+    },
+    {
+     "source": "Washington Post",
+     "url": "https://www.washingtonpost.com/world/2026/12/09/colombian-president-de-la-espriella-says-he-survived-attempted-drone-attack/"
+    }
+   ],
+   "acces": "ouvert"
+  },
+  {
+   "id": "revue-2026-12-10-06",
+   "titre": "Inde : cinq décès liés au virus Nipah au Telangana, 692 personnes placées en quarantaine",
+   "resume": "Un bulletin sanitaire du Telangana fait état d'au moins cinq décès dus au virus Nipah à Jagtial et Karimnagar, et de deux décès suspects non confirmés ; 692 personnes sont en quarantaine. Les autorités soupçonnent du vin de palme contaminé par des chauves-souris, et New Delhi a envoyé une équipe de riposte.",
+   "source": "Al Jazeera",
+   "theme": "Asie-Pacifique · Inde · Santé publique",
+   "url": "https://www.aljazeera.com/news/2026/12/9/nipah-virus-outbreak-kills-five-people-in-southern-india",
+   "autres": [
+    {
+     "source": "Anadolu",
+     "url": "https://www.aa.com.tr/en/asia-pacific/nipah-virus-death-toll-in-southern-india-rises-to-5/4153515"
+    },
+    {
+     "source": "Deccan Chronicle",
+     "url": "https://www.deccanchronicle.com/amp/southern-states/telangana/toddy-consumption-link-probed-in-jagtial-karimnagar-nipah-deaths-health-minister-holds-review-2011822"
+    }
+   ],
+   "acces": "ouvert"
+  },
+  {
+   "id": "revue-2026-12-10-07",
+   "titre": "Allemagne : le Bundestag adopte le consentement présumé pour le don d'organes",
+   "resume": "Le 9 décembre, le Bundestag a adopté, par 354 voix contre 212 et 14 abstentions selon sa page officielle, un texte considérant comme donneur toute personne sans opposition déclarée de son vivant, via un registre existant depuis mars 2024. Un système similaire avait été rejeté en janvier 2020.",
+   "source": "Bundestag",
+   "theme": "Europe · Allemagne · Santé",
+   "url": "https://www.bundestag.de/dokumente/textarchiv/2026/kw50-de-transplantationsgesetz-1238512",
+   "autres": [
+    {
+     "source": "Anadolu",
+     "url": "https://www.aa.com.tr/en/europe"
+    },
+    {
+     "source": "The Local",
+     "url": "https://www.thelocal.de/20200116/bundestag-votes-against-opt-out-system-of-organ-donation-in-germany"
+    }
+   ],
+   "acces": "ouvert"
+  },
+  {
+   "id": "revue-2026-12-10-08",
+   "titre": "Yémen : les Houthis frappent une tour de Riyad, 13 blessés ; Riyad intensifie ses frappes sur Sanaa",
+   "resume": "Selon les autorités saoudiennes, une frappe houthie sur la Kingdom Tower de Riyad le 9 décembre a endommagé le bâtiment et blessé 13 personnes ; les Houthis disent répondre aux raids saoudiens. Al Jazeera rapporte une intensification des frappes saoudiennes sur Sanaa, Hodeïda, Saada, Al-Jawf et Marib, sans bilan indépendant.",
+   "source": "Al Jazeera",
+   "theme": "Moyen-Orient · Yémen · Conflit",
+   "url": "https://www.aljazeera.com/news/2026/12/10/air-strikes-intensify-on-sanaa-as-saudi-arabia-houthis-trade-harsher-blows",
+   "autres": [
+    {
+     "source": "Anadolu",
+     "url": "https://www.aa.com.tr/en/middle-east/houthis-claim-5-attacks-in-saudi-arabia-targeting-riyadh-s-kingdom-tower-jeddah-port/4153366"
+    },
+    {
+     "source": "Al-Monitor",
+     "url": "https://www.al-monitor.com/originals/2026/12/yemens-houthis-say-saudi-strikes-kill-9-after-riyadh-skyscraper-hit"
+    }
+   ],
+   "acces": "ouvert"
+  }
+ ]
+}

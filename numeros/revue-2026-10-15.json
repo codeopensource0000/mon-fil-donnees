@@ -1,0 +1,163 @@
+{
+ "liste": "revue",
+ "date": "2026-10-15",
+ "numero": 16,
+ "articles": [
+  {
+   "id": "revue-2026-10-15-01",
+   "titre": "Brésil : le Sénat adopte par 75 voix contre 1 la semaine de 40 heures, contre 44 actuellement",
+   "resume": "Le Sénat a adopté le 14 octobre, par 75 voix contre 1, une réforme constitutionnelle qui ramène la durée maximale du travail de 44 à 40 heures par semaine, sans baisse de salaire. Selon l'AP, les entreprises ont 14 mois pour s'adapter et le gouvernement chiffre à plus de 37 millions les salariés concernés.",
+   "source": "Agência Brasil",
+   "theme": "Brésil · Travail",
+   "url": "https://agenciabrasil.ebc.com.br/politica/noticia/2026-10/senado-aprova-fim-da-escala-6x1-e-reducao-da-jornada-de-trabalho",
+   "autres": [
+    {
+     "source": "AP (US News)",
+     "url": "https://www.usnews.com/news/business/articles/2026-10-14/brazils-senate-approves-a-shorter-workweek-in-major-win-for-lula-ahead-of-runoff"
+    },
+    {
+     "source": "Courthouse News",
+     "url": "https://www.courthousenews.com/brazil-approves-end-of-six-day-workweek/"
+    }
+   ],
+   "acces": "ouvert"
+  },
+  {
+   "id": "revue-2026-10-15-02",
+   "titre": "Irlande : plus de 300 000 agents du secteur public en grève de 24 heures sur les salaires",
+   "resume": "Enseignants, médecins, infirmiers et fonctionnaires ont cessé le travail le 14 octobre à l'appel de 19 syndicats, avec des écoles fermées et des rendez-vous hospitaliers annulés. L'accord salarial a expiré en juin, le gouvernement se dit ouvert à la négociation et une nouvelle grève est prévue le 21 octobre.",
+   "source": "RTÉ",
+   "theme": "Irlande · Social",
+   "url": "https://www.rte.ie/news/2026/1014/1595279-public-sector-strike/",
+   "autres": [
+    {
+     "source": "Irish Times",
+     "url": "https://www.irishtimes.com/ireland/2026/10/14/ireland-public-sector-strike-latest-updates/"
+    },
+    {
+     "source": "Bloomberg",
+     "url": "https://www.bloomberg.com/news/articles/2026-10-14/irish-government-workers-stage-strike-to-demand-higher-pay"
+    }
+   ],
+   "acces": "ouvert"
+  },
+  {
+   "id": "revue-2026-10-15-03",
+   "titre": "Maurice : couvre-feu nocturne après des troubles consécutifs à un tir de policier sur une femme",
+   "resume": "Le Premier ministre Navin Ramgoolam a instauré le 13 octobre un couvre-feu de 20 h 30 à 6 h dans la capitale et les principales agglomérations, après des manifestations avec barrages, pillages et attaques de commissariats. Elles font suite au tir d'un policier sur une femme de 27 ans, soignée à l'hôpital ; le policier a été arrêté.",
+   "source": "Al Jazeera",
+   "theme": "Maurice · Troubles",
+   "url": "https://www.aljazeera.com/news/2026/10/13/mauritius-imposes-curfew-after-night-of-unrest-over-police-shooting",
+   "autres": [
+    {
+     "source": "News24",
+     "url": "https://www.news24.com/world/mauritius-imposes-curfew-after-unrest-over-police-shooting-20261013-1016"
+    },
+    {
+     "source": "AP (ABC News)",
+     "url": "https://abcnews.com/International/wireStory/mauritius-imposes-curfew-calm-days-protests-after-woman-137265006"
+    }
+   ],
+   "acces": "ouvert"
+  },
+  {
+   "id": "revue-2026-10-15-04",
+   "titre": "Sénégal : le FMI se dit optimiste sur une renégociation de la dette avec les créanciers",
+   "resume": "Le FMI a dit le 14 octobre être optimiste quant à une renégociation de la dette du Sénégal, sans calendrier. Un accord préliminaire sur un programme de 2,2 milliards de dollars sur trois ans est lié à une restructuration dans un cadre G20 renforcé ; la dette atteignait 132 % du PIB fin 2024, selon le FMI.",
+   "source": "Africanews",
+   "theme": "Afrique · Sénégal · Dette",
+   "url": "https://www.africanews.com/2026/10/14/imf-chief-optimistic-senegal-will-reach-agreement-with-creditors/",
+   "autres": [
+    {
+     "source": "TimesLive",
+     "url": "https://www.timeslive.co.za/news/africa/2026-10-13-analysis-senegal-aims-for-rapid-debt-fix-under-enhanced-version-of-g20-mechanism/"
+    },
+    {
+     "source": "Polity (Reuters)",
+     "url": "https://polity.org.za/article/senegal-agrees-to-restore-debt-sustainability-in-return-for-imf-programme-2026-09-02"
+    }
+   ],
+   "acces": "ouvert"
+  },
+  {
+   "id": "revue-2026-10-15-05",
+   "titre": "Colombie : la JEP met en cause dix ex-chefs des FARC pour des crimes contre cinq peuples autochtones",
+   "resume": "La juridiction spéciale pour la paix (JEP) attribue aux dix anciens commandants des crimes de guerre et contre l'humanité commis entre 1996 et 2016 en Amazonie et en Orénoquie, soit 1 134 victimisations selon ses chiffres. Trois des mis en cause ont siégé au dernier Secrétariat de la guérilla.",
+   "source": "Infobae (EFE)",
+   "theme": "Amériques · Colombie · Justice",
+   "url": "https://www.infobae.com/america/agencias/2026/10/13/justicia-especial-imputa-a-exmandos-de-las-farc-por-crimenes-contra-pueblos-indigenas/",
+   "autres": [
+    {
+     "source": "Crónica del Quindío",
+     "url": "https://cronicadelquindio.com/actualidad/colombia/jep-imputa-exmandos-farc-crimenes-pueblos-indigenas/"
+    },
+    {
+     "source": "Just Security (citant AP)",
+     "url": "https://www.justsecurity.org/160738/early-edition-october-14-2026/"
+    }
+   ],
+   "acces": "ouvert"
+  },
+  {
+   "id": "revue-2026-10-15-06",
+   "titre": "Malaisie : la Haute Cour refuse de suspendre la peine de 15 ans de Najib Razak (1MDB)",
+   "resume": "La juge Noor Ruwena Md Nurdin a estimé le 14 octobre que la gravité des faits et l'intérêt public l'emportaient et que l'état de santé de l'ancien Premier ministre n'était pas une circonstance particulière. La défense va déposer une nouvelle demande de suspension devant la cour d'appel, où l'appel sur le fond est déjà pendant.",
+   "source": "Malay Mail",
+   "theme": "Asie-Pacifique · Malaisie · Justice",
+   "url": "https://www.malaymail.com/news/malaysia/2026/10/14/1mdb-trial-judge-rejects-najibs-bid-to-stay-prison-sentence-says-his-medical-issues-not-special-circumstances/239090",
+   "autres": [
+    {
+     "source": "Washington Post",
+     "url": "https://www.washingtonpost.com/world/2026/10/14/malaysia-1mdb-najib-razak-corruption-sentence/32f3d3f8-c7b6-11f1-aefb-abe4112d087e_story.html"
+    },
+    {
+     "source": "The Star",
+     "url": "https://www.thestar.com.my/news/nation/2026/10/14/rm23bil-1mdb-case-najib-to-file-fresh-bid-for-stay-of-sentence-at-appellate-court"
+    },
+    {
+     "source": "Bloomberg",
+     "url": "https://www.bloomberg.com/news/articles/2026-10-14/malaysia-s-najib-loses-1mdb-court-bid-delaying-house-arrest"
+    }
+   ],
+   "acces": "ouvert"
+  },
+  {
+   "id": "revue-2026-10-15-07",
+   "titre": "Allemagne : ouverture à Hambourg du procès d'un Ukrainien accusé du sabotage de Nord Stream",
+   "resume": "Serhii Kuznietsov, jugé depuis le 14 octobre devant la cour régionale supérieure de Hambourg, est accusé de complicité de crime de guerre et de destruction d'infrastructures ; il nie les faits. Le procès doit durer jusqu'en février, l'Ukraine dément toute implication et un second suspect, détenu en Croatie, attend son extradition.",
+   "source": "Al Jazeera",
+   "theme": "Europe · Allemagne · Justice",
+   "url": "https://www.aljazeera.com/news/2026/10/14/ukrainian-ex-officer-goes-on-trial-in-germany-over-nord-stream-blasts",
+   "autres": [
+    {
+     "source": "CNN",
+     "url": "https://www.cnn.com/2026/10/14/europe/nord-stream-sabotage-trial-ukraine-russia-intl"
+    },
+    {
+     "source": "Kyiv Independent",
+     "url": "https://kyivindependent.com/germany-puts-ukrainian-on-trial-over-nord-stream-sabotage/"
+    }
+   ],
+   "acces": "ouvert"
+  },
+  {
+   "id": "revue-2026-10-15-08",
+   "titre": "FMI : l'économie du Moyen-Orient et de l'Asie centrale se contractera de 0,3 % en 2026",
+   "resume": "Selon le FMI, la région se contractera de 0,3 % en 2026, avec des reculs de 16,7 % au Koweït, 16 % en Irak, 15,6 % au Qatar, 7,6 % en Iran et 3,3 % en Arabie saoudite. Le média The National relie ces baisses à la fermeture prolongée du détroit d'Ormuz.",
+   "source": "Al Jazeera",
+   "theme": "Moyen-Orient · Économie · FMI",
+   "url": "https://www.aljazeera.com/economy/2026/10/13/middle-east-and-central-asias-economy-to-shrink-in-2026-amid-war-imf-says",
+   "autres": [
+    {
+     "source": "The National",
+     "url": "https://www.thenationalnews.com/business/economy/2026/10/13/imf-cuts-2026-growth-forecasts-for-gulf-economies-due-to-prolonged-hormuz-closure/"
+    },
+    {
+     "source": "FMI (Regional Economic Outlook)",
+     "url": "https://www.imf.org/-/media/files/publications/reo/mcd-cca/2026/english/text.pdf"
+    }
+   ],
+   "acces": "ouvert"
+  }
+ ]
+}

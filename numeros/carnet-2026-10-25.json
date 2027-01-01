@@ -1,0 +1,87 @@
+{
+ "liste": "carnet",
+ "date": "2026-10-25",
+ "numero": 5,
+ "articles": [
+  {
+   "id": "carnet-2026-10-25-01",
+   "titre": "Poudres métalliques : séparer l'aluminium du cuivre par centrifugation, sans fusion",
+   "resume": "À l'université du Maine, un mélange de particules métalliques en suspension est mis en rotation et piégé dans un film polymère selon la vitesse. À 200 tr/min le film contient environ 87 % d'aluminium, à 1 500 tr/min environ 90 % de cuivre ; la récupération globale reste faible et seuls ces deux métaux ont été testés.",
+   "source": "Tech Xplore · étude Powder Technology",
+   "theme": "Industrie · Poudres métalliques",
+   "url": "https://techxplore.com/news/2026-10-metal.html",
+   "autres": [],
+   "acces": "indetermine"
+  },
+  {
+   "id": "carnet-2026-10-25-02",
+   "titre": "Biorobots : concevoir ensemble le muscle et son support pour amplifier le mouvement",
+   "resume": "À l'ETH Zurich, du muscle de souris est cultivé sur un support d'hydrogel imprimé en 3D, dont la forme est optimisée par algorithme avec le tissu. L'amplitude de mouvement est jusqu'à 11 fois supérieure à celle de systèmes antérieurs à quantité de muscle comparable ; les robots dépendent d'une solution nutritive.",
+   "source": "Tech Xplore · étude Nature Communications",
+   "theme": "Santé & vivant · Biorobotique",
+   "url": "https://techxplore.com/news/2026-10-lab-grown-mouse-muscles-enable.html",
+   "autres": [],
+   "acces": "indetermine"
+  },
+  {
+   "id": "carnet-2026-10-25-03",
+   "titre": "Hydrogène : une électrode qui double la production d'un électrolyseur à céramique protonique",
+   "resume": "À l'université de Groningue, une électrode à nanoparticules d'oxyde de praséodyme est associée à une membrane céramique qui ne laisse passer que les protons de la vapeur d'eau électrolysée. La production d'hydrogène double environ à consommation électrique égale, avec une tenue d'au moins 500 heures ; l'article ne donne ni valeurs absolues ni perspectives de passage à l'échelle.",
+   "source": "Tech Xplore · étude Energy & Environmental Science",
+   "theme": "Énergie · Électrolyse de la vapeur",
+   "url": "https://techxplore.com/news/2026-10-hydrogen-production-synergy-materials.html",
+   "autres": [],
+   "acces": "indetermine"
+  },
+  {
+   "id": "carnet-2026-10-25-04",
+   "titre": "Un « tube » d'ultrasons guide liquides et poudres dans l'air, sans paroi",
+   "resume": "À l'université d'Helsinki, 256 petits haut-parleurs disposés en cylindre émettent à 40 kHz et maintiennent un flux de liquide ou de poudre par pression acoustique. Le prototype fait 8 cm de long pour environ 50 W ; seul ce tronçon court a été construit, l'assemblage en tubes plus longs reste une projection et aucun débit n'est donné.",
+   "source": "Tech Xplore · étude PNAS",
+   "theme": "Sciences & instruments · Acoustique",
+   "url": "https://techxplore.com/news/2026-10-ultrasound-tube-air.html",
+   "autres": [],
+   "acces": "indetermine"
+  },
+  {
+   "id": "carnet-2026-10-25-05",
+   "titre": "Boues rouges de bauxite : remplacer du ciment par un résidu industriel dans le béton",
+   "resume": "Trinity College Dublin remplace 20 à 30 % du ciment par de la boue rouge, résidu du raffinage de la bauxite, ou en fait un liant géopolymère sec. L'empreinte carbone baisse de 68 à 80 % face à un ciment CEM II-A/L, à résistance comparable ; la plupart des essais de durabilité restent en laboratoire.",
+   "source": "Tech Xplore (communiqué Trinity College Dublin)",
+   "theme": "Construction · Béton bas carbone",
+   "url": "https://techxplore.com/news/2026-10-red-mud-green-concrete-carbon.html",
+   "autres": [],
+   "acces": "indetermine"
+  },
+  {
+   "id": "carnet-2026-10-25-06",
+   "titre": "La Finlande autorise le premier stockage géologique définitif de combustible nucléaire usé",
+   "resume": "Posiva a annoncé le 22 octobre l'autorisation d'exploiter Onkalo à Eurajoki : le combustible, scellé dans des conteneurs en cuivre, est placé dans des trous du socle rocheux remplis d'argile bentonite, pour 6 500 tonnes d'uranium. Les essais de mise en service doivent encore être validés par l'autorité de sûreté STUK et aucune date de démarrage n'est fixée.",
+   "source": "Tech Xplore (AFP)",
+   "theme": "Énergie · Déchets nucléaires",
+   "url": "https://techxplore.com/news/2026-10-finland-grants-world-nuclear-repository.html",
+   "autres": [],
+   "acces": "indetermine"
+  },
+  {
+   "id": "carnet-2026-10-25-v1",
+   "titre": "Acoustic Levitation in ULTRA SLOW MOTION - Smarter Every Day 134",
+   "resume": "La chaîne SmarterEveryDay filme la lévitation acoustique, où une onde sonore stationnaire piège de petits objets aux nœuds de pression, ici au ralenti. Elle montre le principe que met en œuvre l'article du jour sur le tube d'ultrasons ; les détails de la vidéo n'ont pas pu être relus.",
+   "source": "SmarterEveryDay",
+   "theme": "Sciences & instruments · Acoustique",
+   "url": "https://www.youtube.com/watch?v=0K8zs-KSitc",
+   "autres": [],
+   "acces": "ouvert"
+  },
+  {
+   "id": "carnet-2026-10-25-v2",
+   "titre": "Inside The World's First Nuclear Underground Waste Tomb | The Nuclear Option",
+   "resume": "CNA Insider présente Onkalo, premier stockage souterrain permanent de combustible usé, et le situe dans le débat sur le nucléaire. C'est un reportage généraliste, utile en complément de l'article du jour ; sa précision technique n'a pas pu être vérifiée.",
+   "source": "CNA Insider",
+   "theme": "Énergie · Déchets nucléaires",
+   "url": "https://www.youtube.com/watch?v=4mH5OKyE-C0",
+   "autres": [],
+   "acces": "ouvert"
+  }
+ ]
+}

@@ -1,0 +1,163 @@
+{
+ "liste": "revue",
+ "date": "2026-10-12",
+ "numero": 13,
+ "articles": [
+  {
+   "id": "revue-2026-10-12-01",
+   "titre": "Pakistan : état d'urgence et régime du gouverneur au Khyber Pakhtunkhwa, province du PTI",
+   "resume": "Le président Asif Ali Zardari a proclamé le 11 octobre l'état d'urgence (article 232) et le régime du gouverneur (article 234) au Khyber Pakhtunkhwa, après une décision du cabinet citant le « désengagement délibéré » de la province contre le terrorisme. Le PTI, qui dirige la province, juge la mesure antidémocratique ; son chef de gouvernement, Sohail Afridi, la dit « illégale ».",
+   "source": "Dawn",
+   "theme": "Pakistan · Politique",
+   "url": "https://www.dawn.com/news/2036352",
+   "autres": [
+    {
+     "source": "Al Jazeera",
+     "url": "https://www.aljazeera.com/news/2026/10/11/pakistan-imposes-emergency-rule-in-khyber-pakhtunkhwa"
+    },
+    {
+     "source": "South China Morning Post",
+     "url": "https://www.scmp.com/news/asia/south-asia/article/3370508/pakistan-imposes-emergency-rule-over-ex-pm-imran-khans-provincial-government"
+    },
+    {
+     "source": "Business Standard",
+     "url": "https://www.business-standard.com/amp/world-news/pak-president-declares-emergency-in-kpk-provincial-govt-ceases-to-exist-126101100293_1.html"
+    }
+   ],
+   "acces": "ouvert"
+  },
+  {
+   "id": "revue-2026-10-12-02",
+   "titre": "Djibouti : au moins 139 morts et 84 disparus dans le naufrage d'un bateau de migrants",
+   "resume": "Un bateau transportant 305 personnes de Djibouti vers le Yémen a chaviré près d'Obock dans la nuit du 8 au 9 octobre ; l'OIM compte au moins 139 morts, dont 15 enfants, 84 disparus et 82 survivants. L'OIM le classe parmi les naufrages les plus meurtriers de la route de l'Est, entre la Corne de l'Afrique et la péninsule arabique.",
+   "source": "ONU Info",
+   "theme": "Djibouti · Migrations",
+   "url": "https://news.un.org/en/story/2026/10/1168573",
+   "autres": [
+    {
+     "source": "Al Jazeera",
+     "url": "https://www.aljazeera.com/news/2026/10/11/at-least-109-dead-over-100-missing-as-migrant-boat-capsizes-off-djibouti"
+    },
+    {
+     "source": "PBS NewsHour",
+     "url": "https://www.pbs.org/newshour/world/at-least-139-migrants-dead-dozens-missing-after-boat-capsizes-off-djibouti-coast"
+    },
+    {
+     "source": "CBC",
+     "url": "https://www.cbc.ca/news/world/migrant-boat-capsizes-djibouti-9.7377625"
+    }
+   ],
+   "acces": "ouvert"
+  },
+  {
+   "id": "revue-2026-10-12-03",
+   "titre": "Ormuz : un pétrolier touché par un projectile, un cargo neutralisé par l'aviation américaine",
+   "resume": "Le Centcom affirme qu'un avion américain a frappé un cargo sous pavillon panaméen qui ignorait ses avertissements dans le golfe d'Oman, au titre du blocus de l'Iran. L'UKMTO signale un pétrolier touché par un projectile non identifié dans le détroit, avec un incendie et sans blessé ; la médiation est dans l'impasse, selon Al Jazeera.",
+   "source": "The National",
+   "theme": "Iran · Détroit d'Ormuz",
+   "url": "https://www.thenationalnews.com/news/gulf/2026/10/11/us-warplane-knocks-out-ship-breaching-iran-blockade-as-tankers-burn-in-hormuz/",
+   "autres": [
+    {
+     "source": "Al Jazeera",
+     "url": "https://www.aljazeera.com/news/2026/10/11/us-forces-disable-ship-attempting-to-run-iran-blockade-in-gulf-of-oman"
+    },
+    {
+     "source": "Al Jazeera (analyse)",
+     "url": "https://www.aljazeera.com/news/2026/10/11/hormuz-attacks-intensify-as-efforts-to-end-war-on-iran-stall"
+    }
+   ],
+   "acces": "ouvert"
+  },
+  {
+   "id": "revue-2026-10-12-04",
+   "titre": "Nobel de la paix 2026 : la juriste sud-africaine Navanethem Pillay distinguée",
+   "resume": "Le comité Nobel norvégien a annoncé le 9 octobre à Oslo l'attribution du prix à Navanethem Pillay, pour ses « efforts pour promouvoir la paix et le droit international ». Son président, Jørgen Watne Frydnes, y voit un rappel de la nécessité de renforcer le droit international ; la cérémonie aura lieu le 10 décembre à Oslo.",
+   "source": "Khaleej Times",
+   "theme": "Afrique du Sud · Distinction",
+   "url": "https://www.khaleejtimes.com/world/navanethem-navi-pillay-wins-nobel-peace-prize-2026",
+   "autres": [
+    {
+     "source": "Comité Nobel norvégien",
+     "url": "https://www.nobelprize.org/prizes/peace/2026/prize-announcement/"
+    },
+    {
+     "source": "PBS NewsHour",
+     "url": "https://www.pbs.org/newshour/world/watch-live-winner-of-the-2026-nobel-peace-prize-is"
+    }
+   ],
+   "acces": "ouvert"
+  },
+  {
+   "id": "revue-2026-10-12-05",
+   "titre": "Rougeole : l'OPS juge « très élevé » le risque dans les Amériques, avec 55 792 cas confirmés en 2026",
+   "resume": "Selon l'OPS, 55 792 cas confirmés et 77 décès ont été déclarés dans 17 pays et territoires du 4 janvier au 3 octobre, et le risque reste très élevé avant des rassemblements religieux de masse en Amérique du Sud. L'organisation appelle à renforcer la vaccination, la surveillance et la réponse rapide.",
+   "source": "OPS (Organisation panaméricaine de la santé)",
+   "theme": "Amériques · Santé publique",
+   "url": "https://www.paho.org/en/news/9-10-2026-paho-assesses-risk-measles-spread-very-high-ahead-religious-mass-gatherings-americas",
+   "autres": [
+    {
+     "source": "OPS (document technique en espagnol)",
+     "url": "https://www.paho.org/sites/default/files/2026/10/2026-oct-8-evaluacion-riesgo-sarampion-eventos-masivos-final-esp.pdf"
+    },
+    {
+     "source": "The Nassau Guardian (alerte d'août)",
+     "url": "https://www.thenassauguardian.com/lifestyles/paho-urges-countries-to-strengthen-vaccination-and-surveillance-amid-rising-measles-cases-in-the-americas/article_212d9b58-6f76-4c9b-9bf7-9c1b7cbf150f.html"
+    }
+   ],
+   "acces": "ouvert"
+  },
+  {
+   "id": "revue-2026-10-12-06",
+   "titre": "Népal : de nouvelles crues soudaines emportent des maisons dans le centre du pays, cinq disparus",
+   "resume": "Des crues soudaines ont emporté des maisons dans le district de Gorkha, dans le centre du Népal, le 11 octobre ; au moins cinq personnes sont portées disparues. Elles surviennent quelques semaines après les crues d'août, dont le bilan atteignait 903 morts et 4 247 disparus au 31 août selon l'AFP.",
+   "source": "Al Jazeera",
+   "theme": "Népal · Catastrophe",
+   "url": "https://www.aljazeera.com/news/2026/10/11/at-least-five-people-missing-as-flash-floods-in-nepal-sweep-away-houses",
+   "autres": [
+    {
+     "source": "The Japan Times",
+     "url": "https://www.japantimes.co.jp/news/2026/10/12/asia-pacific/nepal-new-flash-floods/"
+    },
+    {
+     "source": "Kuwait Times (AFP, bilan d'août)",
+     "url": "https://kuwaittimes.com/article/48947/world/nepal-flood-toll-climbs-to-903-dead-4247-missing/"
+    }
+   ],
+   "acces": "ouvert"
+  },
+  {
+   "id": "revue-2026-10-12-07",
+   "titre": "Tchéquie : sénatoriales, cinq sièges attribués au premier tour, aucun à l'ANO de Babiš",
+   "resume": "Le premier tour des sénatoriales, les 9 et 10 octobre, a désigné cinq sénateurs d'emblée (KDU-ČSL, TOP 09, STAN notamment), aucun de l'ANO du Premier ministre Andrej Babiš. Vingt-deux sièges se jouent au second tour les 16 et 17 octobre ; avec 90 % des voix dépouillées, l'ANO comptait 13 candidats en position de second tour, selon Radio Prague.",
+   "source": "Euronews",
+   "theme": "Tchéquie · Élection",
+   "url": "https://www.euronews.com/2026/10/11/czech-pm-babiss-ano-faces-strong-challenge-in-first-round-of-senate-election",
+   "autres": [
+    {
+     "source": "Radio Prague International",
+     "url": "https://english.radio.cz/five-candidates-make-czech-senate-first-round-elections-8899654"
+    }
+   ],
+   "acces": "ouvert"
+  },
+  {
+   "id": "revue-2026-10-12-08",
+   "titre": "Gaza : un an après le cessez-le-feu, des ONG dénoncent une trêve « de nom seulement »",
+   "resume": "Plus de 100 organisations d'aide et de défense des droits affirment que la trêve n'existe que de nom et font état de plus de 1 400 Palestiniens tués par les forces israéliennes en un an. La reconstruction a à peine commencé et la force internationale de stabilisation n'est pas déployée, selon J Street.",
+   "source": "Arab News",
+   "theme": "Gaza · Cessez-le-feu",
+   "url": "https://www.arabnews.com/middle-east/gaza-ceasefire-exists-in-name-only-as-palestinians-endure-dire-conditions-100-aid-and-rights-groups-warn-3005530",
+   "autres": [
+    {
+     "source": "The National",
+     "url": "https://www.thenationalnews.com/podcasts/beyond-the-headlines/2026/10/10/gaza-ceasefire-a-year-of-stalled-promises/"
+    },
+    {
+     "source": "OPB (NPR)",
+     "url": "https://www.opb.org/article/2026/07/10/despite-a-ceasefire-israel-controls-nearly-70percent-of-gaza/"
+    }
+   ],
+   "acces": "indetermine"
+  }
+ ]
+}

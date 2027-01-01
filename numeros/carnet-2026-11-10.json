@@ -1,0 +1,87 @@
+{
+ "liste": "carnet",
+ "date": "2026-11-10",
+ "numero": 10,
+ "articles": [
+  {
+   "id": "carnet-2026-11-10-01",
+   "titre": "Un implant sous la peau élimine le glucose du sang par électrochimie, testé chez la souris",
+   "resume": "L'équipe de Martin Fussenegger (ETH Zurich) a conçu un implant alimenté par radiofréquence qui, sur signal d'un capteur de glucose, oxyde le glucose en gluconate éliminé par les reins. Chez des souris diabétiques la glycémie reste normale plusieurs jours, mais l'humain exigerait une électrode bien plus grande et rien n'est comparé aux médicaments.",
+   "source": "IEEE Spectrum · étude Science",
+   "theme": "Santé · Implant métabolique",
+   "url": "https://spectrum.ieee.org/type-2-diabetes-electroceutical-implant",
+   "autres": [],
+   "acces": "ouvert"
+  },
+  {
+   "id": "carnet-2026-11-10-02",
+   "titre": "Pales d'éoliennes : un chauffage éclair à 2 000 °C les transforme en carbure de silicium et graphène",
+   "resume": "Des chercheurs de l'université Tsinghua chauffent des pales usagées à environ 2 000 °C en quelques secondes pour obtenir des charges renforçant des résines (+27 % de rigidité en traction avec 0,3 % en masse). Les émissions seraient 83 % inférieures à celles de la pyrolyse selon les auteurs, mais ce sont des projections hors échelle industrielle.",
+   "source": "Tech Xplore · étude Chem Circularity",
+   "theme": "Énergie · Recyclage des pales d'éoliennes",
+   "url": "https://techxplore.com/news/2026-11-scientists-hard-recycle-turbine-blades.html",
+   "autres": [],
+   "acces": "indetermine"
+  },
+  {
+   "id": "carnet-2026-11-10-03",
+   "titre": "Poutres en béton moulées dans du tissu cousu : un tiers du béton et moitié moins d'acier",
+   "resume": "Une équipe du MIT dessine des poutres par optimisation topologique, puis les coule dans des moules de tissu cousu sur une ossature en bois. Une poutre de 3 m utilise un tiers du béton et moitié moins d'acier qu'une poutre classique, mais elle n'a été chargée qu'à 30 % de sa charge de calcul, sans essai à la rupture.",
+   "source": "Tech Xplore (MIT News) · étude Journal of Building Engineering",
+   "theme": "Construction · Coffrage textile",
+   "url": "https://techxplore.com/news/2026-11-fabric-molds-material-concrete.html",
+   "autres": [],
+   "acces": "indetermine"
+  },
+  {
+   "id": "carnet-2026-11-10-04",
+   "titre": "Réfrigération à l'état solide : un empilement d'alliage NiTi poreux tient 100 millions de cycles",
+   "resume": "L'équipe de Sun Qingping (HKUST) empile des feuilles de nickel-titane estampées et poreuses, dont les interfaces arrêtent les fissures. La structure supporte plus de 100 millions de cycles et se fabrique 100 fois plus vite que par électroérosion, mais la durée de vie de dix ans reste une estimation.",
+   "source": "Tech Xplore · étude Science",
+   "theme": "Matériaux · Froid élastocalorique",
+   "url": "https://techxplore.com/news/2026-11-honeycombs-cooling-million.html",
+   "autres": [],
+   "acces": "indetermine"
+  },
+  {
+   "id": "carnet-2026-11-10-05",
+   "titre": "Un émetteur optique sans isolateur atteint 180 Gbit/s avec un laser accordable sur 67 nm",
+   "resume": "Une équipe de l'université Waseda associe un laser en nitrure de silicium à un modulateur en niobate de lithium dont la réponse atténue le retour de lumière, ce qui supprime l'isolateur optique. Le laser reste monomode sur 67 nm et transmet 180 Gbit/s, mais l'article ne donne aucune comparaison chiffrée avec les émetteurs classiques.",
+   "source": "Tech Xplore · étude Journal of Lightwave Technology",
+   "theme": "Numérique · Photonique",
+   "url": "https://techxplore.com/news/2026-11-isolator-free-optical-transmitter-high.html",
+   "autres": [],
+   "acces": "indetermine"
+  },
+  {
+   "id": "carnet-2026-11-10-06",
+   "titre": "Chine : début du chantier d'un réacteur à haute température couplé à des réacteurs à eau pressurisée",
+   "resume": "CNNC et l'université Tsinghua ont coulé le premier béton de l'unité 3 de Xuwei (Jiangsu), un réacteur à haute température de 660 MWe qui fournira de la vapeur industrielle avec deux Hualong One. CNNC annonce 32,5 millions de tonnes de vapeur par an pour la phase I ; température, combustible et date de mise en service ne sont pas précisés.",
+   "source": "World Nuclear News",
+   "theme": "Énergie · Réacteurs à haute température",
+   "url": "https://www.world-nuclear-news.org/articles/construction-of-chinese-htgr-begins",
+   "autres": [],
+   "acces": "ouvert"
+  },
+  {
+   "id": "carnet-2026-11-10-v1",
+   "titre": "Webinar 017: Design, Safety Features and Progress of HTR PM",
+   "resume": "Ce webinaire du Generation IV International Forum présente, d'après son titre, la conception, les dispositifs de sûreté et l'avancement du réacteur chinois à haute température HTR-PM. Il donne le contexte technique de l'unité en chantier à Xuwei, mais il est probablement plus ancien que l'actualité et d'un niveau spécialisé.",
+   "source": "Generation IV International Forum (GIF)",
+   "theme": "Énergie · Réacteurs à billes",
+   "url": "https://www.youtube.com/watch?v=Oi8-_AaNJrY",
+   "autres": [],
+   "acces": "ouvert"
+  },
+  {
+   "id": "carnet-2026-11-10-v2",
+   "titre": "Can we recycle wind turbine blades using advanced methods?",
+   "resume": "La chaîne Engineering with Rosie examine, d'après le titre, si des méthodes avancées permettent de recycler les pales d'éoliennes, en matériaux composites difficiles à séparer. Elle replace l'article du jour dans les autres filières de recyclage ; je n'ai pas pu lire sa description, donc la durée et la date sont à vérifier.",
+   "source": "Engineering with Rosie",
+   "theme": "Énergie · Recyclage des pales",
+   "url": "https://www.youtube.com/watch?v=GGh_lC4ot7w",
+   "autres": [],
+   "acces": "ouvert"
+  }
+ ]
+}

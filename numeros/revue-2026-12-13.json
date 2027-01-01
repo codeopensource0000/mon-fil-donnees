@@ -1,0 +1,159 @@
+{
+ "liste": "revue",
+ "date": "2026-12-13",
+ "numero": 39,
+ "articles": [
+  {
+   "id": "revue-2026-12-13-01",
+   "titre": "Serbie : explosions dans l'usine d'explosifs Prva Iskra de Baric, au moins 11 morts et 1 772 blessés",
+   "resume": "Des explosions ont touché le 12 décembre l'usine d'explosifs Prva Iskra de Baric, près de Belgrade : au moins 11 morts, 1 772 blessés et environ 6 000 habitants évacués. La cause reste inconnue, un sabotage n'étant pas exclu selon le ministre de la Défense par intérim ; trois jours de deuil national ont débuté.",
+   "source": "France 24",
+   "theme": "Serbie · Accident industriel",
+   "url": "https://www.france24.com/en/europe/20261213-serbia-begins-three-days-of-national-mourning-after-deadly-explosives-plant-blast",
+   "autres": [
+    {
+     "source": "ABC News Australia",
+     "url": "https://www.abc.net.au/news/2026-12-12/serbia-belgrade-explosives-factory-huge-blast/107493070"
+    },
+    {
+     "source": "RTÉ",
+     "url": "https://www.rte.ie/news/world/2026/1213/1602733-serbia-explosion/"
+    },
+    {
+     "source": "NBC News",
+     "url": "https://www.nbcnews.com/world/europe/powerful-explosions-rip-industrial-area-serbia-rcna614184"
+    }
+   ],
+   "acces": "ouvert"
+  },
+  {
+   "id": "revue-2026-12-13-02",
+   "titre": "Asie : les Bourses de Séoul et de Taipei chutent de plus de 5 %, sur fond de doutes sur l'IA",
+   "resume": "Le 11 décembre, le Kospi sud-coréen a perdu 5,4 %, le Taiex taïwanais 5,3 % et le Nikkei 3,8 %, selon Al Jazeera, après un recul de 2,9 % du S&P 500. Les analystes citent les doutes sur le financement de l'IA et la hausse de 0,25 point du taux de la Réserve fédérale.",
+   "source": "Al Jazeera",
+   "theme": "Asie · Marchés financiers",
+   "url": "https://www.aljazeera.com/economy/2026/12/11/asias-stock-markets-plunge-as-ai-interest-rate-fears-rattle-investors",
+   "autres": [
+    {
+     "source": "Free Press Journal",
+     "url": "https://freepressjournal.in/business/asian-stock-markets-plunge-kospi-taiex-fall-over-4-as-ai-funding-concerns-trigger-tech-selloff"
+    }
+   ],
+   "acces": "ouvert"
+  },
+  {
+   "id": "revue-2026-12-13-03",
+   "titre": "Iran : administrations et écoles fermées face aux pénuries de gaz et d'électricité",
+   "resume": "Le gouvernement iranien ferme le pays le mercredi et le samedi pour économiser l'énergie, des coupures de deux heures touchent Téhéran et d'autres villes, et les autorités demandent de réduire de 20 % la consommation hivernale, selon Al Jazeera. Téhéran impute les pénuries à la pression économique américaine, que le secrétaire au Trésor Scott Bessent dit voir fonctionner.",
+   "source": "Al Jazeera",
+   "theme": "Iran · Énergie",
+   "url": "https://www.aljazeera.com/economy/2026/12/12/tehran-hits-back-after-us-taunts-iran-over-energy-shortages-and-blackouts",
+   "autres": [
+    {
+     "source": "RFE/RL",
+     "url": "https://www.rferl.org/a/iran-government-closure-energy-shortages/33916368.html"
+    },
+    {
+     "source": "Hürriyet Daily News",
+     "url": "https://www.hurriyetdailynews.com/iran-announces-1-day-nationwide-shutdown-amid-deepening-energy-crisis-230316"
+    }
+   ],
+   "acces": "ouvert"
+  },
+  {
+   "id": "revue-2026-12-13-04",
+   "titre": "Soudan du Sud : huit zones exposées à un risque de famine en 2027, selon le dispositif IPC",
+   "resume": "Le dispositif IPC, soutenu par l'ONU, annonce que huit zones risquent la famine entre avril et juillet 2027, contre quatre comtés en 2026, et que plus de 110 000 personnes pourraient connaître une faim catastrophique. Un comité d'examen de la famine, activé pour le comté de Nyirol, rendra ses conclusions le 22 décembre.",
+   "source": "Al Jazeera",
+   "theme": "Afrique · Soudan du Sud · Sécurité alimentaire",
+   "url": "https://www.aljazeera.com/news/2026/12/10/several-areas-of-south-sudan-face-risk-of-famine-in-2027-hunger-monitor",
+   "autres": [
+    {
+     "source": "TimesLIVE (Reuters)",
+     "url": "https://www.timeslive.co.za/news/africa/2026-12-10-eight-areas-in-south-sudan-face-famine-in-april-to-july-2027-hunger-monitor/"
+    },
+    {
+     "source": "La Nación (AP)",
+     "url": "https://www.lanacion.com.ar/usa/87-million-in-south-sudan-face-hunger-as-famine-risk-rises-in-five-counties-nid10122026/"
+    }
+   ],
+   "acces": "ouvert"
+  },
+  {
+   "id": "revue-2026-12-13-05",
+   "titre": "Argentine : la pauvreté remonte, 43,4 % selon l'UCA contre 32,3 % dans les chiffres officiels",
+   "resume": "Selon l'observatoire de l'Université catholique argentine (UCA), la pauvreté atteint 43,4 % au troisième trimestre 2026, contre 32,3 % au premier semestre dans les chiffres officiels. L'inflation a nettement reculé, mais des données officielles préliminaires laissent entrevoir une récession technique, à moins d'un an de la présidentielle.",
+   "source": "Al Jazeera",
+   "theme": "Amériques · Argentine · Économie",
+   "url": "https://www.aljazeera.com/economy/2026/12/12/it-is-not-getting-better-poverty-rises-again-in-mileis-argentina",
+   "autres": [
+    {
+     "source": "Buenos Aires Times",
+     "url": "https://batimes.com.ar/news/economy/poverty-rose-to-434-in-third-quarter-of-2026-says-uca-observatory.phtml"
+    },
+    {
+     "source": "Perfil",
+     "url": "https://www.perfil.com/noticias/amp/economia/la-uca-confirmo-que-la-pobreza-salto-al-434-y-se-acerco-a-los-niveles-previos-a-milei-a9hNv0d5RrLu.phtml"
+    }
+   ],
+   "acces": "ouvert"
+  },
+  {
+   "id": "revue-2026-12-13-06",
+   "titre": "Indonésie : l'Assemblée élit Amran Sulaiman vice-président après la démission de Gibran",
+   "resume": "L'Assemblée consultative du peuple a élu le 11 décembre Andi Amran Sulaiman, ancien ministre de l'Agriculture, vice-président par 715 voix sur 727, pour le reste du mandat jusqu'en 2029. Il remplace Gibran Rakabuming Raka, démissionnaire le 12 novembre après des contestations sur son éligibilité.",
+   "source": "Al Jazeera",
+   "theme": "Asie-Pacifique · Indonésie · Institutions",
+   "url": "https://www.aljazeera.com/news/2026/12/11/indonesia-picks-agriculture-minister-amran-sulaiman-as-new-vice-president",
+   "autres": [
+    {
+     "source": "Khaleej Times",
+     "url": "https://www.khaleejtimes.com/asia/indonesia-picks-vice-president-andi-amran-sulaiman"
+    },
+    {
+     "source": "SCMP",
+     "url": "https://www.scmp.com/news/asia/southeast-asia/article/3374164/gibran-officially-resigns-indonesias-vice-president-after-degree-scandal"
+    }
+   ],
+   "acces": "ouvert"
+  },
+  {
+   "id": "revue-2026-12-13-07",
+   "titre": "Espagne : Carles Puigdemont rentre à Barcelone après neuf ans d'exil et parle au Parlement catalan",
+   "resume": "L'ancien président catalan Carles Puigdemont est arrivé à Barcelone le 12 décembre, neuf ans après son départ en Belgique, la Cour suprême ayant appliqué l'amnistie et levé son mandat d'arrêt. Il a revendiqué la « légalité » du référendum de 2017 et appelé à relancer la feuille de route indépendantiste, devant environ 8 000 personnes selon les Mossos d'Esquadra.",
+   "source": "France 24",
+   "theme": "Europe · Espagne · Catalogne",
+   "url": "https://www.france24.com/en/europe/20261212-catalan-separatist-leader-puigdemont-arrives-in-spain-after-self-imposed-exile",
+   "autres": [
+    {
+     "source": "COPE",
+     "url": "https://cope.es/actualidad/espana/al-minuto/puigdemont-regresa-espana-20261212_3492738.html"
+    },
+    {
+     "source": "La República",
+     "url": "https://www.larepublica.co/globoeconomia/puigdemont-reivindica-la-legalidad-del-1-o-en-su-retorno-al-parlament-de-cataluna-4545658"
+    }
+   ],
+   "acces": "ouvert"
+  },
+  {
+   "id": "revue-2026-12-13-08",
+   "titre": "Yémen : frappe sur une prison houthie à Saada, au moins 55 morts selon l'agence houthie",
+   "resume": "Une frappe attribuée à l'Arabie saoudite a touché le 11 décembre un centre de détention houthi à Saada : au moins 55 morts et 27 blessés selon l'agence houthie Saba, bilan que Reuters n'a pas pu vérifier. Les Houthis disent avoir mené cinq opérations contre des cibles saoudiennes ; Riyad n'avait pas commenté.",
+   "source": "The Times of Israel",
+   "theme": "Moyen-Orient · Yémen · Conflit",
+   "url": "https://www.timesofisrael.com/houthis-claim-strikes-on-key-saudi-oil-sites-after-deadly-bombing-of-yemen-prison/",
+   "autres": [
+    {
+     "source": "ABC News",
+     "url": "https://abcnews.com/International/wireStory/death-toll-strike-houthi-run-prison-climbs-41-138868235"
+    },
+    {
+     "source": "Khaleej Times",
+     "url": "https://www.khaleejtimes.com/world/mena/us-israel-iran-saudi-arabia-yemen-war-live-updates-december-12-2026"
+    }
+   ],
+   "acces": "indetermine"
+  }
+ ]
+}

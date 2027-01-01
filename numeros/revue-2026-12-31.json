@@ -1,0 +1,171 @@
+{
+ "liste": "revue",
+ "date": "2026-12-31",
+ "numero": 45,
+ "articles": [
+  {
+   "id": "revue-2026-12-31-01",
+   "titre": "Cuba : les États-Unis frappent des installations de La Havane, Cuba dénonce une agression",
+   "resume": "Le 28 décembre, l'aviation américaine a frappé des installations à La Havane ; Donald Trump affirme avoir visé un programme de drones et de missiles offensifs, parle de 32 bombes guidées, d'un blessé et d'un petit incendie. Le président Miguel Díaz-Canel évoque une frappe limitée contre un site du réseau économique militaire, nie toute arme offensive et demande l'intervention de l'ONU.",
+   "source": "CBS News",
+   "theme": "Cuba · États-Unis · Frappes",
+   "url": "https://cbsnews.com/news/cuba-us-military-strikes",
+   "autres": [
+    {
+     "source": "CBS News",
+     "url": "https://cbsnews.com/news/cuba-us-military-strikes"
+    },
+    {
+     "source": "ITV News",
+     "url": "https://www.itv.com/news/2026-12-28/cubas-ambassador-to-un-calls-us-military-attack-unacceptable-assault-on-cubas-sovereignty"
+    },
+    {
+     "source": "Buenos Aires Times",
+     "url": "https://batimes.com.ar/news/amp/latin-america/cuban-president-says-us-attack-is-totally-unjustified.phtml"
+    }
+   ],
+   "acces": "ouvert"
+  },
+  {
+   "id": "revue-2026-12-31-02",
+   "titre": "Liban : Israël tue un commandant militaire du Hezbollah près de Beyrouth, puis frappe la Bekaa",
+   "resume": "Une frappe israélienne au sud de Beyrouth a tué le 26 décembre le chef militaire du Hezbollah, la plus proche de la capitale depuis le cessez-le-feu de juin ; trois morts selon une source libanaise. Le lendemain, l'armée israélienne a mené une quinzaine de frappes dans la Bekaa et le président Joseph Aoun a dénoncé une « escalade dangereuse ».",
+   "source": "OPB (AP)",
+   "theme": "Liban · Israël · Conflit",
+   "url": "https://www.opb.org/article/2026/12/27/israel-kills-hezbollah-military-chief-in-major-attack-in-lebanon/",
+   "autres": [
+    {
+     "source": "Asharq Al-Awsat",
+     "url": "https://english.aawsat.com/node/5357290"
+    },
+    {
+     "source": "Hürriyet Daily News",
+     "url": "https://www.hurriyetdailynews.com/israel-steps-up-strikes-in-lebanon-after-killing-hezbollah-commander-231081"
+    },
+    {
+     "source": "Times of Israel",
+     "url": "https://www.timesofisrael.com/day-after-killing-hezbollah-military-chief-idf-carries-out-wave-of-strikes-in-east-lebanon/amp/"
+    }
+   ],
+   "acces": "ouvert"
+  },
+  {
+   "id": "revue-2026-12-31-03",
+   "titre": "RDC : l'épidémie d'Ebola dépasse 7 000 morts pour près de 14 000 cas confirmés",
+   "resume": "Selon les autorités sanitaires congolaises, 7 021 décès ont été enregistrés depuis mai pour 13 946 cas confirmés dans huit provinces, ce qui en fait l'épidémie la plus meurtrière de l'histoire du pays. L'OMS a demandé à plusieurs reprises une trêve humanitaire pour les zones de combat de l'Ituri et du Nord-Kivu, sans résultat à ce stade.",
+   "source": "Al Jazeera",
+   "theme": "RD Congo · Santé publique",
+   "url": "https://www.aljazeera.com/news/2026/12/26/ebola-death-toll-surpasses-7000-in-dr-congo",
+   "autres": [
+    {
+     "source": "La Libre (AFP)",
+     "url": "https://www.lalibre.be/dernieres-depeches/2026/12/26/ebola-rdc-le-bilan-de-lepidemie-debola-depasse-les-7000-morts-IQNROTAY2JAH7FISAOHP5EA52Y/"
+    },
+    {
+     "source": "Anadolu",
+     "url": "https://aa.com.tr/fr/sante/rdc-plus-de-7-000-morts-depuis-le-début-de-lépidémie-debola-en-mai/4172085"
+    },
+    {
+     "source": "APA",
+     "url": "https://fr.apanews.net/tv/rdc-ebola-fait-plus-de-7-000-morts-sur-pres-de-14-000-cas-2/"
+    }
+   ],
+   "acces": "ouvert"
+  },
+  {
+   "id": "revue-2026-12-31-04",
+   "titre": "Cameroun : 21 morts dans une bousculade avant un concert à Yaoundé",
+   "resume": "Une bousculade à l'entrée du stade militaire de Ngoa-Ekellé, à Yaoundé, a fait 21 morts et 31 blessés le 26 décembre avant un concert du rappeur Tiakola, selon le bureau du Premier ministre ; un premier bilan faisait état de neuf morts. Le chanteur a annulé le reste de sa tournée africaine et les causes restent à établir.",
+   "source": "APA",
+   "theme": "Afrique · Cameroun · Sécurité des foules",
+   "url": "https://fr.apanews.net/news/cameroun-21-morts-dans-une-bousculade-avant-un-concert-de-tiakola-a-yaounde/",
+   "autres": [
+    {
+     "source": "La Libre",
+     "url": "https://www.lalibre.be/dernieres-depeches/2026/12/27/cameroun-21-morts-et-31-blesses-dans-une-bousculade-avant-un-concert-du-rappeur-tiakola-22W2ZFOMLZCW3GC2SRL2CZIDHA/"
+    },
+    {
+     "source": "Gabonreview",
+     "url": "https://www.gabonreview.com/cameroun-pres-de-21-morts-et-31-blesses-avant-un-concert-de-tiakola-quatre-jours-apres-son-passage-au-gabon/"
+    }
+   ],
+   "acces": "ouvert"
+  },
+  {
+   "id": "revue-2026-12-31-05",
+   "titre": "Bolivie : 13 morts lors d'une vague de chaleur dans le sud, attribuée à El Niño",
+   "resume": "Selon le président Rodrigo Paz, 13 personnes sont mortes en trois jours dans le département de Tarija, huit à Bermejo et cinq à Villa Montes ; les autorités vérifient si la chaleur est la cause directe de chaque décès. Des pluies dimanche ont fait baisser les températures.",
+   "source": "Khaleej Times",
+   "theme": "Amériques · Bolivie · Climat",
+   "url": "https://www.khaleejtimes.com/world/americas/bolivia-heat-wave-13-dead-el-nino-conditions",
+   "autres": [
+    {
+     "source": "Khaleej Times",
+     "url": "https://www.khaleejtimes.com/world/americas/bolivia-heat-wave-13-dead-el-nino-conditions"
+    },
+    {
+     "source": "Emol",
+     "url": "https://www.emol.com/noticias/Internacional/2026/12/26/1221045/trece-muertos-bolivia-ola-calor.html"
+    }
+   ],
+   "acces": "ouvert"
+  },
+  {
+   "id": "revue-2026-12-31-06",
+   "titre": "Bangladesh : Sheikh Hasina n'entre pas dans le pays à la frontière de Benapole",
+   "resume": "L'ex-Première ministre, qui avait annoncé son retour le 28 décembre par Benapole, n'a pas pu entrer au Bangladesh ; elle affirme que Dhaka lui a refusé l'entrée. Le gouvernement de Tarique Rahman réclame son extradition à l'Inde et dit qu'elle serait arrêtée.",
+   "source": "Dawn",
+   "theme": "Asie-Pacifique · Bangladesh · Politique",
+   "url": "https://www.dawn.com/news/2054337/ousted-bangladesh-pm-sheikh-hasina-reaches-indian-border-for-risky-return-as-deadly-violence-erupts",
+   "autres": [
+    {
+     "source": "The Financial Express",
+     "url": "https://thefinancialexpress.com.bd/national/no-one-infiltrated-through-benapole-border-due-to-strict-bgb-stance-headquarters"
+    },
+    {
+     "source": "Deccan Herald",
+     "url": "https://www.deccanherald.com/business/trade-at-petrapole-border-halted-amid-hasinas-planned-return-4268977"
+    }
+   ],
+   "acces": "ouvert"
+  },
+  {
+   "id": "revue-2026-12-31-07",
+   "titre": "Ukraine : des frappes russes font au moins quatre morts et coupent le courant à Kyiv",
+   "resume": "Selon des responsables ukrainiens cités par l'AP, les frappes russes du 28 décembre ont tué au moins quatre personnes ; l'entreprise DTEK signale des coupures de courant à Kyiv et dans sa région, et Euronews compte 197 drones lancés dans la nuit. La deuxième des trois trêves de fin d'année doit entrer en vigueur dans les jours qui suivent.",
+   "source": "CP24 (AP)",
+   "theme": "Europe · Ukraine · Énergie",
+   "url": "https://www.cp24.com/news/world/2026/12/28/russian-strikes-on-ukraine-kill-4-and-bring-new-blackouts-in-the-capital-kyiv/",
+   "autres": [
+    {
+     "source": "Euronews",
+     "url": "https://euronews.com/2026/12/28/russian-overnight-strikes-kill-at-least-four-in-ukraine-and-trigger-blackout-in-kyiv"
+    },
+    {
+     "source": "Euronews (version française)",
+     "url": "https://fr.euronews.com/2026/12/28/ukraine-au-moins-10-morts-et-plus-de-60-blesses-lors-des-recentes-frappes-russes"
+    }
+   ],
+   "acces": "ouvert"
+  },
+  {
+   "id": "revue-2026-12-31-08",
+   "titre": "Israël : Gadi Eisenkot rencontre Donald Trump, qui dit n'avoir « aucun plan immédiat » sur l'Iran",
+   "resume": "Le Premier ministre israélien, en fonctions depuis le 10 décembre, a rencontré Donald Trump à Mar-a-Lago le 22 décembre ; il affirme que le Hamas sera démantelé, après avoir laissé au Conseil de la paix dirigé par les États-Unis une chance de le désarmer. Trump dit n'avoir « aucun plan immédiat » sur l'Iran et attendre d'Israël une restitution de territoire à la Syrie, ce qu'Eisenkot dit ne pas lui avoir été demandé.",
+   "source": "Al-Monitor",
+   "theme": "Moyen-Orient · Israël · Diplomatie",
+   "url": "https://al-monitor.com/originals/2026/12/trump-hosts-eisenkot-says-no-immediate-plan-attack-iran",
+   "autres": [
+    {
+     "source": "Al Jazeera",
+     "url": "https://aljazeera.com/news/2026/12/23/us-backs-israel-on-hamas-key-takeaways-from-trump-eisenkot-meeting"
+    },
+    {
+     "source": "Deccan Chronicle",
+     "url": "https://www.deccanchronicle.com/news/current-affairs/what-to-know-about-trumps-meeting-with-israels-eisenkot-2017155"
+    }
+   ],
+   "acces": "ouvert"
+  }
+ ]
+}

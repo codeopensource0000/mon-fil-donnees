@@ -1,0 +1,67 @@
+{
+ "liste": "carnet",
+ "date": "2026-11-28",
+ "numero": 16,
+ "articles": [
+  {
+   "id": "carnet-2026-11-28-01",
+   "titre": "Grues portuaires sur pneus automatisées : 91 % de réussite sur plus de 60 000 opérations",
+   "resume": "Des équipes de Hong Kong et de Chine automatisent des grues RTG existantes en fusionnant caméras, LiDAR et positionnement satellite, avec cartographie SLAM et trajectoires qui compensent l'oscillation de la charge. Sur plus de 60 grues, 91,23 % des opérations réussissent à environ 26 mouvements par heure, sans comparaison avec des opérateurs humains et avec des échecs non détaillés.",
+   "source": "Tech Xplore, étude Science Robotics",
+   "theme": "Logistique · Ports automatisés",
+   "url": "https://techxplore.com/news/2026-11-autonomous-crane-port-centimeter-precision.html",
+   "autres": [],
+   "acces": "ouvert"
+  },
+  {
+   "id": "carnet-2026-11-28-02",
+   "titre": "Climatisation à solution saline : 40 % d'énergie en moins dans un restaurant pilote en Géorgie",
+   "resume": "Un laboratoire américain et la start-up Blue Frontier séparent la déshumidification, faite par une solution saline, du refroidissement par évaporation, et reconcentrent la solution par chauffage ou électricité. Au pilote de Macon, la consommation baisse de 40 % et la pointe de 89 % par rapport à l'ancien système, mais sur un seul site, sans suivi indépendant.",
+   "source": "Tech Xplore (NREL)",
+   "theme": "Énergie · Climatisation à sel liquide",
+   "url": "https://techxplore.com/news/2026-11-georgia-waffle-house-cooling-energy.html",
+   "autres": [],
+   "acces": "ouvert"
+  },
+  {
+   "id": "carnet-2026-11-28-03",
+   "titre": "Gravure d'un wafer de 6 pouces couche atomique par couche atomique, sur du disulfure de tungstène",
+   "resume": "Une équipe coréenne grave par plasma un film de WS₂ pour passer de cinq à deux couches atomiques, jusqu'à 0,76 nm, puis fabrique des opto-memristors pour du calcul à réservoir. Un modèle fondé sur les mesures classe cinq formes d'onde à 95,8 %, mais l'uniformité sur tout le wafer n'est pas chiffrée.",
+   "source": "Tech Xplore, étude Advanced Functional Materials",
+   "theme": "Semi-conducteurs · Gravure atomique",
+   "url": "https://techxplore.com/news/2026-11-etching-inch-wafer-atomic-layer.html",
+   "autres": [],
+   "acces": "ouvert"
+  },
+  {
+   "id": "carnet-2026-11-28-04",
+   "titre": "Un drone aux bras élastiques qui se replient pour franchir une ouverture de moitié de sa largeur",
+   "resume": "Des chercheurs optimisent en simulation 22 paramètres du châssis et des articulations élastiques à came, puis impriment le drone en 3D : sa largeur passe de 31,3 à 14,1 cm. Il franchit une ouverture de 15 cm à 2 m/s, mais avec des inclinaisons d'environ 90° et des bras qui se déboîtent au-delà de 30° d'approche.",
+   "source": "Tech Xplore, préprint arXiv",
+   "theme": "Drones · Structures déformables",
+   "url": "https://techxplore.com/news/2026-11-drone-prototype-gaps-width-flight.html",
+   "autres": [],
+   "acces": "ouvert"
+  },
+  {
+   "id": "carnet-2026-11-28-05",
+   "titre": "Des colorants conducteurs transforment les cheveux en électrodes d'EEG",
+   "resume": "Une équipe de l'Université de Gand teint les cheveux avec des polymères conducteurs, fixés par polydopamine ou formés par voie enzymatique. Chez le rat, le signal est 3 à 4 fois plus puissant qu'avec une électrode classique, mais l'essai porte sur des animaux anesthésiés, un seul volontaire humain et un placement possiblement favorable.",
+   "source": "Tech Xplore, étude Science Advances",
+   "theme": "Santé · Électrodes pour EEG",
+   "url": "https://techxplore.com/news/2026-11-dyes-hair-electrodes-brain.html",
+   "autres": [],
+   "acces": "ouvert"
+  },
+  {
+   "id": "carnet-2026-11-28-06",
+   "titre": "Batterie au zinc à eau de lac salée : 80 % de capacité conservée après 900 cycles à −50 °C",
+   "resume": "Des universités chinoises mélangent de l'eau de lac salée à du propylène glycol et protègent l'anode de zinc par un alliage indium-étain-zinc pour limiter le gel et les dépôts ramifiés. La cellule garde 80 % de sa capacité après 900 cycles à −50 °C, mais ce sont des cellules de laboratoire, avec chlorures corrosifs et coût non chiffré.",
+   "source": "Tech Xplore, étude JACS",
+   "theme": "Énergie · Batteries au zinc",
+   "url": "https://techxplore.com/news/2026-11-salty-lake-zinc-battery-50c.html",
+   "autres": [],
+   "acces": "ouvert"
+  }
+ ]
+}

@@ -1,0 +1,147 @@
+{
+ "liste": "revue",
+ "date": "2026-12-16",
+ "numero": 40,
+ "articles": [
+  {
+   "id": "revue-2026-12-16-01",
+   "titre": "Chine : séisme dans le Gansu, au moins 62 morts et plus de 7 000 déplacés",
+   "resume": "Un séisme survenu le 14 décembre près de Huining (Gansu) a fait au moins 62 morts, dont deux au Ningxia voisin, et plus de 150 blessés ; plus de 7 000 personnes sont déplacées. Les médias d'État prévoient trois jours de neige et jusqu'à -15 °C, ce qui complique l'aide.",
+   "source": "Al Jazeera",
+   "theme": "Chine · Séisme",
+   "url": "https://www.aljazeera.com/news/2026/12/15/thousands-displaced-by-earthquake-in-northwest-china-face-extreme-cold",
+   "autres": [
+    {
+     "source": "Euronews",
+     "url": "https://fr.euronews.com/2026/12/15/chine-apres-le-seisme-les-sinistres-confrontes-a-des-temperatures-glaciales"
+    }
+   ],
+   "acces": "ouvert"
+  },
+  {
+   "id": "revue-2026-12-16-02",
+   "titre": "G20 de Doral : déclaration sans mention de l'Ukraine ni du climat, le Brésil ne signe pas",
+   "resume": "Les dirigeants du G20 réunis à Doral (Floride) ont adopté le 15 décembre une déclaration commune qui ne mentionne ni la guerre en Ukraine ni le climat ; le Brésil n'a pas signé. Vladimir Poutine est intervenu par liaison vidéo, Volodymyr Zelensky n'était pas invité, et le Royaume-Uni prend la présidence du G20 pour 2027.",
+   "source": "Al Jazeera",
+   "theme": "États-Unis · G20",
+   "url": "https://www.aljazeera.com/news/2026/12/15/ukraine-ai-energy-security-dominate-final-day-of-g20-discussions",
+   "autres": [
+    {
+     "source": "AFP (Boursorama)",
+     "url": "https://www.boursorama.com/actualite-economique/actualites/au-g20-trump-affirme-que-poutine-veut-la-paix-mais-doute-de-zelensky-fa93bfc894b383af093e00cb14b52c62"
+    },
+    {
+     "source": "Euronews",
+     "url": "https://fr.euronews.com/2026/12/15/au-g20-a-miami-poutine-fustige-les-sanctions-internationales-et-nie-avoir-envahi-lukraine"
+    }
+   ],
+   "acces": "ouvert"
+  },
+  {
+   "id": "revue-2026-12-16-03",
+   "titre": "Irak : le Premier ministre ordonne la dissolution de trois brigades liées au Kataëb Hezbollah",
+   "resume": "Le Premier ministre Ali al-Zaidi a ordonné la dissolution de trois brigades liées au Kataëb Hezbollah ; leurs combattants ont 72 heures pour rejoindre des camps désignés, selon Al Jazeera citant Reuters et AP. Le groupe, qui refusait de quitter Jurf al-Sakhar avant l'échéance du 15 décembre, juge ces décisions contraires à des accords.",
+   "source": "Al Jazeera",
+   "theme": "Irak · Milices",
+   "url": "https://www.aljazeera.com/news/2026/12/16/iraqi-pm-al-zaidi-orders-three-kataib-hezbollah-linked-brigades-to-disband",
+   "autres": [
+    {
+     "source": "The National",
+     "url": "https://www.thenationalnews.com/news/mena/2026/12/13/iraqs-al-zaidi-tests-militias-resolve-with-deadline-for-jurf-al-sakhar-withdrawal/"
+    }
+   ],
+   "acces": "ouvert"
+  },
+  {
+   "id": "revue-2026-12-16-04",
+   "titre": "Niger : près de 13 000 personnes arrivées au Nigeria après l'expulsion des Mahamid",
+   "resume": "Près de 13 000 personnes venues du Niger sont arrivées à Geidam (État de Yobe, Nigeria), selon un responsable de l'État ; des centaines d'autres ont gagné le Tchad. Niamey a ordonné aux Mahamid, minorité arabe du sud-est, de partir avant le 31 décembre en les accusant de soutenir des jihadistes.",
+   "source": "AFP (Boursorama)",
+   "theme": "Afrique · Niger · Migrations",
+   "url": "https://www.boursorama.com/actualite-economique/actualites/chasses-du-niger-des-nomades-arabes-demunis-trouvent-un-accueil-incertain-au-nigeria-ae836c50bd81bcf3288e7af182807f23",
+   "autres": [
+    {
+     "source": "ORF.at",
+     "url": "https://orf.at/stories/3448260/"
+    },
+    {
+     "source": "Le360 Afrique (AFP)",
+     "url": "https://afrique.le360.ma/societe/plusieurs-centaines-de-nomades-arabes-arrives-au-tchad-apres-leur-expulsion-du-niger_T2ZTYW7EGZG47OD5RL7BKMUSJ4/"
+    }
+   ],
+   "acces": "ouvert"
+  },
+  {
+   "id": "revue-2026-12-16-05",
+   "titre": "Colombie : plus de 60 blessés à Inzá (Cauca) dans une attaque visant un poste de police",
+   "resume": "Une attaque le 15 décembre vers 2 h pendant les fêtes d'Inzá a fait au moins 63 blessés, dont trois graves, selon une responsable locale citée par l'AFP. Le ministre de la Défense affirme que des drones explosifs visaient le poste de police ; les auteurs ne sont pas identifiés.",
+   "source": "AFP (Boursorama)",
+   "theme": "Colombie · Sécurité",
+   "url": "https://www.boursorama.com/actualite-economique/actualites/colombie-une-attaque-de-drones-fait-plus-de-60-blesses-lors-d-une-fete-de-village-8118aed1c7fdf21bd586c03bc2f7208d",
+   "autres": [
+    {
+     "source": "El Tiempo",
+     "url": "https://www.eltiempo.com/colombia/cali/atentado-en-inza-cauca-el-concierto-de-feria-apagado-por-un-ataque-con-explosivos-contra-la-estacion-de-policia-3609430"
+    }
+   ],
+   "acces": "ouvert"
+  },
+  {
+   "id": "revue-2026-12-16-06",
+   "titre": "Inde : explosion dans la mine de Chinakuri (Bengale-Occidental), six morts, plus de 50 piégés",
+   "resume": "L'explosion du 13 décembre dans la mine souterraine de Chinakuri, près d'Asansol, a fait six morts selon l'AFP, et plus de cinquante mineurs restaient piégés le 15 décembre. Selon Eastern Coalfields, filiale de Coal India, une accumulation de méthane serait en cause ; des mineurs affirment que des fuites avaient été signalées avant l'explosion.",
+   "source": "AFP (Boursorama)",
+   "theme": "Asie-Pacifique · Inde · Mine",
+   "url": "https://www.boursorama.com/actualite-economique/actualites/explosion-dans-une-mine-en-inde-six-morts-les-secours-continuent-366e5654dc50f40ccff6ff81b54cf53b",
+   "autres": [
+    {
+     "source": "Bluewin (dpa)",
+     "url": "https://www.bluewin.ch/en/news/explosion-in-indian-coal-mine-dozens-missing-li.3710387"
+    },
+    {
+     "source": "Outlook India",
+     "url": "https://www.outlookindia.com/national/asansol-coal-mine-explosion-chinakuri-colliery-ecl-workers-injured-trapped-west-bengal-rescue"
+    }
+   ],
+   "acces": "ouvert"
+  },
+  {
+   "id": "revue-2026-12-16-07",
+   "titre": "Ukraine et Russie : échange de 500 prisonniers de guerre de chaque camp au Bélarus",
+   "resume": "L'Ukraine et la Russie ont entamé le 15 décembre, dans la région de Homel (Bélarus), un échange de 500 prisonniers de guerre chacune, avec la médiation des États-Unis et des Émirats arabes unis. Volodymyr Zelensky parle d'une « première étape », et Donald Trump a évoqué un accord portant sur 3 404 prisonniers au total.",
+   "source": "Al Jazeera",
+   "theme": "Ukraine · Russie · Prisonniers",
+   "url": "https://www.aljazeera.com/news/2026/12/15/russia-and-ukraine-conduct-largest-prisoner-swap-of-war",
+   "autres": [
+    {
+     "source": "AFP (Boursorama)",
+     "url": "https://www.boursorama.com/actualite-economique/actualites/l-ukraine-et-la-russie-echangent-500-prisonniers-de-guerre-de-chaque-camp-cf5ca3160a54d9c095c73f2668dabb6c"
+    },
+    {
+     "source": "Euronews",
+     "url": "https://fr.euronews.com/2026/12/15/lukraine-et-la-russie-echangent-500-prisonniers-de-guerre-de-chaque-camp-annonce-zelensky"
+    }
+   ],
+   "acces": "ouvert"
+  },
+  {
+   "id": "revue-2026-12-16-08",
+   "titre": "UE et Israël : Kaja Kallas à Jérusalem, le gouvernement promet d'agir contre les colons violents",
+   "resume": "La haute représentante de l'UE, Kaja Kallas, a rencontré le 15 décembre à Jérusalem le ministre israélien des Affaires étrangères Yaïr Lapid, qui a promis d'agir contre les violences de colons, selon l'AFP. Mme Kallas estime que le gouvernement d'Eisenkot « veut le changement » ; l'UE demande des actes.",
+   "source": "Al Jazeera",
+   "theme": "Moyen-Orient · Israël · UE",
+   "url": "https://www.aljazeera.com/news/2026/12/15/eu-and-israel-to-reset-ties-kallas-says-new-government-wants-change",
+   "autres": [
+    {
+     "source": "AFP (Boursorama)",
+     "url": "https://www.boursorama.com/actualite-economique/actualites/israel-promet-a-l-ue-d-agir-contre-les-colons-qui-demande-des-actes-760d4f958786a6a06c0b0878d8fdc7d8"
+    },
+    {
+     "source": "Euronews",
+     "url": "https://fr.euronews.com/2026/12/15/kaja-kallas-en-israel-pour-relancer-les-relations-ue-avec-le-gouvernement-post-netanyahou"
+    }
+   ],
+   "acces": "ouvert"
+  }
+ ]
+}

@@ -1,0 +1,175 @@
+{
+ "liste": "revue",
+ "date": "2026-10-17",
+ "numero": 18,
+ "articles": [
+  {
+   "id": "revue-2026-10-17-01",
+   "titre": "Ormuz : un porte-conteneurs coule, neuf navires attaqués depuis dimanche, le Brent à 110 dollars",
+   "resume": "Le porte-conteneurs GFS Pride a coulé le 14 octobre près d'Ormuz et au moins neuf navires ont été attaqués depuis dimanche, selon CNBC. Le Brent a touché 110 dollars le 16 octobre, un plus haut depuis mai, alors que Téhéran maintient le détroit fermé et que le Centcom affirme que le trafic continue.",
+   "source": "CNBC",
+   "theme": "Iran · Détroit d'Ormuz",
+   "url": "https://www.cnbc.com/2026/10/16/oil-price-today-iran-strait-hormuz-ukraine-russia.html",
+   "autres": [
+    {
+     "source": "Business Day (Reuters)",
+     "url": "https://www.businessday.co.za/world/2026-10-14-container-ship-sinks-after-striking-a-mine-near-the-strait-of-hormuz/"
+    },
+    {
+     "source": "Al Jazeera",
+     "url": "https://www.aljazeera.com/news/2026/10/14/iran-steps-up-hormuz-surveillance-attacks-soar-oil-flows-crash-again"
+    },
+    {
+     "source": "The National",
+     "url": "https://thenationalnews.com/news/gulf/2026/10/13/strait-of-hormuz-attacks-surge-as-iran-steps-up-campaign-against-us-backed-oil-shipping"
+    }
+   ],
+   "acces": "ouvert"
+  },
+  {
+   "id": "revue-2026-10-17-02",
+   "titre": "Soudan : l'IPC alerte sur un risque de famine croissant au Darfour et au Kordofan",
+   "resume": "L'IPC, cadre d'analyse de la sécurité alimentaire, alerte le 12 octobre sur un risque de famine croissant au Darfour et au Kordofan, du fait de la guerre et d'une sécheresse liée à El Niño. Deux camps du Djebel Marra affichent une malnutrition aiguë de 38 % et 30,8 %, au-dessus du seuil de 30 %, sans déclaration formelle de famine.",
+   "source": "Ahram Online (AP)",
+   "theme": "Soudan · Famine",
+   "url": "https://english.ahram.org.eg/News/578796.aspx",
+   "autres": [
+    {
+     "source": "International Rescue Committee",
+     "url": "https://www.rescue.org/press-release/war-and-el-nino-driven-drought-deplete-food-stocks-pushing-sudan-further-towards"
+    },
+    {
+     "source": "allAfrica",
+     "url": "https://allafrica.com/stories/202610130016.html"
+    },
+    {
+     "source": "KSAT (AP)",
+     "url": "https://www.ksat.com/health/2026/10/12/sudans-famine-risk-worsened-by-conflict-draught-and-funding-shortages-report-says/"
+    }
+   ],
+   "acces": "indetermine"
+  },
+  {
+   "id": "revue-2026-10-17-03",
+   "titre": "Chine : les prix à la production augmentent de 5 % sur un an en septembre, un plus haut depuis 2022",
+   "resume": "Les prix à la production en Chine ont augmenté de 5 % sur un an en septembre, contre 3,8 % en août, selon le Bureau national des statistiques. Les prix à la consommation ne progressent que de 0,9 %, la faiblesse de la demande des ménages limitant la transmission, et des économistes citent les perturbations d'approvisionnement au Moyen-Orient.",
+   "source": "Reuters (WSAU)",
+   "theme": "Chine · Économie",
+   "url": "https://wsau.com/2026/10/13/chinas-factory-gate-inflation-accelerates-in-september/",
+   "autres": [
+    {
+     "source": "Yicai Global",
+     "url": "https://www.yicaiglobal.com/news/chinas-consumer-factory-gate-prices-grow-at-faster-pace-in-september"
+    },
+    {
+     "source": "South China Morning Post",
+     "url": "https://scmp.com/economy/china-economy/article/3370796/growth-chinas-factory-gate-prices-accelerates-consumer-inflation-subdued"
+    },
+    {
+     "source": "The Standard",
+     "url": "https://www.thestandard.com.hk/finance/article/345415/China-producer-inflation-beats-forecasts-as-commodity-costs-rise-CPI-lags"
+    }
+   ],
+   "acces": "ouvert"
+  },
+  {
+   "id": "revue-2026-10-17-04",
+   "titre": "Nigeria : une embuscade contre un convoi escorté fait au moins 13 morts dans l'État de Zamfara",
+   "resume": "Des hommes armés ont attaqué le 10 octobre un convoi de commerçants escorté par l'armée à Bukkuyum, dans le nord-ouest du Nigeria. Selon Reuters, qui cite un témoin et une source militaire, au moins 20 personnes sont mortes, dont quatre soldats, trois policiers et douze civils, et 19 ont été blessées.",
+   "source": "Business Day (Reuters)",
+   "theme": "Afrique · Nigeria · Sécurité",
+   "url": "https://www.businessday.co.za/world/africa/2026-10-13-gunmen-in-northwestern-nigeria-kill-20-people-heading-to-market/",
+   "autres": [
+    {
+     "source": "Benin Web TV (AFP)",
+     "url": "https://beninwebtv.bj/en/nigeria-at-least-13-dead-in-attack-on-escorted-convoy-in-zamfara/"
+    },
+    {
+     "source": "Monitor (Reuters)",
+     "url": "https://www.monitor.co.ug/uganda/news/gunmen-in-northwestern-nigeria-kill-20-people-heading-to-market-5629394"
+    }
+   ],
+   "acces": "ouvert"
+  },
+  {
+   "id": "revue-2026-10-17-05",
+   "titre": "Brésil : la justice électorale impose à Meta un traitement égal de Lula et de Flávio Bolsonaro",
+   "resume": "Un juge de la Cour électorale a ordonné le 15 octobre à Meta de traiter de façon égale les publications des deux candidats, sous peine de 500 000 reais par jour, selon SBT News. La campagne de Lula dénonçait des réductions de portée ; Meta reconnaît des erreurs techniques mais nie tout biais, avant le second tour du 25 octobre.",
+   "source": "SBT News",
+   "theme": "Amériques · Brésil · Élection",
+   "url": "https://sbtnews.sbt.com.br/noticia/eleicoes/tse-determina-que-meta-de-mesmo-tratamento-a-lula-e-flavio",
+   "autres": [
+    {
+     "source": "KSAT (AP)",
+     "url": "https://www.ksat.com/business/2026/10/15/brazils-lula-wins-electoral-court-challenge-against-meta-for-alleged-pro-bolsonaro-algorithm-bias/"
+    },
+    {
+     "source": "Tribuna de Jundiaí",
+     "url": "https://tribunadejundiai.com.br/politica/eleicoes-2026/tse-da-48-horas-para-meta-esclarecer-se-deu-tratamento-igual-as-publicacoes-de-lula-e-flavio-bolsonaro/"
+    }
+   ],
+   "acces": "ouvert"
+  },
+  {
+   "id": "revue-2026-10-17-06",
+   "titre": "Inde : la Cour suprême demande que les manifestants ne soient pas détenus illégalement à Delhi",
+   "resume": "La Cour suprême a demandé le 11 octobre que les rassemblements pacifiques contre le commissaire électoral en chef Gyanesh Kumar ne donnent pas lieu à des détentions illégales, mais la police en a continué à Delhi. Les manifestants contestent la révision des listes électorales, que la Commission dit viser les doublons et les décès ; leurs dirigeants promettent de poursuivre.",
+   "source": "Al Jazeera",
+   "theme": "Asie-Pacifique · Inde · Protestation",
+   "url": "https://www.aljazeera.com/news/2026/10/11/indias-crackdown-on-youth-protesters-what-next",
+   "autres": [
+    {
+     "source": "Dhaka Tribune",
+     "url": "https://www.dhakatribune.com/world/south-asia/421890/delhi-protests-defy-crackdown-as-supreme-court"
+    },
+    {
+     "source": "DT Next",
+     "url": "https://www.dtnext.in/news/national/cjp-vows-to-intensify-stir-200-held-on-day-2-of-protests-sc-says-there-will-be-no-illegal-detention"
+    },
+    {
+     "source": "Malay Mail",
+     "url": "https://www.malaymail.com/news/world/2026/10/12/released-cockroach-party-leaders-vow-more-protests-against-indias-election-chief/238754"
+    }
+   ],
+   "acces": "ouvert"
+  },
+  {
+   "id": "revue-2026-10-17-07",
+   "titre": "Conseil européen : pas d'accord sur le budget 2028-2034, soutien à l'Ukraine réaffirmé",
+   "resume": "Le sommet des 15 et 16 octobre à Bruxelles s'est achevé sans accord sur le budget pluriannuel 2028-2034 ; les dirigeants ont chargé António Costa de poursuivre les négociations, avec un objectif de conclusion avant fin 2026. Ils ont réaffirmé leur soutien à l'Ukraine et le maintien des sanctions, la Commission préparant un 22e paquet contre la Russie.",
+   "source": "Euronews",
+   "theme": "Europe · UE · Conseil européen",
+   "url": "https://www.euronews.com/2026/10/16/budget-ukraine-migration-five-takeaways-from-the-eu-leaders-summit",
+   "autres": [
+    {
+     "source": "Kyiv Independent",
+     "url": "https://kyivindependent.com/zelensky-thanks-eus-real-leaders-for-their-continued-support-as-bloc-confirms-new-sanctions-package-on-the-way/"
+    },
+    {
+     "source": "Il Sole 24 Ore",
+     "url": "https://en.ilsole24ore.com/art/european-council-live-coverage-von-der-leyen-aims-to-finalise-ukraines-eu-accession-by-the-end-of-the-year-AJDHijlB"
+    },
+    {
+     "source": "Conseil européen",
+     "url": "https://www.consilium.europa.eu/en/meetings/european-council/2026/10/15-16/"
+    }
+   ],
+   "acces": "ouvert"
+  },
+  {
+   "id": "revue-2026-10-17-08",
+   "titre": "Liban–Israël : une session militaire sous égide américaine prévue dès le 20 octobre en Floride",
+   "resume": "Des représentants des armées libanaise et israélienne doivent se retrouver à partir du 20 octobre au quartier général du Centcom, en Floride, pour une session militaire parrainée par Washington. Selon des sources libanaises citées par Asharq Al-Awsat, l'ordre du jour porterait sur le cessez-le-feu, l'arrêt des travaux de terrassement, les « zones modèles », les inspections et les prisonniers.",
+   "source": "Ynet",
+   "theme": "Moyen-Orient · Liban · Négociations",
+   "url": "https://www.ynetnews.com/article/mtj17yn9y",
+   "autres": [
+    {
+     "source": "Asharq Al-Awsat",
+     "url": "https://english.aawsat.com/node/5326852"
+    }
+   ],
+   "acces": "ouvert"
+  }
+ ]
+}

@@ -1,0 +1,87 @@
+{
+ "liste": "carnet",
+ "date": "2026-11-25",
+ "numero": 15,
+ "articles": [
+  {
+   "id": "carnet-2026-11-25-01",
+   "titre": "Kneadix : un métier qui combine tissage, tressage et maillage sur une même machine",
+   "resume": "À Cornell, l’équipe de François Guimbretière remplace les lisses par un lit de roues hexagonales de métiers à tresser, ce qui permet à chaque fil de passer de chaîne à trame en cours de pièce. Aucune mesure n’est donnée ; le prototype est difficile à programmer, peu stable et n’accepte pas tous les fils.",
+   "source": "Tech Xplore (Cornell, ACM UIST)",
+   "theme": "Industrie · Métiers à tisser",
+   "url": "https://techxplore.com/news/2026-11-loom-seamlessly-combines-braiding.html",
+   "autres": [],
+   "acces": "ouvert"
+  },
+  {
+   "id": "carnet-2026-11-25-02",
+   "titre": "Soudage laser de pièces en aluminium moulé : une oscillation du faisceau réduit les pores",
+   "resume": "Le Fraunhofer IWS a mis au point le procédé REMOWELD DBO, qui fait osciller le faisceau pour élargir le capillaire de vapeur et dégazer le bain lors du soudage de pièces coulées sous pression. L’institut annonce moins de pores et moins de projections qu’avec un soudage laser classique, mais sans valeur chiffrée ni publication évaluée par des pairs.",
+   "source": "Tech Xplore (Fraunhofer IWS)",
+   "theme": "Industrie · Assemblage de pièces moulées",
+   "url": "https://techxplore.com/news/2026-11-laser-welding-aluminum-pores-spatter.html",
+   "autres": [],
+   "acces": "ouvert"
+  },
+  {
+   "id": "carnet-2026-11-25-03",
+   "titre": "Horloges atomiques sur puce : fixer la pression d’azote de chaque cellule avant la fabrication",
+   "resume": "Un consortium japonais dépose par jet d’encre des quantités variables d’azoture de rubidium sur des plaquettes de verre, puis le décompose après assemblage, ce qui libère rubidium et azote dans des cellules de silicium. La pression d’azote, déduite des résonances CPT, varie linéairement avec la quantité déposée ; aucune performance d’horloge n’est encore chiffrée.",
+   "source": "Tech Xplore (étude IEEE OJ-UFFC)",
+   "theme": "Instruments · Horloges atomiques sur puce",
+   "url": "https://techxplore.com/news/2026-11-mems-atomic-cell-platform-optimization.html",
+   "autres": [],
+   "acces": "ouvert"
+  },
+  {
+   "id": "carnet-2026-11-25-04",
+   "titre": "Énergie osmotique : un modèle explique pourquoi les dispositifs réels produisent bien moins que prévu",
+   "resume": "À l’université Ben-Gourion, Yoav Green et son équipe couplent le modèle de la membrane nanoporeuse à celui des réservoirs d’eau qui l’entourent, ce que les modèles précédents ignoraient. La résistance des réservoirs réduirait la puissance récupérable d’un facteur d’environ dix, d’où l’idée de rapprocher les électrodes de la membrane ; le modèle n’est pas validé expérimentalement.",
+   "source": "Tech Xplore (étude PRX Energy)",
+   "theme": "Énergie · Énergie osmotique",
+   "url": "https://techxplore.com/news/2026-11-blue-energy-falls-short-theoretical.html",
+   "autres": [],
+   "acces": "indetermine"
+  },
+  {
+   "id": "carnet-2026-11-25-05",
+   "titre": "SLAKE : compresser la mémoire d’un modèle de langage sur des textes très longs sans réentraînement",
+   "resume": "L’équipe de Hyun Kim (SeoulTech) approxime l’attention des jetons peu utiles par un développement de Taylor, au lieu de les supprimer, et garde l’attention exacte pour les autres. Sur Llama-3.1-8B, la génération est jusqu’à 10 fois plus rapide et la mémoire de pointe baisse de 30,8 % à 128 000 jetons ; exactitude : quatre points perdus, un seul modèle.",
+   "source": "Tech Xplore (étude Neurocomputing)",
+   "theme": "Numérique · Modèles de langage, mémoire",
+   "url": "https://techxplore.com/news/2026-11-smarter-tokens-context-ai.html",
+   "autres": [],
+   "acces": "indetermine"
+  },
+  {
+   "id": "carnet-2026-11-25-06",
+   "titre": "Moteur RELIANCE de Nammo pour l’atterrisseur lunaire Argonaut : fin d’une campagne d’essais à feu",
+   "resume": "Nammo UK a terminé des essais à feu sur une maquette du moteur de 6 kN de l’atterrisseur Argonaut de l’ESA, à pompes électriques et refroidi par le carburant (MMH et MON). La combustion reste stable de 50 à 100 % de la poussée ; durée et nombre d’essais ne sont pas précisés.",
+   "source": "SatNews",
+   "theme": "Espace · Propulsion lunaire",
+   "url": "https://satnews.com/2026/11/17/nammo-uk-completes-prototype-hot-fire-tests-for-esa-argonaut-lunar-lander-engine/",
+   "autres": [],
+   "acces": "ouvert"
+  },
+  {
+   "id": "carnet-2026-11-25-v1",
+   "titre": "How Atomic Clocks Work - Dr. David Wineland",
+   "resume": "David Wineland, lauréat du prix Nobel de physique 2012, explique dans cette vidéo de l’Institute for Quantum Computing le principe d’une horloge atomique. Le titre et l’auteur sont vérifiés, mais la durée et le niveau de détail ne le sont pas.",
+   "source": "Institute for Quantum Computing",
+   "theme": "Instruments · Horloges atomiques",
+   "url": "https://www.youtube.com/watch?v=Gboufc5iiHY",
+   "autres": [],
+   "acces": "ouvert"
+  },
+  {
+   "id": "carnet-2026-11-25-v2",
+   "titre": "How an Atomic Clock Really Works, Round 2: Zeeman Alignment",
+   "resume": "CuriousMarc remet en état une horloge à jet de césium et montre, sur le matériel, le réglage fondé sur l’effet Zeeman. C’est la suite d’une première vidéo (« Round 1 ») et elle suppose des bases de physique atomique.",
+   "source": "CuriousMarc",
+   "theme": "Instruments · Tube à césium",
+   "url": "https://www.youtube.com/watch?v=xTy1kY_wtsY",
+   "autres": [],
+   "acces": "ouvert"
+  }
+ ]
+}

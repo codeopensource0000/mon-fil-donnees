@@ -1,0 +1,87 @@
+{
+ "liste": "carnet",
+ "date": "2026-12-19",
+ "numero": 23,
+ "articles": [
+  {
+   "id": "carnet-2026-12-19-01",
+   "titre": "Clinker en 20 secondes : chauffage par plasma micro-ondes sur fibres de carbone, à l'échelle du labo",
+   "resume": "Des équipes de l'UC Berkeley et de Stanford chauffent au micro-ondes calcaire, argile ou pâte de ciment recyclée mêlés à des fibres de carbone, qui créent des points de plasma à 2 400 °C. Le clinker se forme en 20 secondes contre une heure en four rotatif, pour 2,5 GJ par tonne contre plus de 3, mais les lots font quelques grammes et le coût reste supérieur.",
+   "source": "Journal du Geek (étude Nature)",
+   "theme": "Cimenteries · Clinker par plasma micro-ondes",
+   "url": "https://www.journaldugeek.com/2026/12/14/des-chercheurs-fabriquent-du-ciment-en-20-secondes-au-micro-ondes-au-lieu-dune-heure-de-four/",
+   "autres": [],
+   "acces": "casse"
+  },
+  {
+   "id": "carnet-2026-12-19-02",
+   "titre": "Capteurs de gaz solaires pour repérer un départ de feu de forêt : le système Silvanet de Dryad",
+   "resume": "Dryad Networks fabrique des capteurs alimentés par supercondensateurs qui mesurent composés organiques volatils, particules et monoxyde de carbone, un algorithme séparant fumée de feu et gaz d'échappement. Un capteur couvre environ 4 hectares et dure jusqu'à dix ans, mais l'article ne donne ni taux de détection ni taux de fausses alarmes, et la suppression par drone reste non résolue.",
+   "source": "IEEE Spectrum",
+   "theme": "Détection d'incendies · Capteurs de gaz",
+   "url": "https://spectrum.ieee.org/wildfire-sensor-xprize-finalist",
+   "autres": [],
+   "acces": "ouvert"
+  },
+  {
+   "id": "carnet-2026-12-19-03",
+   "titre": "PhenoRob-P : un robot de serre qui mesure des plants de maïs et de blé en pot, sans GNSS",
+   "resume": "Une équipe de l'Université agricole de Huazhong équipe un robot à deux roues d'un LiDAR 2D et d'un bras à six axes avec caméra RGB-D, pour scanner des pots dans des allées de moins de 60 cm. Il traite 520 pots par heure en balayage continu et 187 en inspection fine, avec une erreur de position moyenne sous 30 mm, mais testé dans deux serres et deux cultures seulement.",
+   "source": "EurekAlert (étude Plant Phenomics)",
+   "theme": "Agriculture · Phénotypage en serre",
+   "url": "https://www.eurekalert.org/news-releases/1155268",
+   "autres": [],
+   "acces": "ouvert"
+  },
+  {
+   "id": "carnet-2026-12-19-04",
+   "titre": "Un drone guidé par des antennes de papillon pour repérer le côté d'où vient une odeur",
+   "resume": "À l'Université de Tokyo, deux antennes excisées de bombyx mâle, fixées à gauche et à droite d'un drone, détectent la phéromone bombykol ; un microcontrôleur déduit le côté de la source selon le capteur qui réagit en premier. Le bon côté est trouvé en vol stationnaire à 1 m avec ventilation, mais en intérieur, avec un odorant fort et sans taux de réussite publié.",
+   "source": "IEEE Spectrum (étude IEEE Sensors Letters)",
+   "theme": "Drones · Olfaction biohybride",
+   "url": "https://spectrum.ieee.org/moth-antenna-detector-drone",
+   "autres": [],
+   "acces": "ouvert"
+  },
+  {
+   "id": "carnet-2026-12-19-05",
+   "titre": "SMASH : un humanoïde Unitree G1 joue au tennis de table avec ses seules caméras embarquées",
+   "resume": "Des chercheurs de l'Université de Hong Kong et de Kinetix suivent la balle à 60 Hz avec une caméra stéréo, et un apprentissage par renforcement entraîné sur 20 h de capture de mouvement d'un joueur choisit le coup. La latence totale est inférieure à 20 ms, sans salle de capture infrarouge, mais le robot ignore l'effet de la balle et ne tient pas face à de bons joueurs.",
+   "source": "IEEE Spectrum (étude IEEE Trans. on Robotics)",
+   "theme": "Robotique · Perception embarquée",
+   "url": "https://spectrum.ieee.org/ping-pong-humanoid-robot",
+   "autres": [],
+   "acces": "ouvert"
+  },
+  {
+   "id": "carnet-2026-12-19-06",
+   "titre": "Alimentation par la face arrière des puces : gains mesurés par Intel et Samsung, et limites restantes",
+   "resume": "Intel, Samsung et TSMC déplacent les fils d'alimentation sous les transistors pour libérer la face avant aux signaux, en retournant puis amincissant la plaque. Samsung rapporte 8 % de vitesse ou 15 % de puissance en moins malgré 8 % de densité perdue, Intel 6 % ou 15 %, mais le coût est élevé et la face arrière impose moins de 400 °C.",
+   "source": "IEEE Spectrum",
+   "theme": "Puces · Alimentation par la face arrière",
+   "url": "https://spectrum.ieee.org/backside-power-delivery-2678700890",
+   "autres": [],
+   "acces": "ouvert"
+  },
+  {
+   "id": "carnet-2026-12-19-07",
+   "titre": "Intel’s Next Breakthrough: Backside Power Delivery",
+   "resume": "La chaîne Asianometry présente le principe de l'alimentation par la face arrière et le choix d'Intel ; sa description précise que TSMC a déplacé cette technique de N2P vers son nœud A16. La date de mise en ligne n'a pas été vérifiée, donc les chiffres présentés à l'IEDM n'y figurent probablement pas.",
+   "source": "Asianometry",
+   "theme": "Puces · Alimentation par la face arrière",
+   "url": "https://www.youtube.com/watch?v=fc_xzN6UErI",
+   "autres": [],
+   "acces": "ouvert"
+  },
+  {
+   "id": "carnet-2026-12-19-08",
+   "titre": "Concrete's Greatest Weakness is Time",
+   "resume": "Practical Engineering traite du temps de durcissement du béton, d'après la description relevée par la recherche. Elle prolonge l'article du jour sur le clinker côté matériau, mais le détail du contenu et la date n'ont pas été vérifiés.",
+   "source": "Practical Engineering",
+   "theme": "Génie civil · Béton",
+   "url": "https://www.youtube.com/watch?v=f2uad6LT9fo",
+   "autres": [],
+   "acces": "ouvert"
+  }
+ ]
+}

@@ -1,0 +1,147 @@
+{
+ "liste": "revue",
+ "date": "2026-12-01",
+ "numero": 35,
+ "articles": [
+  {
+   "id": "revue-2026-12-01-01",
+   "titre": "Espagne : le PP et Vox obtiennent la majorité absolue aux législatives du 29 novembre",
+   "resume": "Aux législatives du 29 novembre, le Parti populaire remporte 132 sièges, Vox 52 et le PSOE 116 sur 350, selon l'AFP, avec une participation supérieure à 79 %. Pedro Sánchez a reconnu sa défaite et quitté la direction du PSOE ; une entrée de Vox au gouvernement serait une première depuis la transition démocratique.",
+   "source": "France 24 (AFP)",
+   "theme": "Espagne · Élections",
+   "url": "https://www.france24.com/en/europe/20261130-spain-snap-election-right-wing-win-pedro-sanchez",
+   "autres": [
+    {
+     "source": "Euronews",
+     "url": "https://www.euronews.com/2026/11/30/alberto-nunez-feijoo-the-galician-conservative-poised-to-lead-spain-after-election-win"
+    },
+    {
+     "source": "Al Jazeera",
+     "url": "https://www.aljazeera.com/video/newsfeed/2026/11/30/pedro-sanchez-quits-as-spains-socialist-party-leader"
+    }
+   ],
+   "acces": "ouvert"
+  },
+  {
+   "id": "revue-2026-12-01-02",
+   "titre": "Corée du Nord : Kim Jong Un arrive à Pékin pour une visite d'État auprès de Xi Jinping",
+   "resume": "Kim Jong Un est arrivé à Pékin le 1er décembre, selon Xinhua, pour une visite d'État à l'invitation de Xi Jinping ; les services de renseignement sud-coréens attendent son retour jeudi. Les discussions entre Pyongyang et Washington sont suspendues depuis 2019, et Kim n'a pas participé au sommet de Shenzhen en novembre.",
+   "source": "Al Jazeera",
+   "theme": "Corée du Nord · Diplomatie",
+   "url": "https://www.aljazeera.com/news/2026/12/1/north-korean-leader-kim-travels-to-china-for-first-state-visit",
+   "autres": [
+    {
+     "source": "France 24 (AFP)",
+     "url": "https://www.france24.com/en/asia-pacific/20261201-north-korea-s-kim-jong-un-arrives-in-china-for-first-state-visit-with-xi-jinping"
+    }
+   ],
+   "acces": "ouvert"
+  },
+  {
+   "id": "revue-2026-12-01-03",
+   "titre": "Gaza : Israël approuve l'entrée d'un contingent pilote de la force internationale de stabilisation",
+   "resume": "Le ministère israélien des affaires étrangères a annoncé le 29 novembre l'entrée d'un contingent pilote, dont la seule mission serait de désarmer le Hamas ; Al Jazeera évoque environ 200 soldats à Rafah. Le Hamas répond qu'Israël doit d'abord respecter le cessez-le-feu de 2025, et aucune date de déploiement n'est fixée.",
+   "source": "Al Jazeera",
+   "theme": "Gaza · Cessez-le-feu",
+   "url": "https://www.aljazeera.com/news/2026/11/30/israel-approves-pilot-entry-of-foreign-force-in-gaza-for-disarming-hamas",
+   "autres": [
+    {
+     "source": "France 24",
+     "url": "https://www.france24.com/en/middle-east/20261130-board-of-peace-officials-brief-trump-as-israel-approves-international-stabilisation-force-in-gaza"
+    },
+    {
+     "source": "The National",
+     "url": "https://www.thenationalnews.com/news/2026/11/30/gaza-isf-morocco-albania-kosovo/"
+    }
+   ],
+   "acces": "ouvert"
+  },
+  {
+   "id": "revue-2026-12-01-04",
+   "titre": "RDC : l'épidémie d'Ebola dépasse 6 000 morts, la plus meurtrière de l'histoire du pays",
+   "resume": "Selon des chiffres officiels congolais examinés par l'AFP, l'épidémie à virus Bundibugyo a fait 6 025 morts pour 12 254 cas enregistrés, surtout en Ituri et au Nord-Kivu. Aucun vaccin homologué n'existe ; deux vaccins expérimentaux doivent entrer en essai en RDC, et le bilan réel pourrait être plus élevé selon l'AFP.",
+   "source": "France 24 (AFP)",
+   "theme": "Afrique · RDC · Santé",
+   "url": "https://www.france24.com/en/africa/20261130-ebola-death-toll-tops-6-000-dr-congo-worst-outbreak",
+   "autres": [
+    {
+     "source": "Al Jazeera",
+     "url": "https://www.aljazeera.com/news/2026/11/29/ebola-deaths-surpass-6000-in-dr-congos-worst-outbreak"
+    },
+    {
+     "source": "Africanews",
+     "url": "https://www.africanews.com/2026/11/30/ebola-deaths-in-dr-congo-top-6000-health-authorities/"
+    }
+   ],
+   "acces": "ouvert"
+  },
+  {
+   "id": "revue-2026-12-01-05",
+   "titre": "Bolivie : l'armée déployée alors qu'une grève des transports contre le prix du diesel débute",
+   "resume": "Les syndicats de transporteurs ont lancé le 30 novembre une grève illimitée contre le nouveau prix du diesel ; le gouvernement de Rodrigo Paz a déployé l'armée avec la police pour protéger les infrastructures. Selon Infobae, 21 transporteurs ont été arrêtés et neuf points de blocage recensés.",
+   "source": "Al Jazeera",
+   "theme": "Amériques · Bolivie · Social",
+   "url": "https://www.aljazeera.com/news/2026/11/30/bolivia-deploys-army-nationwide-amid-strike-over-diesel-price-hike",
+   "autres": [
+    {
+     "source": "Infobae",
+     "url": "https://www.infobae.com/america/america-latina/2026/12/01/huelga-nacional-y-bloqueos-en-bolivia-el-gobierno-desplego-al-ejercito-para-proteger-servicios-esenciales/"
+    }
+   ],
+   "acces": "ouvert"
+  },
+  {
+   "id": "revue-2026-12-01-06",
+   "titre": "Philippines : l'ex-président Duterte plaide non coupable à l'ouverture de son procès devant la CPI",
+   "resume": "Rodrigo Duterte, 81 ans, a plaidé non coupable le 30 novembre à La Haye des trois chefs d'accusation de crimes contre l'humanité liés à sa campagne antidrogue. Le parquet prévoit jusqu'à 100 témoins et cite 84 meurtres comme cas illustratifs ; la défense invoque l'état de santé de l'accusé.",
+   "source": "France 24",
+   "theme": "Asie-Pacifique · Philippines · Justice",
+   "url": "https://www.france24.com/en/asia-pacific/20261130-ex-philippines-leader-duterte-faces-blockbuster-icc-trial-for-crimes-against-humanity",
+   "autres": [
+    {
+     "source": "Al Jazeera",
+     "url": "https://www.aljazeera.com/news/2026/11/30/ex-philippine-leader-duterte-pleads-not-guilty-at-icc-trial"
+    }
+   ],
+   "acces": "ouvert"
+  },
+  {
+   "id": "revue-2026-12-01-07",
+   "titre": "Estonie : fermeture des postes-frontières routiers avec la Russie pour au moins six mois",
+   "resume": "L'Estonie a fermé le 30 novembre à 19 h ses points de passage routiers et piétons avec la Russie, dont Narva, après une tentative d'incendie contre une usine de drones qu'elle attribue à Moscou. Selon l'ERR cité par l'AFP, les passages sont tombés d'environ 4 millions par an avant 2022 à 760 000 en 2026.",
+   "source": "France 24 (AFP)",
+   "theme": "Europe · Estonie · Sécurité",
+   "url": "https://www.france24.com/en/europe/20261130-estonia-border-russia-alleged-sabotage-plot",
+   "autres": [
+    {
+     "source": "Al Jazeera",
+     "url": "https://www.aljazeera.com/news/2026/11/30/estonia-prepares-to-close-russian-border-crossings-deepening-rift"
+    },
+    {
+     "source": "ERR",
+     "url": "https://news.err.ee/1610210860/photos-few-travelers-as-estonia-closes-land-border-with-russia"
+    }
+   ],
+   "acces": "ouvert"
+  },
+  {
+   "id": "revue-2026-12-01-08",
+   "titre": "Yémen : plus de 370 000 déplacés selon le PAM, drone houthi sur une installation gazière saoudienne",
+   "resume": "Le Programme alimentaire mondial compte plus de 370 000 déplacés, et l'OMS 2 260 morts au 16 novembre. Selon la coalition dirigée par l'Arabie saoudite, un drone houthi a touché le 30 novembre une installation gazière à Khamis Mushait, sans blessé ; les Houthis disent répondre à des frappes saoudiennes sur des sites civils.",
+   "source": "Al Jazeera",
+   "theme": "Moyen-Orient · Yémen · Conflit",
+   "url": "https://www.aljazeera.com/news/2026/12/1/houthis-attack-saudi-gas-station-as-fighting-in-yemen-displaces-370000",
+   "autres": [
+    {
+     "source": "Arab News",
+     "url": "https://www.arabnews.com/saudi-arabia/houthi-drone-attack-sparks-fire-at-saudi-gas-plant-3014662"
+    },
+    {
+     "source": "The National",
+     "url": "https://www.thenationalnews.com/news/mena/2026/11/30/live-iran-war-saudi-riyadh-houthi-missile/"
+    }
+   ],
+   "acces": "ouvert"
+  }
+ ]
+}

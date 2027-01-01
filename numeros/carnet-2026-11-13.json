@@ -1,0 +1,77 @@
+{
+ "liste": "carnet",
+ "date": "2026-11-13",
+ "numero": 11,
+ "articles": [
+  {
+   "id": "carnet-2026-11-13-01",
+   "titre": "Aluminium : un procédé par chlorure d'aluminium sans CO₂ direct, testé en pilote en Norvège",
+   "resume": "Hydro, avec SINTEF et NTNU, transforme l'alumine en chlorure d'aluminium anhydre puis l'électrolyse en aluminium et chlore, les gaz circulant en boucle fermée. La production conventionnelle émet environ 1,5 kg de CO₂ par kg d'aluminium ; le pilote tourne depuis janvier 2026 et sa viabilité industrielle reste à démontrer.",
+   "source": "Tech Xplore",
+   "theme": "Industrie · Aluminium sans CO₂",
+   "url": "https://techxplore.com/news/2026-10-emission-free-aluminum-production.html",
+   "autres": [],
+   "acces": "indetermine"
+  },
+  {
+   "id": "carnet-2026-11-13-02",
+   "titre": "Électrolyse de l'eau : un modèle chiffre la perte d'énergie due aux bulles sur l'électrode",
+   "resume": "Une équipe de Cornell et de la City University of Hong Kong a simulé en 3D une bulle sur une électrode d'électrolyseur alcalin, des réactions à l'échelle nanométrique jusqu'au centimètre. Au-delà d'un rayon critique, la tension supplémentaire dépasse parfois 50 % de la valeur sans bulle ; simulation d'une seule bulle, sans validation expérimentale.",
+   "source": "Tech Xplore, étude EES Catalysis",
+   "theme": "Énergie · Électrolyse de l'eau",
+   "url": "https://techxplore.com/news/2026-11-green-hydrogen-production-problem-reveals.html",
+   "autres": [],
+   "acces": "indetermine"
+  },
+  {
+   "id": "carnet-2026-11-13-03",
+   "titre": "Miroirs de 4 m : caméras et interféromètre pour mesurer le décentrement pendant le polissage",
+   "resume": "Des chercheurs de l'Institut d'optique de Changchun combinent quatre caméras et un interféromètre pour séparer le décalage réel entre deux surfaces d'un miroir du désalignement du faisceau d'essai. L'incertitude est de 31 micromètres sur un miroir de classe 4 m ; seul le décentrement dans un plan est mesuré, sans comparaison chiffrée.",
+   "source": "Phys.org, étude Measurement",
+   "theme": "Optique · Contrôle de grands miroirs",
+   "url": "https://phys.org/news/2026-11-vision-interferometry-calibration-large-monolithic.html",
+   "autres": [],
+   "acces": "ouvert"
+  },
+  {
+   "id": "carnet-2026-11-13-04",
+   "titre": "bacLIFE : un modèle d'apprentissage repère les gènes de pathogénicité de bactéries de plantes",
+   "resume": "À Leiden, un doctorant a entraîné un modèle sur plus de 16 000 génomes bactériens, dont 40 % au mode de vie connu, pour isoler les gènes propres aux souches pathogènes. Six gènes candidats désactivés en laboratoire ont réduit l'infection, sans chiffres publiés ni indicateur de précision.",
+   "source": "Phys.org",
+   "theme": "Biologie · Génomique bactérienne",
+   "url": "https://phys.org/news/2026-11-ai-tool-exposes-pathogens-genes.html",
+   "autres": [],
+   "acces": "ouvert"
+  },
+  {
+   "id": "carnet-2026-11-13-05",
+   "titre": "Dépollution : un catalyseur à atomes de fer isolés dégrade un polluant chloré en 20 min",
+   "resume": "Des atomes de fer liés chacun à quatre azotes, dans une coque de carbone sur silice poreuse, activent une réaction de type Fenton qui détruit le 2,4-dichlorophénol. Le polluant disparaît presque entièrement en 20 minutes, avec 62 % de minéralisation ; un seul polluant testé, hors eaux usées réelles.",
+   "source": "Phys.org, étude Journal of Catalysis",
+   "theme": "Environnement · Catalyseur à atomes isolés",
+   "url": "https://phys.org/news/2026-11-strategy-boosts-iron-based-atom.html",
+   "autres": [],
+   "acces": "ouvert"
+  },
+  {
+   "id": "carnet-2026-11-13-06",
+   "titre": "Urenco USA produit son premier cylindre commercial d'uranium enrichi entre 5 et 10 %",
+   "resume": "Urenco a enrichi un premier cylindre commercial à 5-10 % d'uranium 235, contre 3-5 % pour le combustible courant, dans son usine du Nouveau-Mexique autorisée par la NRC. Dans les réacteurs à eau actuels, ce combustible permet des cycles plus longs et moins d'arrêts de recharge ; l'article ne donne pas de taux de combustion.",
+   "source": "World Nuclear News",
+   "theme": "Énergie · Combustible nucléaire LEU+",
+   "url": "https://world-nuclear-news.org/articles/urenco-usa-marks-first-commercial-leu-production",
+   "autres": [],
+   "acces": "ouvert"
+  },
+  {
+   "id": "carnet-2026-11-13-v1",
+   "titre": "Cette usine alimente 900 000 personnes en eau potable !",
+   "resume": "Monsieur Bidouille visite l'usine de Méry-sur-Oise, qui prélève l'eau de l'Oise pour alimenter environ 900 000 habitants au nord de Paris. On y suit les étapes de traitement ; le chiffre de population est arrondi (une brochure du SEDIF donne 840 000) et la vidéo date de 2023.",
+   "source": "Monsieur Bidouille",
+   "theme": "Eau · Usine de potabilisation",
+   "url": "https://www.youtube.com/watch?v=1La64M5RA3k",
+   "autres": [],
+   "acces": "ouvert"
+  }
+ ]
+}

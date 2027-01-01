@@ -1,0 +1,87 @@
+{
+ "liste": "carnet",
+ "date": "2026-12-13",
+ "numero": 21,
+ "articles": [
+  {
+   "id": "carnet-2026-12-13-01",
+   "titre": "Un textile antibactérien qui refroidit la peau sans électricité, produit par électrofilage",
+   "resume": "Une équipe de la KAUST a produit par électrofilage rouleau à rouleau une fibre de chitosane et de polyoxyméthylène qui réfléchit le soleil et laisse passer la chaleur du corps. Sur peau simulée elle reste jusqu'à 12,3 °C plus fraîche que le coton ; le test sur personne porte sur un seul volontaire et le confort reste à optimiser.",
+   "source": "Tech Xplore, étude Microsystems & Nanoengineering",
+   "theme": "Textile · Refroidissement passif",
+   "url": "https://techxplore.com/news/2026-12-fabric-skin-considerably-cooler-cotton.html",
+   "autres": [],
+   "acces": "ouvert"
+  },
+  {
+   "id": "carnet-2026-12-13-02",
+   "titre": "Sept robots marins testés pour suivre la vie sous-marine près de futurs parcs éoliens",
+   "resume": "L'institut MBARI a déployé six véhicules sous-marins autonomes et un planeur de surface dans la baie de Monterey, avec caméras, hydrophone et prélèvements d'ADN environnemental, rechargés en mer. La campagne cumule environ 2 000 heures et plus de 100 échantillons d'ADN, mais les données sont encore en cours d'analyse.",
+   "source": "Ocean News",
+   "theme": "Océan · Surveillance par robots autonomes",
+   "url": "https://oceannews.com/news/energy/mbari-deploys-lrauv-fleet-to-monitor-offshore-wind-energy-areas/",
+   "autres": [],
+   "acces": "ouvert"
+  },
+  {
+   "id": "carnet-2026-12-13-03",
+   "titre": "Une structure imprimée en 3D et enduite de gel de silice de balles de riz pour assécher l'air",
+   "resume": "Le groupe RATE de l'université de Cordoue a enduit une structure en PLA imprimée en 3D de gel de silice fabriqué à partir de balles de riz, régénérée par de l'air chaud à 45 °C. Un prototype en roue a extrait 3 à 10 kg/h de vapeur d'eau en laboratoire, sans conditions d'essai précisées ni comparaison chiffrée.",
+   "source": "Tech Xplore, étude Applied Thermal Engineering",
+   "theme": "Climatisation · Déshumidification",
+   "url": "https://techxplore.com/news/2026-12-3d-prototype-air-humidity.html",
+   "autres": [],
+   "acces": "ouvert"
+  },
+  {
+   "id": "carnet-2026-12-13-04",
+   "titre": "Des masques de photolithographie à niveaux de gris imprimés en 3D puis carbonisés",
+   "resume": "Sandia National Laboratories imprime un relief dans une résine translucide puis la cuit à haute température : environ 99,9 % de la matière part et le carbone restant sert de masque. Le délai passe de plusieurs mois à moins d'une journée selon le laboratoire, mais aucune résolution n'est publiée et il s'agit de prototypes.",
+   "source": "Tech Xplore (communiqué Sandia)",
+   "theme": "Semi-conducteurs · Photolithographie",
+   "url": "https://techxplore.com/news/2026-12-method-grayscale-lithography-masks-months.html",
+   "autres": [],
+   "acces": "ouvert"
+  },
+  {
+   "id": "carnet-2026-12-13-05",
+   "titre": "Un transformateur de 230 kV testé entièrement assemblé sur la table vibrante de l'UC San Diego",
+   "resume": "L'Idaho National Laboratory et l'UC San Diego ont secoué un transformateur de 230 kV, haut de 9 m et de plus de 227 tonnes, avec des séismes croissants dont un rejeu de Northridge 1994, pour étudier la rupture des traversées isolantes. Aucun résultat mesuré n'est encore publié ; l'effet du découpleur et de l'isolation à la base reste à démontrer.",
+   "source": "Tech Xplore",
+   "theme": "Énergie · Essais sismiques de transformateurs",
+   "url": "https://techxplore.com/news/2026-12-critical-component-power-grid-uc.html",
+   "autres": [],
+   "acces": "ouvert"
+  },
+  {
+   "id": "carnet-2026-12-13-06",
+   "titre": "Liaison laser de 15 minutes entre satellites de deux opérateurs, avec terminaux différents",
+   "resume": "Kepler et SES ont établi une liaison optique bidirectionnelle entre un satellite relais de Kepler et la mission meoSphere Pathfinder 1, portée par un satellite de K2 Space, avec des terminaux conformes au standard de la Space Development Agency. La liaison a duré 15 minutes ; ni débit, ni distance, ni fournisseurs ne sont donnés.",
+   "source": "ExecutiveBiz",
+   "theme": "Espace · Liaisons optiques entre satellites",
+   "url": "https://www.executivebiz.com/articles/kepler-ses-multi-orbit-multi-vendor-optical-link-demo",
+   "autres": [],
+   "acces": "indetermine"
+  },
+  {
+   "id": "carnet-2026-12-13-v1",
+   "titre": "How Earthquake Bearings Work",
+   "resume": "Practical Engineering explique l'isolation à la base, qui sépare la structure d'un bâtiment du sol grâce à des appuis parasismiques. On en retire le principe et la nécessité d'un vide périphérique pour les grands déplacements ; c'est un format de vulgarisation d'environ 18 minutes.",
+   "source": "Practical Engineering",
+   "theme": "Génie civil · Isolation sismique",
+   "url": "https://www.youtube.com/watch?v=qt2j2gn0yWc",
+   "autres": [],
+   "acces": "ouvert"
+  },
+  {
+   "id": "carnet-2026-12-13-v2",
+   "titre": "The Insane Engineering of MRI Machines",
+   "resume": "Real Engineering présente le fonctionnement d'un IRM : aimants supraconducteurs refroidis à l'hélium liquide, spin des noyaux d'hydrogène, bobines d'émission et de lecture. On y trouve des ordres de grandeur (1,5 à 3 tesla), mais la vidéo date de plus de trois ans.",
+   "source": "Real Engineering",
+   "theme": "Santé · Imagerie par résonance magnétique",
+   "url": "https://www.youtube.com/watch?v=NlYXqRG7lus",
+   "autres": [],
+   "acces": "ouvert"
+  }
+ ]
+}

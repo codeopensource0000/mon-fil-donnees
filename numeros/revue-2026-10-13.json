@@ -1,0 +1,76 @@
+{
+ "liste": "revue",
+ "date": "2026-10-13",
+ "numero": 14,
+ "articles": [
+  {
+   "id": "revue-2026-10-13-01",
+   "titre": "Soudan : au moins 72 morts dans des frappes sur une mine d'or près de l'Égypte, selon une ONG",
+   "resume": "Des frappes aériennes ont touché le 10 octobre des sites d'orpaillage de Jabal al-Uqaydat, près de la frontière égyptienne, et tué au moins 72 personnes selon l'ONG Emergency Lawyers, qui met en cause l'Égypte. L'AFP n'a pas pu confirmer ce bilan et l'Égypte n'a pas commenté officiellement ; une frappe en juin avait fait 23 morts.",
+   "source": "Khaleej Times",
+   "theme": "Soudan · Frappes aériennes",
+   "url": "https://www.khaleejtimes.com/world/africa/airstrike-gold-mine-sudan-egypt-border-death-toll",
+   "autres": [
+    {
+     "source": "La Télé (AFP)",
+     "url": "https://latele.ch/articles/soudan-72-morts-dans-des-frappes-contre-une-mine-d-or"
+    },
+    {
+     "source": "Sudan Tribune",
+     "url": "https://sudantribune.com/article/319822"
+    },
+    {
+     "source": "The New Arab",
+     "url": "https://www.newarab.com/news/egypt-attacks-sudanese-gold-miners-fears-grow-al-obeid"
+    }
+   ],
+   "acces": "ouvert"
+  },
+  {
+   "id": "revue-2026-10-13-02",
+   "titre": "FMI et Banque mondiale : les assemblées s'ouvrent à Bangkok, autour de la guerre et de la dette",
+   "resume": "Les assemblées annuelles du FMI et de la Banque mondiale se tiennent à Bangkok du 12 au 18 octobre, autour de la guerre au Moyen-Orient et de la dette. Kristalina Georgieva (FMI) a averti que « l'hiver arrive » ; le Fonds laisse attendre peu de changement à sa prévision de croissance mondiale de 3 % pour 2026.",
+   "source": "Al-Monitor (Reuters)",
+   "theme": "Économie mondiale · FMI",
+   "url": "https://al-monitor.com/originals/2026/10/middle-east-war-high-debt-levels-dominate-imf-world-bank-meetings-bangkok",
+   "autres": [
+    {
+     "source": "New Straits Times",
+     "url": "https://www.nst.com.my/amp/business/economy/2026/10/1552970/middle-east-war-high-debt-levels-dominate-imf-world-bank-meetings"
+    },
+    {
+     "source": "The Nation Thailand",
+     "url": "https://www.nationthailand.com/business/economy/40072127"
+    },
+    {
+     "source": "Daily Sabah",
+     "url": "https://www.dailysabah.com/business/economy/war-fallout-debt-woes-to-dominate-imf-world-bank-talks-in-bangkok/amp"
+    }
+   ],
+   "acces": "ouvert"
+  },
+  {
+   "id": "revue-2026-10-13-03",
+   "titre": "UE–Chine : accord annoncé à Pékin sur les hybrides et les terres rares, sans détails publiés",
+   "resume": "Après deux jours de pourparlers à Pékin, l'UE et la Chine ont annoncé le 9 octobre une « compréhension » sur le commerce de véhicules hybrides et la poursuite des licences d'exportation de terres rares vers l'Europe. Le contenu n'est pas publié ; un nouveau cycle de consultations est prévu en mars 2027.",
+   "source": "Qatar Tribune",
+   "theme": "UE · Commerce",
+   "url": "https://www.qatar-tribune.com/article/258434/business/beijing-says-china-eu-can-avert-trade-escalation-after-talks",
+   "autres": [
+    {
+     "source": "Qatar Tribune",
+     "url": "https://www.qatar-tribune.com/article/258434/business/beijing-says-china-eu-can-avert-trade-escalation-after-talks"
+    },
+    {
+     "source": "ItaliaOggi",
+     "url": "https://www.italiaoggi.it/economia-e-politica/politica-estera/ue-cina-intesa-per-il-riequilibrio-commerciale-sefcovic-dimezzate-le-esportazioni-di-ibride-cinesi-yi8l1k89"
+    },
+    {
+     "source": "Boursedirect (AFP)",
+     "url": "https://www.boursedirect.fr/fr/actualites/categorie/economie/la-chine-accepte-de-contenir-ses-exportations-de-vehicules-hybrides-vers-l-ue-annonce-un-commissaire-europeen-afp-d8be8b7bbeaa96139fa3266aab659e4f52f32d50"
+    }
+   ],
+   "acces": "ouvert"
+  }
+ ]
+}

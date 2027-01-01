@@ -1,0 +1,77 @@
+{
+ "liste": "carnet",
+ "date": "2026-11-16",
+ "numero": 12,
+ "articles": [
+  {
+   "id": "carnet-2026-11-16-01",
+   "titre": "Navires électriques : un pack de batteries immergé dans un liquide, surtout mesuré en laboratoire",
+   "resume": "Xing Mobility (Taïwan) propose un pack « cell-to-pack » dont les cellules baignent dans un liquide caloporteur, dans un boîtier composite. L'entreprise annonce environ 200 Wh/kg contre 168 Wh/kg pour un système Corvus Energy, mais ces valeurs viennent du laboratoire, sans certification DNV ni résultats d'essais publiés.",
+   "source": "IEEE Spectrum",
+   "theme": "Mobilité · Batteries de navires",
+   "url": "https://spectrum.ieee.org/electric-ship-batteries",
+   "autres": [],
+   "acces": "ouvert"
+  },
+  {
+   "id": "carnet-2026-11-16-02",
+   "titre": "Les aimants en Nb₃Sn du LHC haute luminosité : bobiner avant de former le supraconducteur",
+   "resume": "Le CERN fabrique des quadrupôles en Nb₃Sn, matériau fragile qu'on bobine avant un traitement thermique d'environ 650 °C. Un prototype de 7,2 m a atteint 11,3 T, pour un objectif proche de 12 T, mais 25 bobines sur 250 ont été rejetées, parfois pour une seule particule métallique.",
+   "source": "IEEE Spectrum",
+   "theme": "Industrie · Aimants supraconducteurs",
+   "url": "https://spectrum.ieee.org/large-hadron-collider-superconducting-magnets",
+   "autres": [],
+   "acces": "ouvert"
+  },
+  {
+   "id": "carnet-2026-11-16-03",
+   "titre": "Portefeuilles d'identité numérique européens : un risque de traçabilité malgré la divulgation sélective",
+   "resume": "Des cryptographes expliquent que la signature conservée par le vérificateur permet à deux services de reconnaître une même personne, contrairement à ce que demande le règlement eIDAS. Les preuves à divulgation nulle de connaissance, rendues praticables sur mobile par des travaux de Google en 2024, corrigeraient cela, mais la Commission ne les impose pas.",
+   "source": "IEEE Spectrum",
+   "theme": "Numérique · Cryptographie et identité",
+   "url": "https://spectrum.ieee.org/europe-digital-id-security-cryptography",
+   "autres": [],
+   "acces": "ouvert"
+  },
+  {
+   "id": "carnet-2026-11-16-04",
+   "titre": "Bâtiments en bois lamellé-croisé : des essais au feu pour guider la propagation de l'incendie",
+   "resume": "L'University of Queensland et les pompiers du Queensland brûlent des compartiments de 12 m en bois lamellé-croisé en faisant varier la ventilation, les obstacles et la hauteur de plafond, avec capteurs et caméras. Aucun résultat chiffré n'est encore publié et il n'y a pas de revue à comité de lecture, l'analyse étant en cours.",
+   "source": "Tech Xplore (communiqué University of Queensland)",
+   "theme": "Construction · Bois et sécurité incendie",
+   "url": "https://techxplore.com/news/2026-11-safety-timber.html",
+   "autres": [],
+   "acces": "indetermine"
+  },
+  {
+   "id": "carnet-2026-11-16-05",
+   "titre": "Un œil bionique hémisphérique : 367 500 pixels et détection de mouvement dans le capteur",
+   "resume": "L'équipe de la HKUST fabrique par laser 3D une rétine artificielle courbe couleur, avec détection d'événements intégrée au capteur. Elle compte 367 500 pixels contre 100 en 2020 et réduit la bande passante de plus de 99,95 % avec 98,6 % de reconnaissance, mais reste un prototype sous le million de pixels, sans mesure de consommation.",
+   "source": "Tech Xplore (étude Nature Materials)",
+   "theme": "Vivant · Vision artificielle",
+   "url": "https://techxplore.com/news/2026-11-high-resolution-bionic-eye-combines.html",
+   "autres": [],
+   "acces": "indetermine"
+  },
+  {
+   "id": "carnet-2026-11-16-06",
+   "titre": "Un câble à fibre optique dans l'Arctique : glace, cartographie et réparation en question",
+   "resume": "La Commission européenne étudie un câble transarctique, d'abord entre le Groenland et l'Europe, qui exigerait trois navires dont deux brise-glaces ; seuls 28 % de l'océan Arctique sont cartographiés avec des données suffisantes. Le tracé n'est pas arrêté, la réparation n'est possible que quelques mois par an et le financement n'est pas acquis.",
+   "source": "IEEE Spectrum",
+   "theme": "Numérique · Câbles sous-marins",
+   "url": "https://spectrum.ieee.org/undersea-cables-arctic-european-commission",
+   "autres": [],
+   "acces": "ouvert"
+  },
+  {
+   "id": "carnet-2026-11-16-v1",
+   "titre": "Putting CLT through the fire",
+   "resume": "Vidéo de l'Oregon State University consacrée aux essais au feu sur le bois lamellé-croisé (CLT). Elle prolonge l'article du jour sur les essais de Brisbane ; la date, la durée et le niveau n'ont pas pu être vérifiés.",
+   "source": "Oregon State University - College of Forestry",
+   "theme": "Construction · Essais au feu du bois",
+   "url": "https://www.youtube.com/watch?v=0TXEEBb4pLM",
+   "autres": [],
+   "acces": "ouvert"
+  }
+ ]
+}

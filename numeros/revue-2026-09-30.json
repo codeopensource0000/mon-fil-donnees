@@ -1,0 +1,171 @@
+{
+ "liste": "revue",
+ "date": "2026-09-30",
+ "numero": 1,
+ "articles": [
+  {
+   "id": "revue-2026-09-30-01",
+   "titre": "Les dernières troupes américaines quittent l'Irak, fin de douze ans de mission antijihadiste",
+   "resume": "L'armée américaine a annoncé mercredi 30 septembre avoir achevé son retrait d'Irak après le départ de ses dernières troupes de la région d'Erbil, mettant fin à la mission de la coalition lancée en 2014 contre le groupe État islamique. Le Premier ministre irakien, Ali al-Zaïdi, évoque une « nouvelle ère » ; le désarmement des groupes pro-iraniens n'a pas abouti et les Kurdes d'Erbil s'interrogent sur leur protection.",
+   "source": "France 24",
+   "theme": "Irak · Défense",
+   "url": "https://www.france24.com/fr/moyen-orient/20260930-irak-coalition-antijihadiste-ei-etats-unis-acheve-son-retrait-desarmement-factions-pro-iraniennes",
+   "autres": [
+    {
+     "source": "CNN",
+     "url": "https://www.cnn.com/2026/09/30/middleeast/us-military-withdrawal-iraq-intl"
+    },
+    {
+     "source": "ABC News Australia",
+     "url": "https://abc.net.au/news/2026-09-30/us-military-completes-iraq-withdrawal/107214128"
+    },
+    {
+     "source": "RTS",
+     "url": "https://www.rts.ch/info/monde/2026/article/irak-la-coalition-antidjihadiste-americaine-quitte-le-pays-29371646.html"
+    }
+   ],
+   "acces": "ouvert"
+  },
+  {
+   "id": "revue-2026-09-30-02",
+   "titre": "Ebola en RDC : plus de 8 000 cas confirmés, l'épidémie à virus Bundibugyo la plus importante du pays",
+   "resume": "Selon les chiffres du gouvernement congolais au 28 septembre, l'épidémie déclarée le 15 mai compte 8 067 cas confirmés et 3 901 décès dans sept provinces. Il n'existe pas de vaccin ni de traitement spécifique contre le virus Bundibugyo ; l'épidémie est la deuxième par son ampleur après celle de 2014-2016 en Afrique de l'Ouest.",
+   "source": "ONU Info",
+   "theme": "RDC · Santé publique",
+   "url": "https://news.un.org/fr/story/2026/09/1159526",
+   "autres": [
+    {
+     "source": "NBC News",
+     "url": "https://www.nbcnews.com/world/africa/ebola-congo-outbreak-record-cases-health-worker-shortages-worsens-rcna600244"
+    },
+    {
+     "source": "Oman Observer",
+     "url": "https://www.omanobserver.om/article/1196953/world/africa/more-than-8000-confirmed-cases-in-congos-ebola-outbreak"
+    },
+    {
+     "source": "OMS",
+     "url": "https://www.who.int/emergencies/disease-outbreak-news/item/2026-DON608"
+    }
+   ],
+   "acces": "ouvert"
+  },
+  {
+   "id": "revue-2026-09-30-03",
+   "titre": "Frappe russe massive sur l'énergie ukrainienne ; deux aéroports polonais suspendent brièvement leur trafic",
+   "resume": "Selon le président ukrainien Volodymyr Zelensky, la Russie a lancé dans la nuit du 29 au 30 septembre près de 500 drones et 40 missiles sur des sites énergétiques et civils, dont Kyiv. Les aéroports polonais de Rzeszów et de Lublin ont suspendu leurs vols le temps de l'intervention de l'aviation militaire, puis rouvert, sans violation de l'espace aérien rapportée.",
+   "source": "Asharq Al-Awsat",
+   "theme": "Ukraine · Conflit",
+   "url": "https://english.aawsat.com/world/5238128-two-airports-poland-closed-due-russian-strikes-ukraine",
+   "autres": [
+    {
+     "source": "Jerusalem Post",
+     "url": "https://www.jpost.com/international/article-881496"
+    },
+    {
+     "source": "Liga.net",
+     "url": "https://news.liga.net/en/world/news/polish-airports-in-lublin-and-rzeszow-closed-amid-russias-massive-attack-on-ukraine"
+    },
+    {
+     "source": "TRT World",
+     "url": "https://www.trtworld.com/article/378a59df29f9"
+    }
+   ],
+   "acces": "ouvert"
+  },
+  {
+   "id": "revue-2026-09-30-04",
+   "titre": "Maroc : le roi nomme Fatima Ezzahra El Mansouri cheffe du gouvernement, une première pour une femme",
+   "resume": "Le roi Mohammed VI a nommé mardi 29 septembre Fatima Ezzahra El Mansouri, coordinatrice du Parti authenticité et modernité (PAM) et maire de Marrakech, à la tête du gouvernement. Le PAM a obtenu 97 des 395 sièges aux législatives du 23 septembre, avec une participation de 38 % selon les médias, la plus basse en près de vingt ans ; elle doit former une coalition.",
+   "source": "France 24",
+   "theme": "Maroc · Politique",
+   "url": "https://www.france24.com/fr/afrique/20260929-maroc-fatima-ezzahra-el-mansouri-devient-premi%C3%A8re-femme-premi%C3%A8re-ministre",
+   "autres": [
+    {
+     "source": "Al Jazeera",
+     "url": "https://www.aljazeera.com/news/2026/9/29/truly-historic-moroccos-king-appoints-first-woman-prime-minister"
+    },
+    {
+     "source": "La Dernière Heure",
+     "url": "https://www.dhnet.be/actu/monde/2026/09/29/premiere-historique-au-maroc-fatima-ezzahra-el-mansouri-nommee-cheffe-du-gouvernement-4TADCNBZWBAVBC6T4327PSBWLA/"
+    }
+   ],
+   "acces": "ouvert"
+  },
+  {
+   "id": "revue-2026-09-30-05",
+   "titre": "Brésil : premier tour de l'élection présidentielle le 4 octobre, Lula face à Flávio Bolsonaro",
+   "resume": "Les Brésiliens votent le 4 octobre pour le premier tour de la présidentielle ; faute de majorité absolue des suffrages valides, un second tour aura lieu le 25 octobre. Le président Luiz Inácio Lula da Silva, candidat à un quatrième mandat, est opposé notamment au sénateur Flávio Bolsonaro, fils de l'ancien président Jair Bolsonaro, inéligible.",
+   "source": "Americas Quarterly",
+   "theme": "Brésil · Élection",
+   "url": "https://www.americasquarterly.org/article/brazil-meet-the-candidates-2026/",
+   "autres": [
+    {
+     "source": "The Rio Times",
+     "url": "https://www.riotimesonline.com/brazil-elections-2026-complete-guide/"
+    },
+    {
+     "source": "Al Jazeera",
+     "url": "https://www.aljazeera.com/news/2026/9/22/brazil-election-lula-and-flavio-bolsonaro-tied-in-latest-polls"
+    }
+   ],
+   "acces": "ouvert"
+  },
+  {
+   "id": "revue-2026-09-30-06",
+   "titre": "Séoul exige de Pyongyang l'arrêt des travaux de fortification à la frontière après une explosion de mine",
+   "resume": "L'état-major sud-coréen a demandé le 30 septembre l'arrêt immédiat des travaux de fortification nord-coréens près de la ligne de démarcation, ainsi que des excuses après l'explosion d'une mine dans la zone démilitarisée le 21 septembre. Le Commandement des Nations unies affirme que son enquête a établi la présence d'une mine nord-coréenne active côté sud et une violation de l'armistice.",
+   "source": "The Korea Times",
+   "theme": "Corées · Sécurité",
+   "url": "https://www.koreatimes.co.kr/southkorea/politics/20260930/military-demands-nk-apology-over-dmz-mine-blast-as-unc-confirms-armistice-violation",
+   "autres": [
+    {
+     "source": "U.S. News (Reuters)",
+     "url": "https://www.usnews.com/news/world/articles/2026-09-29/south-korea-demands-north-korea-stop-border-fortification-work-immediately"
+    },
+    {
+     "source": "Korea JoongAng Daily",
+     "url": "https://www.koreajoongangdaily.com/korea/south-calls-for-north-to-halt-border-fortification-after-dmz-mine-blastnbspnbsp/12898077"
+    }
+   ],
+   "acces": "ouvert"
+  },
+  {
+   "id": "revue-2026-09-30-07",
+   "titre": "France : mobilisation de la fonction publique contre le gel du point d'indice avant le budget 2027",
+   "resume": "Les huit principales fédérations de la fonction publique ont appelé le 29 septembre à une journée de grève et de manifestations contre le gel du point d'indice, deux jours avant la présentation du projet de budget 2027. Selon le gouvernement, 416 lycées ont été perturbés et 440 personnes interpellées.",
+   "source": "France 24",
+   "theme": "France · Social",
+   "url": "https://www.france24.com/fr/france/20260929-en-direct-france-journee-de-mobilisation-dans-la-fonction-publique-pompiers-greve-budget-france",
+   "autres": [
+    {
+     "source": "Al Jazeera",
+     "url": "https://www.aljazeera.com/news/2026/9/30/french-public-workers-strike-over-pay-as-student-protests-turn-violent"
+    },
+    {
+     "source": "Voice of Emirates",
+     "url": "https://www.voiceofemirates.com/en/news/2026/09/29/widespread-public-sector-strikes-in-france-challenge-wage-policies-ahead-of-2027-budget/"
+    }
+   ],
+   "acces": "ouvert"
+  },
+  {
+   "id": "revue-2026-09-30-08",
+   "titre": "Iran et États-Unis : Téhéran reçoit via le Qatar la réponse américaine à son plan en sept jours sur Ormuz",
+   "resume": "Le ministre iranien des Affaires étrangères, Abbas Araghchi, a reçu le 29 septembre à Doha, par l'intermédiaire de médiateurs qataris, la réponse de Washington au plan iranien : premières mesures en quatre à cinq jours, réouverture du détroit d'Ormuz au sixième, début de pourparlers directs au septième. Le désaccord porterait sur l'ordre des étapes plutôt que sur leur contenu, selon Al Jazeera.",
+   "source": "U.S. News (Reuters)",
+   "theme": "Iran · Diplomatie",
+   "url": "https://www.usnews.com/news/world/articles/2026-09-30/iran-receives-us-feedback-on-seven-day-trust-building-plan",
+   "autres": [
+    {
+     "source": "Al Jazeera",
+     "url": "https://www.aljazeera.com/news/2026/9/25/whats-in-irans-seven-day-plan-to-reopen-the-strait-of-hormuz"
+    },
+    {
+     "source": "IranWire (citant Reuters)",
+     "url": "https://iranwire.com/en/news/158298-reuters-tehran-receives-us-response-to-seven-day-plan-via-qatari-mediators/"
+    }
+   ],
+   "acces": "ouvert"
+  }
+ ]
+}

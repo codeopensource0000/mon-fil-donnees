@@ -1,0 +1,159 @@
+{
+ "liste": "revue",
+ "date": "2026-10-22",
+ "numero": 22,
+ "articles": [
+  {
+   "id": "revue-2026-10-22-01",
+   "titre": "Ukraine : Vladimir Poutine accepte de reprendre des pourparlers à trois avec Kiev et Washington",
+   "resume": "Selon le Kremlin, Vladimir Poutine a accepté, lors d'un entretien d'environ trois heures avec l'émissaire américain Steve Witkoff près de Saint-Pétersbourg, de reprendre des négociations tripartites ; les derniers pourparlers médiatisés par les États-Unis dataient de février. Volodymyr Zelensky soutient la proposition, et le Kremlin évoque une réunion technique à Abou Dhabi sur des garanties de sécurité pour l'après-guerre.",
+   "source": "Al Jazeera",
+   "theme": "Ukraine · Diplomatie",
+   "url": "https://www.aljazeera.com/news/2026/10/21/what-happened-during-witkoff-and-kushners-latest-meeting-with-putin",
+   "autres": [
+    {
+     "source": "ABC News Australia",
+     "url": "https://www.abc.net.au/news/2026-10-22/putin-agrees-to-resume-three-way-talks-on-ukraine-war/107294994"
+    },
+    {
+     "source": "Axios",
+     "url": "https://www.axios.com/2026/10/21/russia-ukraine-putin-witkoff-peace"
+    }
+   ],
+   "acces": "ouvert"
+  },
+  {
+   "id": "revue-2026-10-22-02",
+   "titre": "Ebola : le Nigeria confirme son premier cas, une souche Bundibugyo identique à celle de la RDC",
+   "resume": "Le ministre nigérian de la santé, Muhammad Ali Pate, a confirmé un cas à Abuja chez une femme arrivée d'Ouganda, avec 44 contacts identifiés dont son mari ; l'OMS indique que le Nigeria est le cinquième pays touché par cette épidémie. Il n'existe ni vaccin ni traitement spécifique pour cette souche, et l'Africa CDC prévoit une réunion des ministres africains de la santé la semaine prochaine.",
+   "source": "Al Jazeera",
+   "theme": "Nigeria · Santé publique",
+   "url": "https://www.aljazeera.com/news/2026/10/21/nigerias-first-ebola-case-matches-dr-congo-strain-health-officials-say",
+   "autres": [
+    {
+     "source": "CBC",
+     "url": "https://www.cbc.ca/news/health/nigeria-ebola-case-confirmed-abuja-9.7389261"
+    },
+    {
+     "source": "The Namibian",
+     "url": "https://www.namibian.com.na/nigeria-confirms-ebola-case-linked-to-east-africa/"
+    }
+   ],
+   "acces": "ouvert"
+  },
+  {
+   "id": "revue-2026-10-22-03",
+   "titre": "Corée du Nord : Kim Yo Jong annonce la reprise des haut-parleurs de propagande à la frontière sud",
+   "resume": "Kim Yo Jong, responsable nord-coréenne, a annoncé que les haut-parleurs seraient installés le long de la frontière d'ici la fin d'octobre, après l'explosion en septembre de mines dans la zone démilitarisée qui a blessé trois soldats sud-coréens selon Séoul. Pyongyang nie avoir posé ces mines, et le ministère sud-coréen de la défense propose d'ouvrir des discussions pour éviter un affrontement accidentel.",
+   "source": "The Korea Times",
+   "theme": "Corée du Nord · Sécurité",
+   "url": "https://www.koreatimes.co.kr/foreignaffairs/northkorea/20261021/n-korea-to-resume-propaganda-loudspeaker-broadcasts-toward-s-korea-kim-yo-jong",
+   "autres": [
+    {
+     "source": "Al Jazeera",
+     "url": "https://www.aljazeera.com/news/2026/10/22/north-korea-to-resume-propaganda-broadcasts-south-korea-urges-dialogue"
+    },
+    {
+     "source": "U.S. News (Reuters)",
+     "url": "https://www.usnews.com/news/world/articles/2026-10-21/north-koreas-kim-yo-jong-warns-south-korea-says-border-loudspeakers-to-be-ready-within-days"
+    }
+   ],
+   "acces": "ouvert"
+  },
+  {
+   "id": "revue-2026-10-22-04",
+   "titre": "Abyei : une frappe de drone sur un marché fait au moins 153 morts, selon un responsable sud-soudanais",
+   "resume": "La frappe du 19 octobre sur le marché d'Amiet, dans la région disputée d'Abyei, a fait au moins 153 morts selon un responsable sud-soudanais ; le ministère sud-soudanais des affaires étrangères accuse l'armée soudanaise et a convoqué son ambassadeur. Le secrétaire général de l'ONU condamne les attaques, et la force de l'ONU (FISNUA) vérifie toujours les bilans.",
+   "source": "Al Jazeera",
+   "theme": "Afrique · Soudan · Conflit",
+   "url": "https://www.aljazeera.com/news/2026/10/21/drone-attack-in-disputed-sudan-south-sudan-border-region-kills-at-least-153",
+   "autres": [
+    {
+     "source": "The National",
+     "url": "https://www.thenationalnews.com/news/mena/2026/10/21/sudanese-army-accused-of-drone-strike-in-abyei-region-as-death-toll-rises-to-153/"
+    },
+    {
+     "source": "Radio Tamazuj",
+     "url": "https://www.radiotamazuj.org/en/news/article/uns-guterres-condemns-abyei-drone-attacks"
+    }
+   ],
+   "acces": "ouvert"
+  },
+  {
+   "id": "revue-2026-10-22-05",
+   "titre": "Mexique : l'ancien procureur de Chihuahua poursuivi pour trahison après une opération antidrogue avec des agents américains",
+   "resume": "La procureure générale fédérale, Ernestina Godoy, accuse César Jáuregui d'avoir permis à des agents américains de participer, sans en informer les autorités fédérales, à une opération d'avril dans laquelle quatre personnes sont mortes, dont deux Américains que des médias identifient comme des agents de la CIA. Jáuregui, qui avait démissionné en avril, encourt de 5 à 40 ans de prison ; aucun jugement n'a été rendu.",
+   "source": "Al Jazeera",
+   "theme": "Amériques · Mexique · Justice",
+   "url": "https://www.aljazeera.com/news/2026/10/21/mexico-charges-prosecutor-with-treason-over-us-involvement-in-drug-raid",
+   "autres": [
+    {
+     "source": "Expansión",
+     "url": "https://politica.expansion.mx/mexico/2026/10/17/fgr-acusa-exfiscal-chihuahua-traicion-patria-operativo-cia"
+    },
+    {
+     "source": "Por Esto",
+     "url": "https://www.poresto.com/mexico/2026/10/19/exfiscal-chihuahua-queda-bajo-custodia-federal-presunta-traicion-patria-preven-traslado-altiplano.html"
+    }
+   ],
+   "acces": "ouvert"
+  },
+  {
+   "id": "revue-2026-10-22-06",
+   "titre": "Qatar, Turquie, Pakistan et Indonésie signent à Doha le protocole de coopération de défense « Badr »",
+   "resume": "Les quatre pays ont signé le 21 octobre un protocole d'accord sur l'industrie de défense, couvrant la fabrication d'armements, la formation technique et la recherche, selon le ministère qatari de la défense. Des analystes cités par Al Jazeera y voient surtout un cadre regroupant des accords existants, qui ne crée pas d'alliance militaire opérationnelle.",
+   "source": "Al Jazeera",
+   "theme": "Asie-Pacifique · Pakistan · Indonésie · Défense",
+   "url": "https://www.aljazeera.com/news/2026/10/21/how-qatar-turkiye-pakistan-and-indonesia-are-deepening-defence-ties",
+   "autres": [
+    {
+     "source": "Middle East Monitor",
+     "url": "https://www.middleeastmonitor.com/20261021-turkiye-qatar-indonesia-and-pakistan-sign-defense-cooperation-pact/"
+    },
+    {
+     "source": "Daily Times",
+     "url": "https://dailytimes.com.pk/1570461/four-nations-sign-historic-badr-defense-agreement-in-doha"
+    }
+   ],
+   "acces": "ouvert"
+  },
+  {
+   "id": "revue-2026-10-22-07",
+   "titre": "Grèce : enseignants et lycéens manifestent dans tout le pays pour les salaires et le financement de l'éducation",
+   "resume": "Le 21 octobre, le syndicat des instituteurs (DOE) a mené une grève de 24 heures, avec des rassemblements à Athènes, Thessalonique et dans d'autres villes ; selon la police citée par Al Jazeera, environ 10 000 personnes ont défilé à Athènes. La ministre de l'éducation, Sofia Zacharaki, met en avant 733 millions d'euros pour des résidences et équipements étudiants.",
+   "source": "Al Jazeera",
+   "theme": "Europe · Grèce · Social",
+   "url": "https://www.aljazeera.com/news/2026/10/21/thousands-march-for-school-funding-in-greece",
+   "autres": [
+    {
+     "source": "Keep Talking Greece",
+     "url": "https://www.keeptalkinggreece.com/2026/10/19/teachers-pupils-students-strike-protest-oct-21/"
+    },
+    {
+     "source": "To Vima",
+     "url": "https://www.tovima.com/society/greek-teachers-students-plan-october-21-strike-and-protests/"
+    }
+   ],
+   "acces": "ouvert"
+  },
+  {
+   "id": "revue-2026-10-22-08",
+   "titre": "Ormuz : l'Iran maintient la fermeture du détroit tant qu'un accord n'est pas conclu, des échanges indirects se poursuivent",
+   "resume": "Le ministre iranien des affaires étrangères, Abbas Araghchi, affirme que le détroit ne sera pas ouvert à tous tant qu'un accord n'est pas trouvé ; selon The National, les échanges indirects passent par le Pakistan et le Qatar, dont le chef de l'armée pakistanaise s'est rendu à Téhéran le 20 octobre. Le Brent a atteint 111,99 dollars le baril le 20 octobre, son plus haut niveau depuis le 20 mai.",
+   "source": "The National",
+   "theme": "Moyen-Orient · Iran · Détroit d'Ormuz",
+   "url": "https://thenationalnews.com/news/gulf/2026/10/21/araghchi-says-strait-of-hormuz-will-stay-closed-until-us-agrees-to-irans-terms",
+   "autres": [
+    {
+     "source": "Al Jazeera",
+     "url": "https://www.aljazeera.com/news/2026/10/22/qatar-france-call-for-opening-of-hormuz-and-gaza-ceasefire-implementation"
+    },
+    {
+     "source": "CBS News",
+     "url": "https://www.cbsnews.com/live-updates/iran-war-us-trump-strait-of-hormuz-yemen-houthis-saudi-arabia/"
+    }
+   ],
+   "acces": "ouvert"
+  }
+ ]
+}

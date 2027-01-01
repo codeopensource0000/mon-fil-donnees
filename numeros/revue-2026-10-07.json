@@ -1,0 +1,122 @@
+{
+ "liste": "revue",
+ "date": "2026-10-07",
+ "numero": 8,
+ "articles": [
+  {
+   "id": "revue-2026-10-07-01",
+   "titre": "France : la mobilisation des lycéens contre le manque de moyens se poursuit, des heurts à Paris le 6 octobre",
+   "resume": "Des lycéens et étudiants ont de nouveau manifesté le 6 octobre contre les classes surchargées, le manque d'enseignants et l'état des bâtiments, avec des heurts avec les forces de l'ordre à Paris, selon Al Jazeera. Le mouvement, lancé le 21 septembre, touchait environ 400 des quelque 3 700 lycées selon le ministère de l'Éducation ; le Premier ministre Sébastien Lecornu a réuni une cellule de crise le 1er octobre.",
+   "source": "Al Jazeera",
+   "theme": "France · Éducation",
+   "url": "https://www.aljazeera.com/news/2026/10/6/demonstrators-clash-with-riot-police-in-france-as-education-protests-mount",
+   "autres": [
+    {
+     "source": "PBS NewsHour (AP)",
+     "url": "https://www.pbs.org/newshour/world/student-protests-grip-france-as-prime-minister-lecornu-calls-crisis-meeting"
+    },
+    {
+     "source": "Euronews",
+     "url": "https://fr.euronews.com/2026/10/01/blocages-des-lycees-violences-incendies-et-affrontements-lecornu-accuse-lfi-et-lultra-gauc"
+    },
+    {
+     "source": "Il Post",
+     "url": "https://www.ilpost.it/2026/10/01/francia-proteste-scuole-licei-universita/"
+    }
+   ],
+   "acces": "ouvert"
+  },
+  {
+   "id": "revue-2026-10-07-02",
+   "titre": "Yémen : l'armée gouvernementale affirme avancer vers Sanaa, les Houthis démentent un repli",
+   "resume": "L'armée gouvernementale yéménite affirme avoir mené 1 122 opérations le 5 octobre à Saada, al-Jawf, Taëz et sur la côte ouest, et avoir mis hors de combat 1 747 combattants houthis ; ses porte-parole décrivent une opération visant à reprendre Sanaa. Les Houthis ont démenti le 6 octobre avoir été repoussés, et l'Arabie saoudite, à la tête de la coalition, dit continuer à soutenir le gouvernement.",
+   "source": "Al Jazeera",
+   "theme": "Yémen · Conflit",
+   "url": "https://www.aljazeera.com/news/2026/10/5/yemen-war-escalates-whats-the-latest-on-the-battlefield",
+   "autres": [
+    {
+     "source": "Al-Monitor",
+     "url": "https://www.al-monitor.com/originals/2026/10/yemeni-government-launches-offensive-seize-all-areas-iran-backed-houthis"
+    },
+    {
+     "source": "L'Orient-Le Jour",
+     "url": "https://today.lorientlejour.com/article/1549719/yemen-government-forces-announce-offensive-on-houthi-held-capital-sanaa.html"
+    },
+    {
+     "source": "Khaleej Times",
+     "url": "https://www.khaleejtimes.com/world/mena/dawn-of-yemen-operation-announced-strikes-against-houthis"
+    },
+    {
+     "source": "AAP (Newcastle Herald)",
+     "url": "https://www.newcastleherald.com.au/story/9363110/yemeni-govt-forces-advance-near-key-strait-in-offensive/"
+    }
+   ],
+   "acces": "ouvert"
+  },
+  {
+   "id": "revue-2026-10-07-03",
+   "titre": "Japon : session extraordinaire de la Diète du 5 octobre au 12 décembre, baisse de la TVA alimentaire à l'ordre du jour",
+   "resume": "La Diète japonaise, convoquée le 5 octobre pour 69 jours, doit examiner la baisse de 8 % à 1 % pendant deux ans de la taxe de consommation sur l'alimentation, à partir d'avril 2027, ainsi qu'un projet de réduction du nombre de sièges à la Chambre basse. La Première ministre Sanae Takaichi et ses alliés du Parti de l'innovation veulent les faire adopter ; les débats avec les deux chambres sont prévus du 7 au 9 octobre.",
+   "source": "Adnkronos",
+   "theme": "Japon · Politique",
+   "url": "https://english.adnkronos.com/2026/07/30/japans-takaichi-tells-ldp-to-prepare-2-yr-consumption-tax-cut/",
+   "autres": [
+    {
+     "source": "Nippon.com",
+     "url": "https://www.nippon.com/en/news/yjj2026092300390/"
+    },
+    {
+     "source": "Adnkronos",
+     "url": "https://english.adnkronos.com/2026/07/30/japans-takaichi-tells-ldp-to-prepare-2-yr-consumption-tax-cut/"
+    },
+    {
+     "source": "Asia News Network",
+     "url": "https://asianews.network/?p=278781"
+    }
+   ],
+   "acces": "ouvert"
+  },
+  {
+   "id": "revue-2026-10-07-04",
+   "titre": "Soudan : l'ex-président Omar el-Béchir, hospitalisé à Khartoum, demande à se faire soigner à l'étranger",
+   "resume": "Omar el-Béchir, 82 ans, renversé en 2019, a été transféré dans un hôpital militaire de Khartoum ; son avocat affirme que les examens cardiaques requis ne sont pas disponibles au Soudan. Sa famille dit n'avoir reçu aucune autorisation officielle du chef militaire Abdel Fattah al-Burhan pour l'évacuer, et aucun pays de destination n'est précisé.",
+   "source": "Africanews",
+   "theme": "Soudan · Politique",
+   "url": "https://www.africanews.com/2026/10/01/former-sudanese-president-bashir-hospitalized-in-khartoum/",
+   "autres": [
+    {
+     "source": "Arab News (d'après l'AFP)",
+     "url": "https://www.arabnews.pk/middle-east/sudans-jailed-former-ruler-seeks-treatment-abroad-lawyer-to-afp-3002999"
+    },
+    {
+     "source": "Daily Sabah",
+     "url": "https://www.dailysabah.com/world/africa/sudans-bashir-transferred-to-khartoum-seeks-treatment-abroad"
+    },
+    {
+     "source": "Le360 Afrique",
+     "url": "https://afrique.le360.ma/politique/soudan-emprisonne-lex-president-bechir-demande-a-suivre-des-soins-a-letranger_D5PXJ2NVGFBTJEOQZZXDAUZQ5Q/"
+    }
+   ],
+   "acces": "a_verifier"
+  },
+  {
+   "id": "revue-2026-10-07-05",
+   "titre": "Brésil : la droite devient le premier groupe du Sénat à l'issue du scrutin du 4 octobre",
+   "resume": "Selon NPR, le bloc de droite mené par le camp Bolsonaro a remporté le plus de sièges au Sénat et formera le plus grand groupe de la chambre, avec notamment l'élection de Michelle Bolsonaro dans le District fédéral et de Carlos Bolsonaro en Santa Catarina. Le second tour de la présidentielle entre Flávio Bolsonaro et Lula a lieu le 25 octobre.",
+   "source": "WUNC (NPR)",
+   "theme": "Brésil · Élection",
+   "url": "https://www.wunc.org/2026-10-04/brazils-presidential-race-heads-to-lula-bolsonaro-run-off-as-right-gains-ground",
+   "autres": [
+    {
+     "source": "blue News (Suisse)",
+     "url": "https://www.bluewin.ch/en/news/international/bolsonaro-s-son-heads-into-runoff-against-lula-as-slight-favorite-bolsonaro-s-wife-wins-senate-seat-li.3624354"
+    },
+    {
+     "source": "Open Magazine",
+     "url": "https://openthemagazine.com/world/brazil-elections-2026-lula-faces-flávio-bolsonaro-as-158-million-voters-go-to-polls"
+    }
+   ],
+   "acces": "ouvert"
+  }
+ ]
+}

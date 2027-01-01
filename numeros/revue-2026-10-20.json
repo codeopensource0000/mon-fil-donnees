@@ -1,0 +1,191 @@
+{
+ "liste": "revue",
+ "date": "2026-10-20",
+ "numero": 21,
+ "articles": [
+  {
+   "id": "revue-2026-10-20-01",
+   "titre": "COP17 sur la biodiversité : ouverture à Erevan, premier bilan du cadre de Kunming-Montréal",
+   "resume": "La 17e conférence de l'ONU sur la biodiversité s'est ouverte le 19 octobre à Erevan et se poursuit jusqu'au 30 octobre, avec des délégations de près de 200 pays. Elle doit adopter le premier bilan mondial du cadre de Kunming-Montréal de 2022 ; selon RTS, presque tous ses objectifs accusent du retard à mi-parcours, et le Premier ministre arménien Nikol Pachinian a reconnu que le monde n'est « pas encore sur la bonne voie ».",
+   "source": "Pajhwok Afghan News",
+   "theme": "Arménie · Biodiversité",
+   "url": "https://pajhwok.com/2026/10/19/cop17-opens-in-armenia-amid-calls-to-accelerate-biodiversity-action/",
+   "autres": [
+    {
+     "source": "RTS",
+     "url": "https://www.rts.ch/info/monde/2026/article/cop17-biodiversite-le-sommet-s-ouvre-en-armenie-29389832.html"
+    },
+    {
+     "source": "CGTN",
+     "url": "https://news.cgtn.com/news/2026-10-19/COP17-opens-in-Armenia-for-global-progress-review-1RmwQZUz9hS/p.html"
+    },
+    {
+     "source": "Down To Earth",
+     "url": "https://www.downtoearth.org.in/wildlife-biodiversity/yerevan-pathway-cop17-formally-opens-in-armenia"
+    }
+   ],
+   "acces": "ouvert"
+  },
+  {
+   "id": "revue-2026-10-20-02",
+   "titre": "Ebola : le Kenya confirme un huitième cas, l'épidémie atteint une nouvelle province en RDC",
+   "resume": "Le Kenya a confirmé le 18 octobre un huitième cas d'Ebola, chez un homme de 49 ans qui n'est pas soignant ; les cas précédents étaient liés au premier patient, un Kényan revenu de RDC, mort en isolement. Selon l'OMS, l'épidémie en RDC comptait 9 144 cas confirmés et 4 410 décès au 15 octobre, dans sept provinces ; il n'existe ni vaccin ni traitement homologué contre cette souche.",
+   "source": "Euronews",
+   "theme": "RDC · Santé publique",
+   "url": "https://www.euronews.com/2026/10/19/ebola-kenya-confirms-eighth-case-as-drc-outbreak-reaches-new-province",
+   "autres": [
+    {
+     "source": "ONU Info",
+     "url": "https://news.un.org/fr/story/2026/10/1159683"
+    },
+    {
+     "source": "Contagion Live",
+     "url": "https://www.contagionlive.com/view/ebola-outbreak-in-drc-tops-9235-confirmed-cases-cdc-reports"
+    },
+    {
+     "source": "Al Jazeera",
+     "url": "https://www.aljazeera.com/news/2026/10/16/kenya-reports-third-bundibugyo-strain-ebola-case"
+    }
+   ],
+   "acces": "ouvert"
+  },
+  {
+   "id": "revue-2026-10-20-03",
+   "titre": "ONU : Macky Sall se retire de la succession de Guterres après un sixième vote indicatif",
+   "resume": "L'ancien président sénégalais Macky Sall a retiré sa candidature au poste de secrétaire général de l'ONU le 17 octobre, au lendemain d'un sixième vote indicatif au Conseil de sécurité où les sept candidats ont reçu au moins un vote « décourageant » d'un membre permanent. Il affirme que le Conseil privilégie un candidat d'Amérique latine, peut-être une femme ; la Costaricienne Rebeca Grynspan reste en tête avec sept votes favorables, et le mandat d'Antonio Guterres s'achève le 31 décembre.",
+   "source": "Channels Television",
+   "theme": "ONU · Secrétaire général",
+   "url": "https://www.channelstv.com/2026/10/17/ex-senegal-president-macky-sall-withdraws-as-candidate-for-un-secretary-general/",
+   "autres": [
+    {
+     "source": "Capital FM",
+     "url": "https://capitalfm.africa/macky-sall-withdraws-from-un-secretary-general-race-after-sixth-straw-poll/"
+    },
+    {
+     "source": "Daily Monitor",
+     "url": "https://www.monitor.co.ug/uganda/news/world/ex-senegal-president-macky-sall-quits-race-to-succeed-un-chief-guterres-5635844"
+    },
+    {
+     "source": "Voice of Nigeria",
+     "url": "https://von.gov.ng/senegals-ex-president-sall-withdraws-from-un-race/"
+    }
+   ],
+   "acces": "ouvert"
+  },
+  {
+   "id": "revue-2026-10-20-04",
+   "titre": "Afrique de l'Ouest : première rencontre ministérielle formelle entre la Cédéao et l'AES à Dakar",
+   "resume": "La Cédéao et l'Alliance des États du Sahel (Mali, Burkina Faso, Niger) ont tenu le 17 octobre à Dakar leur premier dialogue ministériel depuis le départ des trois pays de l'organisation, et ont convenu de créer des groupes de travail thématiques chargés de préparer un accord-cadre de coopération. Aucune date ni lieu n'a été annoncé pour la prochaine session ; la circulation des personnes et des biens figure parmi les priorités, selon plusieurs médias.",
+   "source": "MyJoyOnline",
+   "theme": "Afrique de l'Ouest · Diplomatie",
+   "url": "https://www.myjoyonline.com/ecowas-aes-agree-to-build-cooperation-framework-at-dakar-meeting-after-split-in-2025/",
+   "autres": [
+    {
+     "source": "Benin Web TV",
+     "url": "https://beninwebtv.bj/en/ecowas-aes-joint-groups-to-prepare-a-framework-agreement/"
+    },
+    {
+     "source": "Seneweb",
+     "url": "https://www.seneweb.com/en/news/Diplomatie/senegal-premieres-negociations-formelles-entre-laes-et-la-cedeao-a-dakar-les-decisions-prises_n_999001132.html"
+    },
+    {
+     "source": "Daily Trust",
+     "url": "https://dailytrust.com/nigeria-moves-to-revive-joint-commissions-with-sahelian-nations"
+    }
+   ],
+   "acces": "ouvert"
+  },
+  {
+   "id": "revue-2026-10-20-05",
+   "titre": "Cuba : Washington sanctionne la banque d'État BICSA pour ses services à une banque iranienne",
+   "resume": "Le département d'État américain a désigné le 15 octobre la banque d'État cubaine Banco Internacional de Comercio (BICSA), qu'il accuse de fournir des services à la banque iranienne Karafarin, déjà sanctionnée ; les établissements étrangers disposent d'un délai de transition jusqu'au 14 novembre. Le ministre cubain des Affaires étrangères, Bruno Rodríguez, juge la banque légitime et parle de « punition collective », et les critiques relèvent que Washington n'a pas précisé les services en cause.",
+   "source": "Sahara Reporters",
+   "theme": "Amériques · Cuba · Sanctions",
+   "url": "https://saharareporters.com/2026/10/15/us-sanctions-cuba-owned-bank-over-alleged-ties-iranian-financial-institution",
+   "autres": [
+    {
+     "source": "Rio Times",
+     "url": "https://www.riotimesonline.com/us-sanctions-cuban-bank-iran-2026"
+    },
+    {
+     "source": "Youverify",
+     "url": "https://youverify.co/en/sanctions/2026-10-16"
+    },
+    {
+     "source": "Breitbart",
+     "url": "https://www.breitbart.com/latin-america/2026/10/16/u-s-imposes-fresh-sanctions-on-cuba-for-support-to-iran/"
+    }
+   ],
+   "acces": "indetermine"
+  },
+  {
+   "id": "revue-2026-10-20-06",
+   "titre": "Chine : croissance de 4,5 % au troisième trimestre, investissement en recul de 7,2 % sur neuf mois",
+   "resume": "Le Bureau national des statistiques chinois indique que le PIB a progressé de 4,5 % sur un an au troisième trimestre (4,3 % au deuxième), soit 1,2 % sur le trimestre et 4,6 % sur neuf mois, au-dessus des 4,4 % attendus dans un sondage Reuters. L'investissement en actifs fixes recule de 7,2 % sur janvier-septembre, dont 20,6 % pour l'immobilier, pour un objectif officiel de croissance de 4,5 à 5 % en 2026.",
+   "source": "Xinhua",
+   "theme": "Asie-Pacifique · Chine · Économie",
+   "url": "https://english.news.cn/20261019/6c02c8b4fcdb48f9b6a043076673c046/c.html",
+   "autres": [
+    {
+     "source": "Seoul Economic Daily",
+     "url": "https://en.sedaily.com/international/2026/10/19/chinas-third-quarter-gdp-grows-45-percent-beating-forecasts"
+    },
+    {
+     "source": "SBS",
+     "url": "https://news.sbs.co.kr/english/article.do?news_id=N1008804095"
+    },
+    {
+     "source": "Anadolu (média d'État)",
+     "url": "https://www.anews.com.tr/economy/2026/10/19/china-records-45-growth-in-3rd-quarter"
+    }
+   ],
+   "acces": "ouvert"
+  },
+  {
+   "id": "revue-2026-10-20-07",
+   "titre": "Bulgarie : élection présidentielle le 25 octobre, second tour possible le 1er novembre",
+   "resume": "Les Bulgares votent le 25 octobre pour élire un président, qui doit obtenir plus de 50 % des suffrages avec une participation supérieure à 50 % pour l'emporter dès le premier tour ; sinon, un second tour opposera les deux premiers le 1er novembre. La présidente sortante Iliana Iotova, soutenue par le parti du Premier ministre Roumen Radev et par le BSP, affronte notamment Andreï Gyourov, soutenu par PP-DB ; le mandat de cinq ans commence en janvier 2027.",
+   "source": "Sofia Globe",
+   "theme": "Europe · Bulgarie · Élection",
+   "url": "https://sofiaglobe.com/2026/09/25/bulgarias-2026-presidential-elections-the-sofia-globes-factfile/",
+   "autres": [
+    {
+     "source": "Radio Bulgarie",
+     "url": "https://bnrnews.bg/fr/post/508960/presidentielle-les-bulgares-appeles-aux-urnes-le-25-octobre"
+    },
+    {
+     "source": "Balkan Insight",
+     "url": "https://balkaninsight.com/2026/09/14/bulgarias-presidential-elections-will-test-pm-radevs-grip-on-power/bi/"
+    },
+    {
+     "source": "The Washington Post",
+     "url": "https://www.washingtonpost.com/world/2026/07/31/bulgaria-election-president-radev-yotova-october/98a3678e-8d07-11f1-8912-d71e69d679d7_story.html"
+    }
+   ],
+   "acces": "ouvert"
+  },
+  {
+   "id": "revue-2026-10-20-08",
+   "titre": "Qatar : Doha propose un dialogue Golfe–Iran et annonce un futur partenariat de défense régional",
+   "resume": "Le vice-Premier ministre qatari, cheikh Saoud ben Abdelrahmane Al Thani, a proposé le 19 octobre au Forum mondial de la sécurité de Doha un dialogue entre les six pays du CCG, l'Iran, la Turquie et le Pakistan, pouvant mener à un accord de non-agression, une fois un règlement américano-iranien trouvé. Il a aussi annoncé un nouveau partenariat de défense régional (défense aérienne, anti-drones, cybersécurité) sans en nommer les partenaires.",
+   "source": "Euronews",
+   "theme": "Moyen-Orient · Qatar · Sécurité",
+   "url": "https://www.euronews.com/2026/10/19/qatar-plans-new-defence-partnership-and-warns-of-energy-crisis-peak",
+   "autres": [
+    {
+     "source": "Asharq Al-Awsat",
+     "url": "https://english.aawsat.com/gulf/5331211-qatar-calls-non-aggression-pact-iran-announces-plans-strengthen-defense-industry"
+    },
+    {
+     "source": "AGBI",
+     "url": "https://www.agbi.com/defence/2026/10/qatar-to-make-defence-priority-in-new-regional-partnership/"
+    },
+    {
+     "source": "Türkiye Today",
+     "url": "https://www.turkiyetoday.com/region/qatar-set-to-unveil-new-regional-defense-partnership-amid-gulf-tensions-3230602"
+    }
+   ],
+   "acces": "ouvert"
+  }
+ ]
+}

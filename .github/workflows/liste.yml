@@ -1,0 +1,35 @@
+name: Mettre à jour la liste
+on:
+  push:
+    branches: [main, "claude/**"]
+    paths: ["numeros/**"]
+permissions:
+  contents: write
+concurrency:
+  group: liste
+jobs:
+  liste:
+    runs-on: ubuntu-latest
+    timeout-minutes: 20
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          ref: main
+          fetch-depth: 0
+      # D'une branche de travail, seuls les fichiers de numéros sont repris, jamais le code.
+      - name: Reprendre les numéros de la branche
+        if: github.ref_name != 'main'
+        env:
+          BRANCHE: ${{ github.ref_name }}
+        run: |
+          git fetch origin "$BRANCHE"
+          git diff --name-only --diff-filter=A main FETCH_HEAD -- numeros/ | while read -r f; do
+            git checkout FETCH_HEAD -- "$f"
+          done
+      - run: python3 construire.py
+      - name: Enregistrer
+        run: |
+          git config user.name "github-actions[bot]"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git add numeros articles.json
+          git diff --cached --quiet || { git commit -m "Mise à jour de la liste"; git push origin HEAD:main; }

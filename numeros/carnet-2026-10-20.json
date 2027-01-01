@@ -1,0 +1,87 @@
+{
+ "liste": "carnet",
+ "date": "2026-10-20",
+ "numero": 3,
+ "articles": [
+  {
+   "id": "carnet-2026-10-20-01",
+   "titre": "Monazite : le minerai radioactif sur lequel misent les projets occidentaux de terres rares",
+   "resume": "La monazite contient 45 à 70 % de terres rares en poids, dont néodyme et dysprosium, d'où l'intérêt des projets hors de Chine, qui contrôle environ 90 % des marchés d'oxydes et de métaux. Limite : son thorium radioactif impose un stockage indéfini des résidus, et l'usine de la Saskatchewan Research Council, prévue pour 2024, vise désormais fin 2027.",
+   "source": "IEEE Spectrum (avec Foreign Policy)",
+   "theme": "Mines & métaux · Terres rares et monazite",
+   "url": "https://spectrum.ieee.org/monazite-rare-earth",
+   "autres": [],
+   "acces": "ouvert"
+  },
+  {
+   "id": "carnet-2026-10-20-02",
+   "titre": "Variateurs de fréquence : ajuster la vitesse des moteurs libérerait de la capacité sur le réseau",
+   "resume": "Les variateurs de fréquence adaptent en continu la vitesse des moteurs à la demande, ce qui réduit leur consommation d'environ 40 à 60 % selon un expert cité. Limite : seuls 16 % des systèmes moteurs industriels américains en sont équipés (étude de 2021), et la capacité libérable avancée par ABB est une estimation de fabricant.",
+   "source": "IEEE Spectrum (reprise de Canary Media)",
+   "theme": "Réseaux électriques · Variateurs de fréquence",
+   "url": "https://spectrum.ieee.org/variable-frequency-drives",
+   "autres": [],
+   "acces": "ouvert"
+  },
+  {
+   "id": "carnet-2026-10-20-03",
+   "titre": "Drone de course autonome : une seule caméra et une centrale inertielle face à des pilotes humains",
+   "resume": "Le drone MonoRace, conçu à l'université de Delft, pilote sans GPS ni carte du circuit, avec une caméra et une centrale inertielle qui commandent les moteurs 500 fois par seconde. Il a gagné une course de drones autonomes à Abou Dabi, à plus de 100 km/h, et battu trois anciens champions FPV, sans temps au tour dans l'article.",
+   "source": "Futura (étude Science Robotics)",
+   "theme": "Drones · Pilotage autonome par caméra",
+   "url": "https://www.futura-sciences.com/tech/actualites/intelligence-artificielle-presque-aveugle-imbattable-drone-ia-surpasse-champions-monde-prefigure-revolution-militaire-138679/",
+   "autres": [],
+   "acces": "ouvert"
+  },
+  {
+   "id": "carnet-2026-10-20-04",
+   "titre": "6G : transmettre l'information utile à une tâche plutôt que reproduire tous les bits",
+   "resume": "Deux chercheurs présentent la communication sémantique : au lieu de reproduire fidèlement les bits, le réseau transmet ce qui sert la décision, par exemple « obstacle à 120 mètres », grâce à des modèles d'IA qui compressent l'information. Limite : c'est un sujet de recherche, et la façon de mesurer le succès d'une telle communication reste à définir.",
+   "source": "The Conversation",
+   "theme": "Télécoms · Communication sémantique et 6G",
+   "url": "https://theconversation.com/la-6g-sera-t-elle-plus-sobre-et-intelligente-que-les-generations-precedentes-291330",
+   "autres": [],
+   "acces": "ouvert"
+  },
+  {
+   "id": "carnet-2026-10-20-05",
+   "titre": "Sumitomo Electric ouvre en Écosse une usine de câbles sous-marins HVDC de 525 kV",
+   "resume": "Sumitomo Electric a inauguré le 19 octobre, au Port of Nigg, une usine de 58 000 m² qui fabriquera des câbles HVDC 525 kV à isolant XLPE et des câbles inter-éoliennes. Limite : l'article reprend l'inauguration et ne donne ni capacité annuelle ni date de première livraison.",
+   "source": "Offshore Energy",
+   "theme": "Industrie · Câbles sous-marins HVDC",
+   "url": "https://offshore-energy.biz/2026/10/20/uks-first-hvdc-subsea-cable-factory-opens-in-scotland",
+   "autres": [],
+   "acces": "indetermine"
+  },
+  {
+   "id": "carnet-2026-10-20-06",
+   "titre": "Fervo met en service la première unité de sa centrale géothermique de Cape Station, en Utah",
+   "resume": "Fervo Energy a démarré une unité de 33 MW où le réservoir est créé en forant la roche chaude et sèche avec des techniques pétrolières, et vend l'électricité à Shell Energy. Limite : seuls 33 des 500 MW prévus tournent, et le coût annoncé de la phase 1 dépasse trois fois celui d'une centrale à gaz de 2025.",
+   "source": "IEEE Spectrum",
+   "theme": "Énergie · Géothermie améliorée",
+   "url": "https://spectrum.ieee.org/fervo-cape-station-geothermal",
+   "autres": [],
+   "acces": "ouvert"
+  },
+  {
+   "id": "carnet-2026-10-20-v1",
+   "titre": "Everything about HVDC - Explained by an Engineer - Introduction",
+   "resume": "Un ingénieur introduit le courant continu haute tension, utilisé pour relier des réseaux de pays voisins et pour de grands projets d'énergie, en complément de l'article sur l'usine de câbles. Limite : introduction d'environ 43 minutes, dont je n'ai lu que la description, et date de publication non vérifiée.",
+   "source": "The Electric Brit",
+   "theme": "Industrie · Transport en courant continu",
+   "url": "https://www.youtube.com/watch?v=BhzPjGiBjMk",
+   "autres": [],
+   "acces": "ouvert"
+  },
+  {
+   "id": "carnet-2026-10-20-v2",
+   "titre": "6G: What, why, and how?",
+   "resume": "Emil Björnson, professeur au KTH, y présente ce qu'est la 6G, pourquoi on la développe et comment, en complément de l'article du jour. Limite : date et durée non vérifiées, et la vidéo peut ne pas aborder la communication sémantique.",
+   "source": "Wireless Future",
+   "theme": "Télécoms · 6G",
+   "url": "https://www.youtube.com/watch?v=70BOKA0PmdE",
+   "autres": [],
+   "acces": "ouvert"
+  }
+ ]
+}

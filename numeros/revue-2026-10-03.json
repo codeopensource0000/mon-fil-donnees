@@ -1,0 +1,159 @@
+{
+ "liste": "revue",
+ "date": "2026-10-03",
+ "numero": 4,
+ "articles": [
+  {
+   "id": "revue-2026-10-03-01",
+   "titre": "Iran : Washington envoie un troisième groupe aéronaval et jusqu'à 10 000 militaires de plus",
+   "resume": "Les États-Unis envoient un troisième groupe aéronaval vers les eaux proches de l'Iran, alors que la guerre entre dans son huitième mois, selon un responsable américain cité par Al Jazeera. D'ici fin novembre, trois porte-avions et deux groupes amphibies seraient en place, pour 9 000 à 10 000 militaires de plus.",
+   "source": "Al Jazeera",
+   "theme": "Iran · Défense",
+   "url": "https://www.aljazeera.com/news/2026/10/2/us-to-send-third-aircraft-carrier-towards-iran-us-official-to-al-jazeera",
+   "autres": [
+    {
+     "source": "Al Jazeera (analyse)",
+     "url": "https://www.aljazeera.com/news/2026/10/2/new-aircraft-carrier-10000-us-troops-is-the-iran-war-about-to-escalate"
+    },
+    {
+     "source": "Fox News",
+     "url": "https://www.foxnews.com/live-news/us-iran-war-peace-trump-talks-latest-october-1"
+    }
+   ],
+   "acces": "ouvert"
+  },
+  {
+   "id": "revue-2026-10-03-02",
+   "titre": "Soudan : des frappes de drones font au moins dix morts à El-Obeid, dans le Kordofan du Nord",
+   "resume": "Des frappes de drones sur un dortoir universitaire et un centre de déplacés à El-Obeid ont fait au moins dix morts cette semaine, selon Arab News ; la frappe sur le dortoir a fait cinq morts et 47 blessés selon des médecins cités par Anadolu. Un responsable gouvernemental accuse les Forces de soutien rapide, qui n'ont pas réagi.",
+   "source": "Arab News",
+   "theme": "Soudan · Conflit",
+   "url": "https://www.arabnews.com/middle-east/drone-strikes-on-dormitory-shelter-kill-10-in-sudans-el-obeid-3004303",
+   "autres": [
+    {
+     "source": "Anadolu",
+     "url": "https://www.aa.com.tr/en/middle-east/5-killed-47-injured-in-rsf-drone-attack-on-university-dormitory-in-sudan-doctors-group/4075068"
+    },
+    {
+     "source": "Sudan Tribune",
+     "url": "https://sudantribune.com/article/319476"
+    }
+   ],
+   "acces": "indetermine"
+  },
+  {
+   "id": "revue-2026-10-03-03",
+   "titre": "Canada : Ottawa désigne l'oléoduc Pacific Link projet d'intérêt national, une première",
+   "resume": "Le Premier ministre Mark Carney a désigné le 1er octobre, à Fort McMurray, l'oléoduc Pacific Link entre l'Alberta et la côte ouest premier projet d'intérêt national, ce qui accélère son approbation. L'Alberta en estime le coût entre 35,2 et 43,7 milliards de dollars canadiens ; Ottawa vise la fin du processus d'ici le 1er septembre 2027.",
+   "source": "Al Jazeera",
+   "theme": "Canada · Énergie",
+   "url": "https://www.aljazeera.com/economy/2026/10/1/canada-to-fast-track-oil-pipeline-meant-to-diversify-economy-away-from-us",
+   "autres": [
+    {
+     "source": "U.S. News",
+     "url": "https://www.usnews.com/news/business/articles/2026-10-01/canada-fast-tracks-pacific-oil-pipeline-to-reduce-us-dependence-as-alberta-separation-vote-nears"
+    },
+    {
+     "source": "CBC",
+     "url": "https://www.cbc.ca/news/politics/west-coast-pipeline-national-interest-9.7365037"
+    }
+   ],
+   "acces": "ouvert"
+  },
+  {
+   "id": "revue-2026-10-03-04",
+   "titre": "Nigeria : accord-cadre avec les États-Unis pour investir dans les ressources minières",
+   "resume": "Le ministre nigérian des minerais solides, Dele Alake, et le sous-secrétaire d'État américain Christopher Landau ont signé à New York un cadre pour l'investissement américain dans des ressources minières que le Nigeria évalue à 700 milliards de dollars. Abuja dit vouloir davantage de transformation locale ; Washington cherche à sécuriser son approvisionnement en minerais critiques.",
+   "source": "Africanews",
+   "theme": "Afrique · Nigeria · Économie",
+   "url": "https://www.africanews.com/2026/09/24/nigeria-and-us-sign-deal-to-increase-mining-investment/",
+   "autres": [
+    {
+     "source": "Joy Online",
+     "url": "https://www.myjoyonline.com/nigeria-us-sign-agreement-to-boost-mining-investment/"
+    },
+    {
+     "source": "Arise News",
+     "url": "https://www.arise.tv/nigeria-us-sign-minerals-deal-to-unlock-700bn-investment/"
+    }
+   ],
+   "acces": "ouvert"
+  },
+  {
+   "id": "revue-2026-10-03-05",
+   "titre": "Brésil : la campagne s'achève avant le premier tour de la présidentielle du 4 octobre",
+   "resume": "La campagne s'achève le 3 octobre avant le premier tour du 4, où le président Lula, 80 ans, candidat à un quatrième mandat, affronte notamment le sénateur Flávio Bolsonaro, 45 ans, fils de Jair Bolsonaro, condamné pour tentative de coup d'État. Un second tour est prévu le 25 octobre si aucun candidat n'a la majorité absolue.",
+   "source": "AS/COA",
+   "theme": "Amériques · Brésil · Élection",
+   "url": "https://www.as-coa.org/articles/brazils-2026-elections-timeline-and-fast-facts",
+   "autres": [
+    {
+     "source": "Americas Quarterly",
+     "url": "https://www.americasquarterly.org/article/brazil-meet-the-candidates-2026/"
+    },
+    {
+     "source": "El Mercurio",
+     "url": "https://elmercurio.com.ec/?p=1282576"
+    }
+   ],
+   "acces": "indetermine"
+  },
+  {
+   "id": "revue-2026-10-03-06",
+   "titre": "Séoul exige des excuses de Kyiv après la révélation du transfert de deux prisonniers nord-coréens",
+   "resume": "Le président sud-coréen Lee Jae-myung affirme que l'Ukraine a rompu un accord de confidentialité en annonçant, à l'Assemblée générale de l'ONU, le transfert à Séoul de deux soldats nord-coréens capturés ; la présidence demande des explications et des excuses. Séoul a convoqué l'ambassadeur ukrainien le 28 septembre.",
+   "source": "The Korea Times",
+   "theme": "Asie-Pacifique · Corée du Sud · Diplomatie",
+   "url": "https://www.koreatimes.co.kr/southkorea/20260925/lee-says-ukraine-disclosed-transfer-of-2-nk-soldiers-in-breach-of-non-disclosure-agreement",
+   "autres": [
+    {
+     "source": "Arab News Pakistan",
+     "url": "https://www.arabnews.pk/world/south-korea-demands-apology-from-ukraine-over-disclosure-of-north-korean-pow-transfer-3002533"
+    },
+    {
+     "source": "Ukrainska Pravda",
+     "url": "https://www.pravda.com.ua/eng/news/2026/09/28/8055426/index.amp"
+    }
+   ],
+   "acces": "ouvert"
+  },
+  {
+   "id": "revue-2026-10-03-07",
+   "titre": "Bosnie-Herzégovine : élections générales le 4 octobre, sans majorité fonctionnelle à l'État central",
+   "resume": "Environ 3,3 millions d'électeurs désignent le 4 octobre la présidence collégiale, le Parlement et les assemblées des entités, soit 518 élus, avec des scanners de bulletins et une identification biométrique pour la première fois. Le pays n'a pas de majorité fonctionnelle au niveau de l'État et sa candidature à l'UE est bloquée.",
+   "source": "bne IntelliNews",
+   "theme": "Europe · Bosnie-Herzégovine · Élection",
+   "url": "https://www.intellinews.com/bosnia-heads-to-october-vote-with-no-working-government-and-stalled-eu-path-463396/",
+   "autres": [
+    {
+     "source": "N1 Bosnie",
+     "url": "https://n1info.ba/english/news/cec-bih-officially-calls-2026-general-elections-for-october-4/"
+    },
+    {
+     "source": "European Western Balkans",
+     "url": "https://europeanwesternbalkans.com/2026/09/04/ethnic-division-and-polarization-to-dominate-electoral-campaign-in-bosnia-and-herzegovina/"
+    }
+   ],
+   "acces": "ouvert"
+  },
+  {
+   "id": "revue-2026-10-03-08",
+   "titre": "Israël : la Cour suprême autorise la Liste unie et Raam, mais le chef de Balad se retire",
+   "resume": "La Cour suprême a annulé à l'unanimité, le 2 octobre, l'exclusion par la commission électorale de la Liste unie et de Raam, et autorisé le député Ofer Cassif à se présenter aux législatives du 27 octobre. Le chef de Balad, Sami Abou Chehadeh, s'est retiré après avoir été informé qu'une majorité des neuf juges était favorable à son exclusion.",
+   "source": "Al Jazeera",
+   "theme": "Moyen-Orient · Israël · Élection",
+   "url": "https://www.aljazeera.com/news/2026/10/2/israels-supreme-court-overturns-election-panel-ban-on-arab-parties",
+   "autres": [
+    {
+     "source": "The Jerusalem Post",
+     "url": "https://www.jpost.com/israel-election-2026/article-910410"
+    },
+    {
+     "source": "The Times of Israel",
+     "url": "https://www.timesofisrael.com/facing-ban-from-high-court-balads-abou-shahadeh-ends-election-candidacy"
+    }
+   ],
+   "acces": "ouvert"
+  }
+ ]
+}

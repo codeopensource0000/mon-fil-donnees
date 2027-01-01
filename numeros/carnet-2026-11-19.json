@@ -1,0 +1,87 @@
+{
+ "liste": "carnet",
+ "date": "2026-11-19",
+ "numero": 13,
+ "articles": [
+  {
+   "id": "carnet-2026-11-19-01",
+   "titre": "Verre plat : un four pilote mi-électrique, mi-oxygène-gaz, après un an de fonctionnement",
+   "resume": "AGC et Saint-Gobain exploitent à Dubí un four pilote chauffé pour moitié à l'électricité renouvelable, pour moitié à l'oxygène et au gaz. Le calcin passe à 88 % contre 40 %, les fossiles baissent de 66 % et le CO₂ de 71 % (gaz et matières premières), mais ce pilote n'est pas encore un grand four float.",
+   "source": "Glass International",
+   "theme": "Verre · Four hybride électrique-gaz",
+   "url": "https://www.glass-international.com/news/volta-hybrid-furnace-celebrates-one-year-anniversary",
+   "autres": [],
+   "acces": "indetermine"
+  },
+  {
+   "id": "carnet-2026-11-19-02",
+   "titre": "Ponts ferroviaires : estimer l'affouillement par satellite, mesures embarquées et bayésien",
+   "resume": "L'université de Surrey développe B-PRISM, qui combine observations satellitaires, mesures prises depuis les trains et relevés photographiques, analysés par inférence bayésienne, pour évaluer l'affouillement sous les ponts ; Network Rail porte le défi. La méthode sera testée sur 25 ponts en maçonnerie à arc et comparée à des inspections indépendantes, sans résultat publié à ce stade.",
+   "source": "CASRAI (concours UKRI First of a Kind)",
+   "theme": "Ferroviaire · Ponts et affouillement",
+   "url": "https://casrai.org/news/ukri-foak-2026-rail-research-awards",
+   "autres": [],
+   "acces": "ouvert"
+  },
+  {
+   "id": "carnet-2026-11-19-03",
+   "titre": "OpenStreetMap : au Danemark, 38 types d'équipements de loisirs plus nombreux que dans le jeu GeoFA",
+   "resume": "La lettre hebdomadaire weeklyOSM relaie une analyse de 38 types d'équipements de loisirs au Danemark : OpenStreetMap contient bien plus d'objets que le jeu de données municipal GeoFA. Le résumé compare des effectifs d'objets, pas leur exactitude, et le même numéro signale que Geofabrik fixe des conditions d'usage à son service Postpass.",
+   "source": "weeklyOSM n° 851",
+   "theme": "Données · OpenStreetMap",
+   "url": "https://weeklyosm.eu/",
+   "autres": [],
+   "acces": "ouvert"
+  },
+  {
+   "id": "carnet-2026-11-19-04",
+   "titre": "Capture du CO₂ : un réseau métallo-organique qui sépare l'eau et le CO₂ dans ses pores",
+   "resume": "L'équipe de Kyriakos Stylianou (Oregon State University) a testé BVR-X, dont les pores logent l'eau et le CO₂ séparément, sur un flux très humide à 4 % de CO₂, proche d'un gaz de combustion du gaz naturel. Le matériau tient plusieurs dizaines de cycles, mais les essais restent de laboratoire et le communiqué ne chiffre ni capacité ni coût.",
+   "source": "ScienceDaily (Oregon State University, Angewandte Chemie)",
+   "theme": "Dépollution · Capture du CO₂ en gaz humide",
+   "url": "https://www.sciencedaily.com/releases/2026/11/261116023405.htm",
+   "autres": [],
+   "acces": "ouvert"
+  },
+  {
+   "id": "carnet-2026-11-19-05",
+   "titre": "Métamatériaux : des réseaux de poutres à échelles multiples pour mieux absorber chocs et compression",
+   "resume": "Des équipes du MIT, de Northeastern et d'Utrecht génèrent par algorithme des réseaux de poutres de tailles décroissantes, imprimés en 3D et testés en chute de masse et compression face à des treillis. Les réseaux résistent mieux, mais le communiqué ne chiffre rien et les échantillons font la taille d'une carte de crédit.",
+   "source": "MIT News (étude Nature)",
+   "theme": "Matériaux · Métamatériaux en réseau",
+   "url": "https://news.mit.edu/2026/engineers-design-stronger-resilient-nature-inspired-metamaterials-1111",
+   "autres": [],
+   "acces": "ouvert"
+  },
+  {
+   "id": "carnet-2026-11-19-06",
+   "titre": "Budget carbone 2026 : émissions fossiles en recul d'environ 0,4 %, CO₂ total en hausse",
+   "resume": "Le Global Carbon Budget, établi par plus de 140 scientifiques autour de Pierre Friedlingstein (Exeter), projette pour 2026 38,2 Gt de CO₂ fossile et 43,3 Gt au total, contre 42,8 en 2025. Ce sont des projections d'un preprint non relu, et la baisse, en partie due à des chocs géopolitiques, reste fragile.",
+   "source": "ScienceDaily (University of Exeter, Earth System Science Data)",
+   "theme": "Climat · Budget carbone mondial",
+   "url": "https://www.sciencedaily.com/releases/2026/11/261109205358.htm",
+   "autres": [],
+   "acces": "ouvert"
+  },
+  {
+   "id": "carnet-2026-11-19-v1",
+   "titre": "The life of a float line: chapter one – the furnace",
+   "resume": "Premier épisode d'une série de Pilkington sur le verre flotté, présenté par son responsable des matières premières et de la fusion, consacré à la fusion dans le four. Il complète l'article sur le four hybride ; la date, la durée et le niveau n'ont pas pu être vérifiés.",
+   "source": "PilkingtonTV",
+   "theme": "Verre · Four de verre flotté",
+   "url": "https://www.youtube.com/watch?v=U8d-weDWBaE",
+   "autres": [],
+   "acces": "ouvert"
+  },
+  {
+   "id": "carnet-2026-11-19-v2",
+   "titre": "Keeping America's Bridges Safe from the Dangers of Scour",
+   "resume": "Vidéo du bureau d'études Ayres sur l'affouillement, l'érosion du lit d'une rivière autour des piles de pont, que la FHWA cite comme première cause de ruine des ponts. Elle éclaire l'article sur B-PRISM ; son contenu détaillé, sa date et sa durée n'ont pas pu être vérifiés.",
+   "source": "Ayres",
+   "theme": "Génie civil · Affouillement des ponts",
+   "url": "https://www.youtube.com/watch?v=BzgbNUJL_7w",
+   "autres": [],
+   "acces": "ouvert"
+  }
+ ]
+}

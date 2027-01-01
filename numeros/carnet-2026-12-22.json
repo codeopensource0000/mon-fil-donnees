@@ -1,0 +1,87 @@
+{
+ "liste": "carnet",
+ "date": "2026-12-22",
+ "numero": 24,
+ "articles": [
+  {
+   "id": "carnet-2026-12-22-01",
+   "titre": "Pourquoi le chlore rend plus actif le catalyseur d'alumine du reformage de naphta",
+   "resume": "Des chercheurs de l'Université d'Oklahoma, avec Phillips 66, ont combiné mesures d'adsorption de bases, énergie de déprotonation et calculs de l'état de transition sur de l'alumine gamma chlorée. Le chlore n'accroît ni l'adsorption de bases ni la déprotonation : il stabilise l'état de transition chargé, mais l'article ne donne aucune valeur chiffrée et ne teste pas d'autres catalyseurs.",
+   "source": "Phys.org (étude Nature Catalysis)",
+   "theme": "Industrie · Catalyse de raffinage",
+   "url": "https://phys.org/news/2026-12-widely-gasoline-refining-catalyst.html",
+   "autres": [],
+   "acces": "ouvert"
+  },
+  {
+   "id": "carnet-2026-12-22-02",
+   "titre": "Biochar, fer, sulfate et nitrate : quatre ajouts testés pour réduire le méthane des zones humides",
+   "resume": "À Cornell, des chercheurs ont incubé huit semaines en bocaux un sol de zone humide expérimentale avec du biochar, du fer, du sulfate ou du nitrate. Le biochar réduit le méthane de 63 % et le réchauffement total de 51 %, alors que le nitrate (−82 % de méthane) augmente le protoxyde d'azote ; l'essai reste en laboratoire.",
+   "source": "Phys.org (étude Geophysical Research Letters)",
+   "theme": "Écologie · Méthane des zones humides",
+   "url": "https://phys.org/news/2026-12-biochar-standout-lab-wetland-methane.html",
+   "autres": [],
+   "acces": "ouvert"
+  },
+  {
+   "id": "carnet-2026-12-22-03",
+   "titre": "Un réseau de neurones pour estimer l'alignement des miroirs du télescope SELF",
+   "resume": "L'Instituto de Astrofísica de Canarias a entraîné un réseau convolutif sur 10 000 images simulées pour déduire le piston et l'inclinaison de quatre paires de miroirs du télescope SELF. Les erreurs restent sous 2,6 microradians en inclinaison et 16 micromètres en piston, en quelques millisecondes, mais seulement en simulation et pour un alignement grossier.",
+   "source": "Phys.org (étude Astronomy & Astrophysics)",
+   "theme": "Sciences · Alignement de miroirs",
+   "url": "https://phys.org/news/2026-12-scientists-machine-technique-align-mirrors.html",
+   "autres": [],
+   "acces": "ouvert"
+  },
+  {
+   "id": "carnet-2026-12-22-04",
+   "titre": "Galileo seconde génération : un générateur de signaux reprogrammable en orbite",
+   "resume": "Airbus Defence and Space et Thales Alenia Space développent pour l'ESA le générateur de signaux des satellites Galileo de seconde génération, qui lit les horloges atomiques et peut être reprogrammé en orbite ; le premier module a passé ses essais à Toulouse. Aucune mesure de précision n'est publiée : le modèle de vol doit être testé début 2027.",
+   "source": "Phys.org (communiqué ESA)",
+   "theme": "Transports, aéro & spatial · Navigation par satellite",
+   "url": "https://phys.org/news/2026-12-reprogrammable-generators-galileo-satellites-orbit.html",
+   "autres": [],
+   "acces": "ouvert"
+  },
+  {
+   "id": "carnet-2026-12-22-05",
+   "titre": "Tonga : une centrale géothermique sous-marine à CO₂ après un premier essai interrompu en Oregon",
+   "resume": "Endurance Energy prévoit sur le fond marin une unité de 2 MW où un fluide à plus de 250 °C chauffe du CO₂ pressurisé qui entraîne une turbine, pour un pays dont le diesel fournit jusqu'à 80 % de l'électricité. Le pilote de 100 kW d'Oregon s'est arrêté en septembre sur un bogue logiciel et une entrée d'eau, et la rentabilité à grande échelle est contestée.",
+   "source": "IEEE Spectrum",
+   "theme": "Énergie · Géothermie sous-marine",
+   "url": "https://spectrum.ieee.org/tonga-offshore-geothermal",
+   "autres": [],
+   "acces": "ouvert"
+  },
+  {
+   "id": "carnet-2026-12-22-06",
+   "titre": "Mémoire DRAM et NAND : où en sont CXMT et YMTC face à Samsung, SK Hynix et Micron",
+   "resume": "IEEE Spectrum décrit la montée de CXMT (Hefei) et YMTC (Wuhan) qui, sans lithographie EUV soumise au contrôle des exportations, atteignent environ 10 % du chiffre d'affaires mondial en DRAM et 14 % des bits de NAND. La mémoire HBM reste le point faible, avec des rendements difficiles, et l'article juge que ces capacités ne résoudront pas la pénurie liée à l'IA.",
+   "source": "IEEE Spectrum",
+   "theme": "Numérique · Mémoires DRAM et NAND",
+   "url": "https://spectrum.ieee.org/chinese-memory-industry",
+   "autres": [],
+   "acces": "ouvert"
+  },
+  {
+   "id": "carnet-2026-12-22-v1",
+   "titre": "How to Build a Superhot Geothermal Power Plant",
+   "resume": "Quaise Energy, entreprise de géothermie profonde, présente le schéma d'une centrale géothermique « superchaude ». À voir en complément de l'article sur les Tonga pour comparer les approches ; c'est une présentation d'entreprise, dont la date et la durée n'ont pas été vérifiées.",
+   "source": "Quaise Energy",
+   "theme": "Énergie · Géothermie profonde",
+   "url": "https://www.youtube.com/watch?v=4ZJgxUYO7P4",
+   "autres": [],
+   "acces": "ouvert"
+  },
+  {
+   "id": "carnet-2026-12-22-v2",
+   "titre": "Aligning the Primary Mirror Segments of the James Webb Space Telescope",
+   "resume": "NASA Goddard montre comment les segments du miroir primaire du télescope Webb ont été alignés avec la lumière pour fonctionner comme un seul miroir. Cela éclaire le problème de piston et d'inclinaison de l'article sur SELF ; la date et la durée de la vidéo n'ont pas été vérifiées.",
+   "source": "NASA Goddard",
+   "theme": "Sciences · Alignement de miroirs",
+   "url": "https://www.youtube.com/watch?v=ZM3rnomT9iU",
+   "autres": [],
+   "acces": "ouvert"
+  }
+ ]
+}

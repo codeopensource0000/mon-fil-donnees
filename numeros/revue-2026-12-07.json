@@ -1,0 +1,143 @@
+{
+ "liste": "revue",
+ "date": "2026-12-07",
+ "numero": 37,
+ "articles": [
+  {
+   "id": "revue-2026-12-07-01",
+   "titre": "Israël : Gadi Eisenkot annonce avoir formé un gouvernement, un vote de confiance est attendu",
+   "resume": "Le 6 décembre, Gadi Eisenkot a annoncé au président avoir formé un gouvernement avant l'échéance de minuit ; son bloc compte 48 sièges sur 120, contre 53 pour celui de Benyamin Netanyahou, selon Al Jazeera. La Knesset doit voter la confiance d'ici le 13 décembre, M. Netanyahou restant Premier ministre par intérim jusque-là.",
+   "source": "Al Jazeera",
+   "theme": "Israël · Politique",
+   "url": "https://www.aljazeera.com/news/2026/12/7/israeli-opposition-leader-eisenkot-forms-a-government-whats-next",
+   "autres": [
+    {
+     "source": "France 24",
+     "url": "https://www.france24.com/en/middle-east/20261206-israel-eisenkot-races-to-form-government-sunday-deadline-looms-netanyahu"
+    },
+    {
+     "source": "Il Foglio",
+     "url": "https://www.ilfoglio.it/en/world/2026/12/01/news/eisenkot-presenta-una-non-maggioranza-dopo-la-chiamata-di-intese-con-trump--415394"
+    }
+   ],
+   "acces": "ouvert"
+  },
+  {
+   "id": "revue-2026-12-07-02",
+   "titre": "Pakistan : attaque contre la mine de Reko Diq, au moins huit morts ; Islamabad accuse l'Inde",
+   "resume": "Le Front de libération du Baloutchistan (BLF) a revendiqué l'attaque du 5 décembre contre la mine de Reko Diq, exploitée par Barrick ; des civils, dont un Australien et deux Sud-Africains, et un soldat sont morts, selon les autorités pakistanaises. Le ministre de l'Intérieur accuse les services indiens, ce que New Delhi juge infondé.",
+   "source": "Al Jazeera",
+   "theme": "Pakistan · Sécurité",
+   "url": "https://www.aljazeera.com/news/2026/12/7/pakistan-says-huge-car-bomb-used-in-mine-attack-blames-india",
+   "autres": [
+    {
+     "source": "France 24",
+     "url": "https://www.france24.com/en/asia-pacific/20261205-at-least-30-hostages-taken-at-canadian-run-reko-diq-copper-gold-mine-in-pakistan"
+    },
+    {
+     "source": "CTV News",
+     "url": "https://www.ctvnews.ca/business/article/militants-take-hostages-at-canadian-miner-barricks-project-in-pakistan/"
+    }
+   ],
+   "acces": "ouvert"
+  },
+  {
+   "id": "revue-2026-12-07-03",
+   "titre": "Nigéria : attaques contre des villages de l'État du Plateau, entre 64 et 98 morts selon les sources",
+   "resume": "Des hommes armés ont attaqué les 3 et 4 décembre des villages berom de Barkin Ladi, dans l'État du Plateau ; l'association Berom Youth Moulders compte 98 morts, selon Anadolu cité par Al Jazeera. Les assaillants ne sont pas identifiés ; le gouverneur Caleb Mutfwang a imposé un couvre-feu aux motos.",
+   "source": "Al Jazeera",
+   "theme": "Nigéria · Sécurité",
+   "url": "https://www.aljazeera.com/news/2026/12/7/death-toll-in-central-nigeria-village-attacks-rises-to-98",
+   "autres": [
+    {
+     "source": "France 24",
+     "url": "https://www.france24.com/en/africa/20261206-scores-killed-in-north-central-nigeria-during-spate-of-violent-attacks"
+    }
+   ],
+   "acces": "ouvert"
+  },
+  {
+   "id": "revue-2026-12-07-04",
+   "titre": "Gambie : Adama Barrow réélu pour un troisième mandat avec environ 39 % des voix",
+   "resume": "La commission électorale a annoncé le 6 décembre la réélection d'Adama Barrow avec environ 39 % des voix, contre 34 % pour Ousainou Darboe ; la participation atteint environ 69 %, selon France 24. M. Barrow avait promis une limite de deux mandats, et les réformes en ce sens ont échoué au Parlement en 2020 et 2025.",
+   "source": "Al Jazeera",
+   "theme": "Afrique · Gambie · Élection",
+   "url": "https://www.aljazeera.com/news/2026/12/6/the-gambias-incumbent-barrow-re-elected-for-third-presidential-term",
+   "autres": [
+    {
+     "source": "France 24",
+     "url": "https://www.france24.com/en/africa/20261206-gambia-calm-as-citizens-await-presidential-election-marble-count"
+    }
+   ],
+   "acces": "ouvert"
+  },
+  {
+   "id": "revue-2026-12-07-05",
+   "titre": "Brésil : six juges valident la loi de dosimétrie, qui peut réduire la peine de Bolsonaro",
+   "resume": "Selon Al Jazeera, six juges ont voté pour la constitutionnalité de la loi qui permet de réduire les peines pour crimes contre la démocratie ; le jugement s'achève le 15 décembre et les votes peuvent changer. Jair Bolsonaro purge 27 ans de prison ; le juge Alexandre de Moraes indique que les réductions seraient examinées au cas par cas.",
+   "source": "Al Jazeera",
+   "theme": "Amériques · Brésil · Justice",
+   "url": "https://www.aljazeera.com/news/2026/12/6/brazil-supreme-court-backs-law-that-could-slash-bolsonaros-prison-sentence",
+   "autres": [
+    {
+     "source": "O Liberal",
+     "url": "https://www.oliberal.com/politica/stf-gilmar-mendes-vota-para-validar-lei-da-dosimetria-que-beneficia-jair-bolsonaro-1.1201390"
+    }
+   ],
+   "acces": "ouvert"
+  },
+  {
+   "id": "revue-2026-12-07-06",
+   "titre": "Malaisie : la recherche du vol MH370 reprend dans le sud de l'océan Indien avec Ocean Infinity",
+   "resume": "La Malaisie a relancé le 6 décembre les recherches de l'avion de Malaysia Airlines disparu en 2014, avec le navire Armada 86-05 d'Ocean Infinity, dans la zone jugée la plus probable. Le contrat est payable au résultat (« no find, no fee ») et prévoit 60 jours cumulés de recherche.",
+   "source": "France 24",
+   "theme": "Asie-Pacifique · Malaisie · Aviation",
+   "url": "https://www.france24.com/en/asia-pacific/20261207-malaysia-resumes-search-for-missing-flight-mh370-in-a-bid-to-provide-closure-to-families",
+   "autres": [
+    {
+     "source": "Al Jazeera",
+     "url": "https://www.aljazeera.com/news/2026/12/7/search-for-missing-malaysia-airlines-flight-mh370-resumes"
+    },
+    {
+     "source": "South China Morning Post",
+     "url": "https://www.scmp.com/news/asia/southeast-asia/article/3377065/deep-sea-search-resumes-malaysia-airlines-flight-mh370"
+    }
+   ],
+   "acces": "ouvert"
+  },
+  {
+   "id": "revue-2026-12-07-07",
+   "titre": "Chypre du Nord : le CTP, pro-réunification, en tête des législatives, un siège sous la majorité",
+   "resume": "Le Parti républicain turc (CTP) a obtenu environ 40 % des voix et 25 des 50 sièges aux législatives du 6 décembre, devant l'UBP du Premier ministre sortant (18 sièges), selon France 24. La cheffe du CTP, Sila Usar Incirli, doit trouver un partenaire de coalition ; une rencontre avec Antonio Guterres est prévue le 10 décembre.",
+   "source": "France 24",
+   "theme": "Europe · Chypre du Nord · Élection",
+   "url": "https://www.france24.com/en/europe/20261207-pro-reunification-opposition-tops-northern-cyprus-parliamentary-election",
+   "autres": [
+    {
+     "source": "Cyprus Mail",
+     "url": "https://cyprus-mail.com/2026/12/06/ctp-largest-party-falls-one-short-of-majority-in-turkish-cypriot-legislative-election"
+    }
+   ],
+   "acces": "ouvert"
+  },
+  {
+   "id": "revue-2026-12-07-08",
+   "titre": "Liban : sixième jour de manifestations du Hezbollah, la route de l'aéroport de Beyrouth bloquée",
+   "resume": "Des partisans du Hezbollah ont bloqué le 6 décembre la route de l'aéroport de Beyrouth pour protester contre le renvoi de 13 personnes devant le Conseil judiciaire dans une affaire d'explosifs ; le gouvernement compte plus de 80 blessés parmi les forces de sécurité. Le chef du Hezbollah, Naim Qassem, affirme que la mobilisation se poursuivra.",
+   "source": "France 24",
+   "theme": "Moyen-Orient · Liban · Manifestations",
+   "url": "https://www.france24.com/en/middle-east/20261206-hezbollah-supporters-block-beirut-airport-route-amid-government-clashes",
+   "autres": [
+    {
+     "source": "Al-Monitor",
+     "url": "https://www.al-monitor.com/originals/2026/12/lebanon-hezbollah-protests-spread-pm-cancels-qatar-visit-berri-keeps-distance"
+    },
+    {
+     "source": "Al Jazeera",
+     "url": "https://aljazeera.com/news/2026/12/4/grenade-attack-injures-lebanese-soldiers-amid-hezbollah-protests"
+    }
+   ],
+   "acces": "ouvert"
+  }
+ ]
+}
