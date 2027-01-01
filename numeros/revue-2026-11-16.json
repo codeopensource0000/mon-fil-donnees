@@ -20,7 +20,8 @@
      "url": "https://www.kyivpost.com/post/90115"
     }
    ],
-   "acces": "ouvert"
+   "acces": "ouvert",
+   "langue": "EN"
   },
   {
    "id": "revue-2026-11-16-02",
@@ -39,7 +40,8 @@
      "url": "https://www.bernama.com/en/world/news.php?id=2634960"
     }
    ],
-   "acces": "ouvert"
+   "acces": "ouvert",
+   "langue": "EN"
   },
   {
    "id": "revue-2026-11-16-03",
@@ -58,7 +60,8 @@
      "url": "https://newsaf.cgtn.com/news/2026-11-15/South-Sudan-pushes-general-elections-to-February-2027-1S4rZynRmZq/p.html"
     }
    ],
-   "acces": "ouvert"
+   "acces": "ouvert",
+   "langue": "EN"
   },
   {
    "id": "revue-2026-11-16-04",
@@ -73,7 +76,8 @@
      "url": "https://www.aa.com.tr/en/world/morning-briefing-nov-15-2026/4125489"
     }
    ],
-   "acces": "indetermine"
+   "acces": "indetermine",
+   "langue": "EN"
   },
   {
    "id": "revue-2026-11-16-05",
@@ -92,7 +96,8 @@
      "url": "https://www.riotimesonline.com/latin-american-pulse-for-monday-november-16-2026"
     }
    ],
-   "acces": "ouvert"
+   "acces": "ouvert",
+   "langue": "EN"
   },
   {
    "id": "revue-2026-11-16-06",
@@ -111,7 +116,8 @@
      "url": "https://hrw.org/news/2026/11/11/letter-to-philippine-president-on-upcoming-asean-meetings-and-myanmar"
     }
    ],
-   "acces": "ouvert"
+   "acces": "ouvert",
+   "langue": "EN"
   },
   {
    "id": "revue-2026-11-16-07",
@@ -130,7 +136,8 @@
      "url": "https://estonianworld.com/security/estonia-plans-to-close-its-road-crossings-with-russia-after-an-attack-on-drone-maker-threod/"
     }
    ],
-   "acces": "ouvert"
+   "acces": "ouvert",
+   "langue": "EN"
   },
   {
    "id": "revue-2026-11-16-08",
@@ -149,7 +156,8 @@
      "url": "https://www.newarab.com/news/eisenkot-says-netanyahu-cannot-stay-office-minute-longer"
     }
    ],
-   "acces": "ouvert"
+   "acces": "ouvert",
+   "langue": "EN"
   }
  ]
 }

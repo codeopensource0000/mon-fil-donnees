@@ -11,7 +11,8 @@
    "theme": "Énergie · Stockage sodium-ion",
    "url": "https://cnevpost.com/2026/12/10/catl-begins-batch-production-sodium-ion-energy-storage-systems/",
    "autres": [],
-   "acces": "ouvert"
+   "acces": "ouvert",
+   "langue": "EN"
   },
   {
    "id": "carnet-2027-01-01-02",
@@ -21,7 +22,8 @@
    "theme": "Industrie · Fours et refroidissement",
    "url": "https://www.ornl.gov/news/rapid-automated-cooling-system-speeds-neutron-experiments/",
    "autres": [],
-   "acces": "ouvert"
+   "acces": "ouvert",
+   "langue": "EN"
   },
   {
    "id": "carnet-2027-01-01-03",
@@ -31,7 +33,8 @@
    "theme": "Numérique · Logiciel libre et maintenance",
    "url": "https://www.informatiquenews.fr/europe-linux-dinum-logiciel-libre-maintenance-307808",
    "autres": [],
-   "acces": "ouvert"
+   "acces": "ouvert",
+   "langue": "FR"
   },
   {
    "id": "carnet-2027-01-01-04",
@@ -41,7 +44,8 @@
    "theme": "Vivant · Conception de protéines",
    "url": "https://www.nature.com/articles/s41586-026-11398-3",
    "autres": [],
-   "acces": "a_verifier"
+   "acces": "a_verifier",
+   "langue": "EN"
   },
   {
    "id": "carnet-2027-01-01-05",
@@ -51,7 +55,8 @@
    "theme": "Automobile · Batteries tout solide",
    "url": "https://carnewschina.com/2026/12/25/gac-solid-state-battery-drops-2026-target/",
    "autres": [],
-   "acces": "ouvert"
+   "acces": "ouvert",
+   "langue": "EN"
   }
  ]
 }

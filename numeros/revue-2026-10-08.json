@@ -20,7 +20,8 @@
      "url": "https://tvpworld.com/95797795/ukraine-2-dead-in-kyiv-as-russia-launches-massive-strike"
     }
    ],
-   "acces": "ouvert"
+   "acces": "ouvert",
+   "langue": "EN"
   },
   {
    "id": "revue-2026-10-08-02",
@@ -39,7 +40,8 @@
      "url": "https://www.bostonglobe.com/2026/10/06/world/kenya-ebola-case/"
     }
    ],
-   "acces": "ouvert"
+   "acces": "ouvert",
+   "langue": "EN"
   },
   {
    "id": "revue-2026-10-08-03",
@@ -58,7 +60,8 @@
      "url": "https://www.aljazeera.com/news/2026/10/7/oman-evacuates-injured-crew-from-attacked-tanker-in-strait-of-hormuz"
     }
    ],
-   "acces": "ouvert"
+   "acces": "ouvert",
+   "langue": "EN"
   },
   {
    "id": "revue-2026-10-08-04",
@@ -77,7 +80,8 @@
      "url": "https://capitalfm.africa/nigeria-mourns-as-32-killed-in-military-plane-crash/"
     }
    ],
-   "acces": "ouvert"
+   "acces": "ouvert",
+   "langue": "EN"
   },
   {
    "id": "revue-2026-10-08-05",
@@ -96,7 +100,8 @@
      "url": "https://www.periodicocubano.com/nueva-ley-de-migracion-deja-en-manos-del-minint-quien-entra-y-quien-sale-de-cuba/"
     }
    ],
-   "acces": "ouvert"
+   "acces": "ouvert",
+   "langue": "ES"
   },
   {
    "id": "revue-2026-10-08-06",
@@ -115,7 +120,8 @@
      "url": "https://bernama.com/en/world/news.php?id=2616246"
     }
    ],
-   "acces": "ouvert"
+   "acces": "ouvert",
+   "langue": "EN"
   },
   {
    "id": "revue-2026-10-08-07",
@@ -134,7 +140,8 @@
      "url": "https://citizen.digital/article/israel-orders-closure-of-uk-consulate-in-jerusalem-over-settlement-sanctions-n389808"
     }
    ],
-   "acces": "ouvert"
+   "acces": "ouvert",
+   "langue": "EN"
   },
   {
    "id": "revue-2026-10-08-08",
@@ -153,7 +160,8 @@
      "url": "https://www.denvergazette.com/2026/10/06/houthis-strike-two-airports-in-saudi-arabia/"
     }
    ],
-   "acces": "ouvert"
+   "acces": "ouvert",
+   "langue": "EN"
   }
  ]
 }

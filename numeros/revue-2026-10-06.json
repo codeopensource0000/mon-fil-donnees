@@ -20,7 +20,8 @@
      "url": "https://larepublica.pe/mundo/2026/10/05/pedro-sanchez-convoca-elecciones-anticipadas-en-espana-tras-el-rechazo-de-la-oposicion-a-su-reforma-de-vivienda-443240"
     }
    ],
-   "acces": "ouvert"
+   "acces": "ouvert",
+   "langue": "ES"
   },
   {
    "id": "revue-2026-10-06-02",
@@ -43,7 +44,8 @@
      "url": "https://www.elimparcial.com/mundo/2026/10/05/ejercito-de-estados-unidos-ataca-presunta-narcolancha-en-el-mar-caribe-y-reporta-4-muertos-no-mostro-pruebas-publicas-de-que-llevara-droga/"
     }
    ],
-   "acces": "ouvert"
+   "acces": "ouvert",
+   "langue": "EN"
   },
   {
    "id": "revue-2026-10-06-03",
@@ -62,7 +64,8 @@
      "url": "https://www.irishtimes.com/world/middle-east/2026/10/05/mystery-death-at-russian-plague-research-institute-sparks-quarantine-measures-across-siberia/"
     }
    ],
-   "acces": "ouvert"
+   "acces": "ouvert",
+   "langue": "EN"
   },
   {
    "id": "revue-2026-10-06-04",
@@ -81,7 +84,8 @@
      "url": "https://chimpreports.com/tshisekedi-pledges-compensation-after-deadly-incident-with-congo-brazzaville-forces/"
     }
    ],
-   "acces": "ouvert"
+   "acces": "ouvert",
+   "langue": "FR"
   },
   {
    "id": "revue-2026-10-06-05",
@@ -100,7 +104,8 @@
      "url": "https://www.infobae.com/america/agencias/2026/10/05/la-oposicion-gana-dos-ciudades-principales-de-paraguay-segun-datos-preliminares/"
     }
    ],
-   "acces": "ouvert"
+   "acces": "ouvert",
+   "langue": "ES"
   },
   {
    "id": "revue-2026-10-06-06",
@@ -119,7 +124,8 @@
      "url": "https://lepetitjournal.com/thailande/actualites/inondations-thailande-bangkok-29-regions-sous-eau-gouvernement-sous-pression-454741"
     }
    ],
-   "acces": "ouvert"
+   "acces": "ouvert",
+   "langue": "EN"
   },
   {
    "id": "revue-2026-10-06-07",
@@ -138,7 +144,8 @@
      "url": "https://www.scmp.com/news/china/diplomacy/article/3369828/france-germany-call-new-weapon-allowing-immediate-cut-china-eu-market"
     }
    ],
-   "acces": "ouvert"
+   "acces": "ouvert",
+   "langue": "EN"
   },
   {
    "id": "revue-2026-10-06-08",
@@ -161,7 +168,8 @@
      "url": "https://www.aljazeera.com/news/2026/10/4/iran-says-strait-of-hormuz-to-remain-closed-until-us-meets-conditions"
     }
    ],
-   "acces": "ouvert"
+   "acces": "ouvert",
+   "langue": "EN"
   }
  ]
 }

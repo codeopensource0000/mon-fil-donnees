@@ -11,7 +11,8 @@
    "theme": "Agriculture · Robots légers",
    "url": "https://www.uni-muenster.de/news/view.php?cmdid=15737&lang=en",
    "autres": [],
-   "acces": "ouvert"
+   "acces": "ouvert",
+   "langue": "EN"
   },
   {
    "id": "carnet-2026-11-22-02",
@@ -21,7 +22,8 @@
    "theme": "Astronomie · Relevés du ciel",
    "url": "https://observatoiredeparis.psl.eu/euclid-dr1-foundation-first.html",
    "autres": [],
-   "acces": "ouvert"
+   "acces": "ouvert",
+   "langue": "FR"
   },
   {
    "id": "carnet-2026-11-22-03",
@@ -31,7 +33,8 @@
    "theme": "Fabrication · Projection à froid",
    "url": "https://www.esa.int/media/first-prometheus-hot-fire-with-newly-produced-combustion-chamber",
    "autres": [],
-   "acces": "ouvert"
+   "acces": "ouvert",
+   "langue": "EN"
   },
   {
    "id": "carnet-2026-11-22-04",
@@ -41,7 +44,8 @@
    "theme": "Instrumentation · RMN de surface",
    "url": "https://www.ens-lyon.fr/actualite/recherche/caracteriser-la-surface-des-materiaux-sans-lalterer",
    "autres": [],
-   "acces": "indetermine"
+   "acces": "indetermine",
+   "langue": "FR"
   },
   {
    "id": "carnet-2026-11-22-05",
@@ -51,7 +55,8 @@
    "theme": "Nucléaire · Stockage à sec",
    "url": "https://interestingengineering.com/energy/10000-hours-degrades-aluminum-nuclear-fuel-casks",
    "autres": [],
-   "acces": "payant"
+   "acces": "payant",
+   "langue": "EN"
   },
   {
    "id": "carnet-2026-11-22-06",
@@ -61,7 +66,8 @@
    "theme": "Maritime · Batteries de navires",
    "url": "https://electrive.com/2026/11/17/ayk-energy-expands-business-with-large-marine-battery-systems",
    "autres": [],
-   "acces": "ouvert"
+   "acces": "ouvert",
+   "langue": "EN"
   },
   {
    "id": "carnet-2026-11-22-v1",
@@ -71,7 +77,8 @@
    "theme": "Génie civil · Isolation parasismique",
    "url": "https://www.youtube.com/watch?v=qt2j2gn0yWc",
    "autres": [],
-   "acces": "ouvert"
+   "acces": "ouvert",
+   "langue": "EN"
   },
   {
    "id": "carnet-2026-11-22-v2",
@@ -81,7 +88,8 @@
    "theme": "Eau · Barrages",
    "url": "https://www.youtube.com/watch?v=J7ieKmP96Hc",
    "autres": [],
-   "acces": "ouvert"
+   "acces": "ouvert",
+   "langue": "EN"
   }
  ]
 }

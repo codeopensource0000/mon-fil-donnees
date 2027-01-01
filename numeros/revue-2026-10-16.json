@@ -24,7 +24,8 @@
      "url": "https://www.washingtontimes.com/news/2026/oct/15/ukraine-abandons-truce-attacks-russian-oil-refinery-zelenskyy-says/"
     }
    ],
-   "acces": "ouvert"
+   "acces": "ouvert",
+   "langue": "EN"
   },
   {
    "id": "revue-2026-10-16-02",
@@ -43,7 +44,8 @@
      "url": "https://mothership.sg/2026/10/indonesia-fires-haze-one-month/"
     }
    ],
-   "acces": "ouvert"
+   "acces": "ouvert",
+   "langue": "EN"
   },
   {
    "id": "revue-2026-10-16-03",
@@ -66,7 +68,8 @@
      "url": "https://www.africanews.com/amp/2026/10/07/eritrean-troops-deploy-in-ethiopias-tigray-region-witnesses-say/"
     }
    ],
-   "acces": "ouvert"
+   "acces": "ouvert",
+   "langue": "EN"
   },
   {
    "id": "revue-2026-10-16-04",
@@ -89,7 +92,8 @@
      "url": "https://www.eastafricanherald.com/lifestyle/2026/10/14/kenya-confirms-second-ebola-case"
     }
    ],
-   "acces": "ouvert"
+   "acces": "ouvert",
+   "langue": "EN"
   },
   {
    "id": "revue-2026-10-16-05",
@@ -104,7 +108,8 @@
      "url": "https://www.riotimesonline.com/peru-security-commission-2026/"
     }
    ],
-   "acces": "indetermine"
+   "acces": "indetermine",
+   "langue": "ES"
   },
   {
    "id": "revue-2026-10-16-06",
@@ -127,7 +132,8 @@
      "url": "https://meduza.io/en/news/2026/10/13/russian-court-orders-japanese-journalist-held-on-espionage-charges"
     }
    ],
-   "acces": "ouvert"
+   "acces": "ouvert",
+   "langue": "EN"
   },
   {
    "id": "revue-2026-10-16-07",
@@ -150,7 +156,8 @@
      "url": "https://www.dawn.com/news/2037483/7-sailors-missing-after-drones-hit-two-ships-near-romania"
     }
    ],
-   "acces": "ouvert"
+   "acces": "ouvert",
+   "langue": "EN"
   },
   {
    "id": "revue-2026-10-16-08",
@@ -173,7 +180,8 @@
      "url": "https://press.un.org/en/2025/sc16159.doc.htm"
     }
    ],
-   "acces": "indetermine"
+   "acces": "indetermine",
+   "langue": "EN"
   }
  ]
 }

@@ -11,7 +11,8 @@
    "theme": "Industrie · Fonderie d'aluminium",
    "url": "https://techxplore.com/news/2026-12-solidification-aluminum-alloy-microstructures.html",
    "autres": [],
-   "acces": "ouvert"
+   "acces": "ouvert",
+   "langue": "EN"
   },
   {
    "id": "carnet-2026-12-25-02",
@@ -21,7 +22,8 @@
    "theme": "Sciences · Résonateurs acoustiques RF",
    "url": "https://techxplore.com/news/2026-12-ghz-acoustic-device-key-benchmark.html",
    "autres": [],
-   "acces": "ouvert"
+   "acces": "ouvert",
+   "langue": "EN"
   },
   {
    "id": "carnet-2026-12-25-03",
@@ -31,7 +33,8 @@
    "theme": "Santé · Électronique souple implantable",
    "url": "https://techxplore.com/news/2026-12-smart-hydrogel-implantable-bioelectronics.html",
    "autres": [],
-   "acces": "ouvert"
+   "acces": "ouvert",
+   "langue": "EN"
   },
   {
    "id": "carnet-2026-12-25-04",
@@ -41,7 +44,8 @@
    "theme": "Mobilité · eVTOL, phase de transition",
    "url": "https://www.flightglobal.com/aerospace/2026/12/eve-aces-transition-milestone-with-engineering-prototype/",
    "autres": [],
-   "acces": "ouvert"
+   "acces": "ouvert",
+   "langue": "EN"
   },
   {
    "id": "carnet-2026-12-25-05",
@@ -51,7 +55,8 @@
    "theme": "Industrie · Construction en plastique recyclé",
    "url": "https://techxplore.com/news/2026-12-plastic-blocks-industrial-scale.html",
    "autres": [],
-   "acces": "ouvert"
+   "acces": "ouvert",
+   "langue": "EN"
   },
   {
    "id": "carnet-2026-12-25-06",
@@ -61,7 +66,8 @@
    "theme": "Espace · Voyager 1",
    "url": "https://science.nasa.gov/blogs/voyager/2026/12/22/nasas-voyager-1-returns-science-data-to-earth-again/",
    "autres": [],
-   "acces": "ouvert"
+   "acces": "ouvert",
+   "langue": "EN"
   },
   {
    "id": "carnet-2026-12-25-v1",
@@ -71,7 +77,8 @@
    "theme": "Énergie · Enrichissement de l'uranium",
    "url": "https://www.youtube.com/watch?v=Cirg1NmGaKU",
    "autres": [],
-   "acces": "ouvert"
+   "acces": "ouvert",
+   "langue": "FR"
   },
   {
    "id": "carnet-2026-12-25-v2",
@@ -81,7 +88,8 @@
    "theme": "Physique · Grands instruments",
    "url": "https://www.youtube.com/watch?v=kax3mKAJfIg",
    "autres": [],
-   "acces": "ouvert"
+   "acces": "ouvert",
+   "langue": "FR"
   }
  ]
 }

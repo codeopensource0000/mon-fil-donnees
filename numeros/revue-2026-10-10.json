@@ -24,7 +24,8 @@
      "url": "https://www.thenews.com.pk/amp/1419354-panama-earthquake-76-magnitude-quake-sparks-tsunami-alerts-across-central-america"
     }
    ],
-   "acces": "ouvert"
+   "acces": "ouvert",
+   "langue": "EN"
   },
   {
    "id": "revue-2026-10-10-02",
@@ -47,7 +48,8 @@
      "url": "https://www.bangkokpost.com/world/3334374/eritrea-and-ethiopia-trade-barbs-as-tigray-rebels-retreat"
     }
    ],
-   "acces": "ouvert"
+   "acces": "ouvert",
+   "langue": "EN"
   },
   {
    "id": "revue-2026-10-10-03",
@@ -70,7 +72,8 @@
      "url": "https://en.ara.cat/international/at-least-33-dead-in-russian-bombing-against-two-buses-in-kramatorsk_1_5873310.html"
     }
    ],
-   "acces": "ouvert"
+   "acces": "ouvert",
+   "langue": "EN"
   },
   {
    "id": "revue-2026-10-10-04",
@@ -89,7 +92,8 @@
      "url": "https://camerounactuel.com/crise-postelectorale-au-cameroun-66-condamnes-apres-pres-dun-an-de-detention-dautres-toujours-en-attente-de-jugement/"
     }
    ],
-   "acces": "ouvert"
+   "acces": "ouvert",
+   "langue": "FR"
   },
   {
    "id": "revue-2026-10-10-05",
@@ -108,7 +112,8 @@
      "url": "https://www.noovo.info/nouvelles/politique/elections-quebec/article/le-pq-formera-un-gouvernement-minoritaire-5-points-a-retenir-des-elections/"
     }
    ],
-   "acces": "ouvert"
+   "acces": "ouvert",
+   "langue": "EN"
   },
   {
    "id": "revue-2026-10-10-06",
@@ -131,7 +136,8 @@
      "url": "https://english.aaj.tv/news/330475711/trump-administration-opens-direct-talks-with-myanmars-military-government"
     }
    ],
-   "acces": "ouvert"
+   "acces": "ouvert",
+   "langue": "EN"
   },
   {
    "id": "revue-2026-10-10-07",
@@ -154,7 +160,8 @@
      "url": "https://www.parismatch.be/actualites/societe/2026/10/08/manifestation-nationale-de-ce-vendredi-9-et-greve-du-lundi-12-octobre-voici-les-perturbations-prevues-UYOXOP5T35FNHJWH26HMKJXTMQ/"
     }
    ],
-   "acces": "ouvert"
+   "acces": "ouvert",
+   "langue": "EN"
   },
   {
    "id": "revue-2026-10-10-08",
@@ -177,7 +184,8 @@
      "url": "https://www.aljazeera.com/news/2026/8/31/pakistan-saudi-arabia-turkiye-meet-whats-next-for-their-defence-pact"
     }
    ],
-   "acces": "ouvert"
+   "acces": "ouvert",
+   "langue": "EN"
   }
  ]
 }

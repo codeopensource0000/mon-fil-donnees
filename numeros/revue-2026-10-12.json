@@ -24,7 +24,8 @@
      "url": "https://www.business-standard.com/amp/world-news/pak-president-declares-emergency-in-kpk-provincial-govt-ceases-to-exist-126101100293_1.html"
     }
    ],
-   "acces": "ouvert"
+   "acces": "ouvert",
+   "langue": "EN"
   },
   {
    "id": "revue-2026-10-12-02",
@@ -47,7 +48,8 @@
      "url": "https://www.cbc.ca/news/world/migrant-boat-capsizes-djibouti-9.7377625"
     }
    ],
-   "acces": "ouvert"
+   "acces": "ouvert",
+   "langue": "EN"
   },
   {
    "id": "revue-2026-10-12-03",
@@ -66,7 +68,8 @@
      "url": "https://www.aljazeera.com/news/2026/10/11/hormuz-attacks-intensify-as-efforts-to-end-war-on-iran-stall"
     }
    ],
-   "acces": "ouvert"
+   "acces": "ouvert",
+   "langue": "EN"
   },
   {
    "id": "revue-2026-10-12-04",
@@ -85,7 +88,8 @@
      "url": "https://www.pbs.org/newshour/world/watch-live-winner-of-the-2026-nobel-peace-prize-is"
     }
    ],
-   "acces": "ouvert"
+   "acces": "ouvert",
+   "langue": "EN"
   },
   {
    "id": "revue-2026-10-12-05",
@@ -104,7 +108,8 @@
      "url": "https://www.thenassauguardian.com/lifestyles/paho-urges-countries-to-strengthen-vaccination-and-surveillance-amid-rising-measles-cases-in-the-americas/article_212d9b58-6f76-4c9b-9bf7-9c1b7cbf150f.html"
     }
    ],
-   "acces": "ouvert"
+   "acces": "ouvert",
+   "langue": "EN"
   },
   {
    "id": "revue-2026-10-12-06",
@@ -123,7 +128,8 @@
      "url": "https://kuwaittimes.com/article/48947/world/nepal-flood-toll-climbs-to-903-dead-4247-missing/"
     }
    ],
-   "acces": "ouvert"
+   "acces": "ouvert",
+   "langue": "EN"
   },
   {
    "id": "revue-2026-10-12-07",
@@ -138,7 +144,8 @@
      "url": "https://english.radio.cz/five-candidates-make-czech-senate-first-round-elections-8899654"
     }
    ],
-   "acces": "ouvert"
+   "acces": "ouvert",
+   "langue": "EN"
   },
   {
    "id": "revue-2026-10-12-08",
@@ -157,7 +164,8 @@
      "url": "https://www.opb.org/article/2026/07/10/despite-a-ceasefire-israel-controls-nearly-70percent-of-gaza/"
     }
    ],
-   "acces": "indetermine"
+   "acces": "indetermine",
+   "langue": "EN"
   }
  ]
 }

@@ -24,7 +24,8 @@
      "url": "https://www.rte.ie/news/ukraine/2026/1019/1595909-ukraine-russia/"
     }
    ],
-   "acces": "ouvert"
+   "acces": "ouvert",
+   "langue": "EN"
   },
   {
    "id": "revue-2026-10-19-02",
@@ -47,7 +48,8 @@
      "url": "https://www.hurriyetdailynews.com/houthi-attack-on-aden-presidential-palace-kills-five-228200"
     }
    ],
-   "acces": "ouvert"
+   "acces": "ouvert",
+   "langue": "EN"
   },
   {
    "id": "revue-2026-10-19-03",
@@ -62,7 +64,8 @@
      "url": "https://www.aljazeera.com/video/newsfeed/2026/10/18/at-least-19-dead-in-stampede-at-kolkata-hindu-festival"
     }
    ],
-   "acces": "ouvert"
+   "acces": "ouvert",
+   "langue": "EN"
   },
   {
    "id": "revue-2026-10-19-04",
@@ -81,7 +84,8 @@
      "url": "https://afrique.le360.ma/politique/la-somalie-annonce-la-presidentielle-le-15-mai-2027-dans-un-paysage-politique-fragmente_THXC7LIDKFFY5OWEGX3JVOGRFI/"
     }
    ],
-   "acces": "ouvert"
+   "acces": "ouvert",
+   "langue": "EN"
   },
   {
    "id": "revue-2026-10-19-05",
@@ -100,7 +104,8 @@
      "url": "https://www.infobae.com/america/agencias/2026/10/18/canada-confirma-victimas-mortales-por-un-gran-incendio-en-la-base-militar-de-alberta/"
     }
    ],
-   "acces": "ouvert"
+   "acces": "ouvert",
+   "langue": "EN"
   },
   {
    "id": "revue-2026-10-19-06",
@@ -119,7 +124,8 @@
      "url": "https://www.aljazeera.com/news/2026/9/1/toxic-haze-from-indonesian-fires-chokes-malaysian-borneo"
     }
    ],
-   "acces": "ouvert"
+   "acces": "ouvert",
+   "langue": "EN"
   },
   {
    "id": "revue-2026-10-19-07",
@@ -142,7 +148,8 @@
      "url": "https://meduza.io/en/news/2026/09/09/serbian-president-aleksandar-vucic-says-early-parliamentary-elections-will-be-held-on-october-25-more-than-a-year-ahead-of-schedule"
     }
    ],
-   "acces": "ouvert"
+   "acces": "ouvert",
+   "langue": "EN"
   },
   {
    "id": "revue-2026-10-19-08",
@@ -157,7 +164,8 @@
      "url": "https://www.worldbank.org/en/news/press-release/2025/11/19/syria-world-bank-group-confirms-reengagement-plans-and-support-for-recovery"
     }
    ],
-   "acces": "indetermine"
+   "acces": "indetermine",
+   "langue": "EN"
   }
  ]
 }

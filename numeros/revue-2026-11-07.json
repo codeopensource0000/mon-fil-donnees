@@ -24,7 +24,8 @@
      "url": "https://www.news4jax.com/business/2026/11/03/paraguay-seizes-major-digital-bank-tied-to-president-leaving-millions-of-customers-in-limbo/"
     }
    ],
-   "acces": "ouvert"
+   "acces": "ouvert",
+   "langue": "EN"
   },
   {
    "id": "revue-2026-11-07-02",
@@ -43,7 +44,8 @@
      "url": "https://dailypioneer.com/world/is-linked-militants-kill-33-in-congo-says-civil-society"
     }
    ],
-   "acces": "a_verifier"
+   "acces": "a_verifier",
+   "langue": "EN"
   },
   {
    "id": "revue-2026-11-07-03",
@@ -62,7 +64,8 @@
      "url": "https://kuwaittimes.com/article/52846/world/bulgarian-president-iotova-wins-runoff-by-wide-margin/"
     }
    ],
-   "acces": "ouvert"
+   "acces": "ouvert",
+   "langue": "EN"
   },
   {
    "id": "revue-2026-11-07-04",
@@ -81,7 +84,8 @@
      "url": "https://clubofmozambique.com/news/tanzania-opposition-leader-lissu-acquitted-of-treason-but-sentenced-to-four-years-in-prison-for-incitement-watch/"
     }
    ],
-   "acces": "a_verifier"
+   "acces": "a_verifier",
+   "langue": "EN"
   },
   {
    "id": "revue-2026-11-07-05",
@@ -100,7 +104,8 @@
      "url": "https://kuwaittimes.com/article/52849/world/bangladesh-garment-workers-clash-with-police-over-pay/"
     }
    ],
-   "acces": "ouvert"
+   "acces": "ouvert",
+   "langue": "EN"
   },
   {
    "id": "revue-2026-11-07-06",
@@ -119,7 +124,8 @@
      "url": "https://euobserver.com/246021/belgian-parliament-to-vote-on-divisive-new-law-allowing-police-raids-on-peoples-homes-if-they-are-suspected-of-harbouring-an-undocumented-migrant/"
     }
    ],
-   "acces": "ouvert"
+   "acces": "ouvert",
+   "langue": "EN"
   },
   {
    "id": "revue-2026-11-07-07",
@@ -138,7 +144,8 @@
      "url": "https://www.nbcnews.com/world/yemen/airstrikes-market-southwestern-yemen-kill-least-30-houthis-say-rcna607908"
     }
    ],
-   "acces": "ouvert"
+   "acces": "ouvert",
+   "langue": "EN"
   }
  ]
 }

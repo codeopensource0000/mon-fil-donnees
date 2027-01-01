@@ -24,7 +24,8 @@
      "url": "https://www.newarab.com/news/egypt-attacks-sudanese-gold-miners-fears-grow-al-obeid"
     }
    ],
-   "acces": "ouvert"
+   "acces": "ouvert",
+   "langue": "EN"
   },
   {
    "id": "revue-2026-10-13-02",
@@ -47,7 +48,8 @@
      "url": "https://www.dailysabah.com/business/economy/war-fallout-debt-woes-to-dominate-imf-world-bank-talks-in-bangkok/amp"
     }
    ],
-   "acces": "ouvert"
+   "acces": "ouvert",
+   "langue": "EN"
   },
   {
    "id": "revue-2026-10-13-03",
@@ -70,7 +72,8 @@
      "url": "https://www.boursedirect.fr/fr/actualites/categorie/economie/la-chine-accepte-de-contenir-ses-exportations-de-vehicules-hybrides-vers-l-ue-annonce-un-commissaire-europeen-afp-d8be8b7bbeaa96139fa3266aab659e4f52f32d50"
     }
    ],
-   "acces": "ouvert"
+   "acces": "ouvert",
+   "langue": "EN"
   }
  ]
 }

@@ -11,7 +11,8 @@
    "theme": "Océan · Communication acoustique sous-marine",
    "url": "https://techxplore.com/news/2026-11-buoys-communication-link-underwater-surface.html",
    "autres": [],
-   "acces": "indetermine"
+   "acces": "indetermine",
+   "langue": "EN"
   },
   {
    "id": "carnet-2026-11-04-02",
@@ -21,7 +22,8 @@
    "theme": "Automobile · Charge rapide des batteries",
    "url": "https://techxplore.com/news/2026-11-redesigning-batteries-ultrafast-evs.html",
    "autres": [],
-   "acces": "indetermine"
+   "acces": "indetermine",
+   "langue": "EN"
   },
   {
    "id": "carnet-2026-11-04-03",
@@ -31,7 +33,8 @@
    "theme": "Dépollution · Destruction des PFAS",
    "url": "https://phys.org/news/2026-11-pfas-temperature-destruction-method.html",
    "autres": [],
-   "acces": "ouvert"
+   "acces": "ouvert",
+   "langue": "EN"
   },
   {
    "id": "carnet-2026-11-04-04",
@@ -41,7 +44,8 @@
    "theme": "Mines et métaux · Lithium des saumures",
    "url": "https://techxplore.com/news/2026-10-angstrom-scale-channels-membranes-recover.html",
    "autres": [],
-   "acces": "indetermine"
+   "acces": "indetermine",
+   "langue": "EN"
   },
   {
    "id": "carnet-2026-11-04-05",
@@ -51,7 +55,8 @@
    "theme": "Instrumentation · Télescope à neutrinos",
    "url": "https://phys.org/news/2026-11-einstein-laws-bottom-mediterranean-sea.html",
    "autres": [],
-   "acces": "ouvert"
+   "acces": "ouvert",
+   "langue": "EN"
   },
   {
    "id": "carnet-2026-11-04-06",
@@ -61,7 +66,8 @@
    "theme": "Aéronautique · Dirigeables d'inspection",
    "url": "https://spectrum.ieee.org/infrastructure-inspection-airship-hylight",
    "autres": [],
-   "acces": "ouvert"
+   "acces": "ouvert",
+   "langue": "EN"
   },
   {
    "id": "carnet-2026-11-04-v1",
@@ -71,7 +77,8 @@
    "theme": "Dépollution · Destruction des PFAS",
    "url": "https://www.youtube.com/watch?v=8-TGvcG40w8",
    "autres": [],
-   "acces": "ouvert"
+   "acces": "ouvert",
+   "langue": "EN"
   }
  ]
 }

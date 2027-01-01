@@ -24,7 +24,8 @@
      "url": "https://www.rts.ch/info/monde/2026/article/irak-la-coalition-antidjihadiste-americaine-quitte-le-pays-29371646.html"
     }
    ],
-   "acces": "ouvert"
+   "acces": "ouvert",
+   "langue": "FR"
   },
   {
    "id": "revue-2026-09-30-02",
@@ -47,7 +48,8 @@
      "url": "https://www.who.int/emergencies/disease-outbreak-news/item/2026-DON608"
     }
    ],
-   "acces": "ouvert"
+   "acces": "ouvert",
+   "langue": "FR"
   },
   {
    "id": "revue-2026-09-30-03",
@@ -70,7 +72,8 @@
      "url": "https://www.trtworld.com/article/378a59df29f9"
     }
    ],
-   "acces": "ouvert"
+   "acces": "ouvert",
+   "langue": "EN"
   },
   {
    "id": "revue-2026-09-30-04",
@@ -89,7 +92,8 @@
      "url": "https://www.dhnet.be/actu/monde/2026/09/29/premiere-historique-au-maroc-fatima-ezzahra-el-mansouri-nommee-cheffe-du-gouvernement-4TADCNBZWBAVBC6T4327PSBWLA/"
     }
    ],
-   "acces": "ouvert"
+   "acces": "ouvert",
+   "langue": "FR"
   },
   {
    "id": "revue-2026-09-30-05",
@@ -108,7 +112,8 @@
      "url": "https://www.aljazeera.com/news/2026/9/22/brazil-election-lula-and-flavio-bolsonaro-tied-in-latest-polls"
     }
    ],
-   "acces": "ouvert"
+   "acces": "ouvert",
+   "langue": "EN"
   },
   {
    "id": "revue-2026-09-30-06",
@@ -127,7 +132,8 @@
      "url": "https://www.koreajoongangdaily.com/korea/south-calls-for-north-to-halt-border-fortification-after-dmz-mine-blastnbspnbsp/12898077"
     }
    ],
-   "acces": "ouvert"
+   "acces": "ouvert",
+   "langue": "EN"
   },
   {
    "id": "revue-2026-09-30-07",
@@ -146,7 +152,8 @@
      "url": "https://www.voiceofemirates.com/en/news/2026/09/29/widespread-public-sector-strikes-in-france-challenge-wage-policies-ahead-of-2027-budget/"
     }
    ],
-   "acces": "ouvert"
+   "acces": "ouvert",
+   "langue": "FR"
   },
   {
    "id": "revue-2026-09-30-08",
@@ -165,7 +172,8 @@
      "url": "https://iranwire.com/en/news/158298-reuters-tehran-receives-us-response-to-seven-day-plan-via-qatari-mediators/"
     }
    ],
-   "acces": "ouvert"
+   "acces": "ouvert",
+   "langue": "EN"
   }
  ]
 }

@@ -20,7 +20,8 @@
      "url": "https://www.foxnews.com/live-news/us-iran-war-peace-trump-talks-latest-october-1"
     }
    ],
-   "acces": "ouvert"
+   "acces": "ouvert",
+   "langue": "EN"
   },
   {
    "id": "revue-2026-10-03-02",
@@ -39,7 +40,8 @@
      "url": "https://sudantribune.com/article/319476"
     }
    ],
-   "acces": "indetermine"
+   "acces": "indetermine",
+   "langue": "EN"
   },
   {
    "id": "revue-2026-10-03-03",
@@ -58,7 +60,8 @@
      "url": "https://www.cbc.ca/news/politics/west-coast-pipeline-national-interest-9.7365037"
     }
    ],
-   "acces": "ouvert"
+   "acces": "ouvert",
+   "langue": "EN"
   },
   {
    "id": "revue-2026-10-03-04",
@@ -77,7 +80,8 @@
      "url": "https://www.arise.tv/nigeria-us-sign-minerals-deal-to-unlock-700bn-investment/"
     }
    ],
-   "acces": "ouvert"
+   "acces": "ouvert",
+   "langue": "EN"
   },
   {
    "id": "revue-2026-10-03-05",
@@ -96,7 +100,8 @@
      "url": "https://elmercurio.com.ec/?p=1282576"
     }
    ],
-   "acces": "indetermine"
+   "acces": "indetermine",
+   "langue": "EN"
   },
   {
    "id": "revue-2026-10-03-06",
@@ -115,7 +120,8 @@
      "url": "https://www.pravda.com.ua/eng/news/2026/09/28/8055426/index.amp"
     }
    ],
-   "acces": "ouvert"
+   "acces": "ouvert",
+   "langue": "EN"
   },
   {
    "id": "revue-2026-10-03-07",
@@ -134,7 +140,8 @@
      "url": "https://europeanwesternbalkans.com/2026/09/04/ethnic-division-and-polarization-to-dominate-electoral-campaign-in-bosnia-and-herzegovina/"
     }
    ],
-   "acces": "ouvert"
+   "acces": "ouvert",
+   "langue": "EN"
   },
   {
    "id": "revue-2026-10-03-08",
@@ -153,7 +160,8 @@
      "url": "https://www.timesofisrael.com/facing-ban-from-high-court-balads-abou-shahadeh-ends-election-candidacy"
     }
    ],
-   "acces": "ouvert"
+   "acces": "ouvert",
+   "langue": "EN"
   }
  ]
 }

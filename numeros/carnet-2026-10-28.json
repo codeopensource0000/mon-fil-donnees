@@ -11,7 +11,8 @@
    "theme": "Énergie · Stockage par batteries",
    "url": "https://www.connaissancedesenergies.org/afp/le-plus-grand-site-de-stockage-delectricite-par-batteries-en-france-inaugure-pres-de-reims-261001",
    "autres": [],
-   "acces": "ouvert"
+   "acces": "ouvert",
+   "langue": "FR"
   },
   {
    "id": "carnet-2026-10-28-02",
@@ -21,7 +22,8 @@
    "theme": "Matériaux · Laboratoire autonome",
    "url": "https://phys.org/news/2026-10-ai-powered-robotic-laboratory-paves.html",
    "autres": [],
-   "acces": "ouvert"
+   "acces": "ouvert",
+   "langue": "EN"
   },
   {
    "id": "carnet-2026-10-28-03",
@@ -31,7 +33,8 @@
    "theme": "Mobilité · Détection de drones",
    "url": "https://techxplore.com/news/2026-10-stealthy-tech-drones.html",
    "autres": [],
-   "acces": "indetermine"
+   "acces": "indetermine",
+   "langue": "EN"
   },
   {
    "id": "carnet-2026-10-28-04",
@@ -41,7 +44,8 @@
    "theme": "Vivant · Enzymes de la photosynthèse",
    "url": "https://phys.org/news/2026-10-climate-resilient-crops-mind-tackles.html",
    "autres": [],
-   "acces": "ouvert"
+   "acces": "ouvert",
+   "langue": "EN"
   },
   {
    "id": "carnet-2026-10-28-05",
@@ -51,7 +55,8 @@
    "theme": "Instruments · Nez électronique",
    "url": "https://phys.org/news/2026-10-electronic-nose-police-dogs.html",
    "autres": [],
-   "acces": "indetermine"
+   "acces": "indetermine",
+   "langue": "EN"
   },
   {
    "id": "carnet-2026-10-28-06",
@@ -61,7 +66,8 @@
    "theme": "Espace · Fabrication en orbite",
    "url": "https://spectrum.ieee.org/zblan-fiber-optic-cables-iss",
    "autres": [],
-   "acces": "ouvert"
+   "acces": "ouvert",
+   "langue": "EN"
   },
   {
    "id": "carnet-2026-10-28-v1",
@@ -71,7 +77,8 @@
    "theme": "Énergie · Stockage par batteries",
    "url": "https://www.youtube.com/watch?v=Q_3HIVWxJCw",
    "autres": [],
-   "acces": "ouvert"
+   "acces": "ouvert",
+   "langue": "EN"
   },
   {
    "id": "carnet-2026-10-28-v2",
@@ -81,7 +88,8 @@
    "theme": "Mobilité · Détection de drones",
    "url": "https://www.youtube.com/watch?v=PXRK_T-4Hh8",
    "autres": [],
-   "acces": "ouvert"
+   "acces": "ouvert",
+   "langue": "EN"
   }
  ]
 }

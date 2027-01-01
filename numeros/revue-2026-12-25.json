@@ -24,7 +24,8 @@
      "url": "https://fr.apanews.net/security/libye-le-haut-conseil-detat-rejette-la-nomination-de-saddam-haftar-a-la-tete-de-larmee/"
     }
    ],
-   "acces": "ouvert"
+   "acces": "ouvert",
+   "langue": "EN"
   },
   {
    "id": "revue-2026-12-25-02",
@@ -43,7 +44,8 @@
      "url": "https://kyivindependent.com/russia-confirms-ceasefire-for-christmas-new-year-holidays/"
     }
    ],
-   "acces": "ouvert"
+   "acces": "ouvert",
+   "langue": "EN"
   },
   {
    "id": "revue-2026-12-25-03",
@@ -62,7 +64,8 @@
      "url": "https://www.ochaopt.org/content/un-and-humanitarian-partners-appeal-us46-billion-assist-3-million-people-across-occupied-palestinian-territory"
     }
    ],
-   "acces": "ouvert"
+   "acces": "ouvert",
+   "langue": "EN"
   },
   {
    "id": "revue-2026-12-25-04",
@@ -81,7 +84,8 @@
      "url": "https://www.ecdc.europa.eu/en/public-health-events/2026-eip-00026/2026-12-17"
     }
    ],
-   "acces": "ouvert"
+   "acces": "ouvert",
+   "langue": "EN"
   },
   {
    "id": "revue-2026-12-25-05",
@@ -104,7 +108,8 @@
      "url": "https://www.newtimes.co.rw/article/41430/news/international/at-least-31-killed-100-injured-in-peru-mudslide/amp"
     }
    ],
-   "acces": "ouvert"
+   "acces": "ouvert",
+   "langue": "EN"
   },
   {
    "id": "revue-2026-12-25-06",
@@ -123,7 +128,8 @@
      "url": "https://www.dawn.com/news/2053283/bangladesh-ex-pm-hasina-to-return-home-saturday-via-land-aide"
     }
    ],
-   "acces": "ouvert"
+   "acces": "ouvert",
+   "langue": "EN"
   },
   {
    "id": "revue-2026-12-25-07",
@@ -142,7 +148,8 @@
      "url": "https://www.parismatch.be/actualites/monde/2026/12/23/lelection-presidentielle-en-france-naura-pas-lieu-aux-dates-prevues-voici-les-changements-annonces-33MTVJYLZFCSNGGZT5AB3FYUYA/"
     }
    ],
-   "acces": "ouvert"
+   "acces": "ouvert",
+   "langue": "FR"
   },
   {
    "id": "revue-2026-12-25-08",
@@ -161,7 +168,8 @@
      "url": "https://alquds.com/en/posts/531634-burning-of-the-christmas-tree-in-martyrs-square-in-beirut-sparks-widespread"
     }
    ],
-   "acces": "ouvert"
+   "acces": "ouvert",
+   "langue": "EN"
   }
  ]
 }

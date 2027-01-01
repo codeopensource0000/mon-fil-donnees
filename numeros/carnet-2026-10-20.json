@@ -11,7 +11,8 @@
    "theme": "Mines & métaux · Terres rares et monazite",
    "url": "https://spectrum.ieee.org/monazite-rare-earth",
    "autres": [],
-   "acces": "ouvert"
+   "acces": "ouvert",
+   "langue": "EN"
   },
   {
    "id": "carnet-2026-10-20-02",
@@ -21,7 +22,8 @@
    "theme": "Réseaux électriques · Variateurs de fréquence",
    "url": "https://spectrum.ieee.org/variable-frequency-drives",
    "autres": [],
-   "acces": "ouvert"
+   "acces": "ouvert",
+   "langue": "EN"
   },
   {
    "id": "carnet-2026-10-20-03",
@@ -31,7 +33,8 @@
    "theme": "Drones · Pilotage autonome par caméra",
    "url": "https://www.futura-sciences.com/tech/actualites/intelligence-artificielle-presque-aveugle-imbattable-drone-ia-surpasse-champions-monde-prefigure-revolution-militaire-138679/",
    "autres": [],
-   "acces": "ouvert"
+   "acces": "ouvert",
+   "langue": "FR"
   },
   {
    "id": "carnet-2026-10-20-04",
@@ -41,7 +44,8 @@
    "theme": "Télécoms · Communication sémantique et 6G",
    "url": "https://theconversation.com/la-6g-sera-t-elle-plus-sobre-et-intelligente-que-les-generations-precedentes-291330",
    "autres": [],
-   "acces": "ouvert"
+   "acces": "ouvert",
+   "langue": "FR"
   },
   {
    "id": "carnet-2026-10-20-05",
@@ -51,7 +55,8 @@
    "theme": "Industrie · Câbles sous-marins HVDC",
    "url": "https://offshore-energy.biz/2026/10/20/uks-first-hvdc-subsea-cable-factory-opens-in-scotland",
    "autres": [],
-   "acces": "indetermine"
+   "acces": "indetermine",
+   "langue": "EN"
   },
   {
    "id": "carnet-2026-10-20-06",
@@ -61,7 +66,8 @@
    "theme": "Énergie · Géothermie améliorée",
    "url": "https://spectrum.ieee.org/fervo-cape-station-geothermal",
    "autres": [],
-   "acces": "ouvert"
+   "acces": "ouvert",
+   "langue": "EN"
   },
   {
    "id": "carnet-2026-10-20-v1",
@@ -71,7 +77,8 @@
    "theme": "Industrie · Transport en courant continu",
    "url": "https://www.youtube.com/watch?v=BhzPjGiBjMk",
    "autres": [],
-   "acces": "ouvert"
+   "acces": "ouvert",
+   "langue": "EN"
   },
   {
    "id": "carnet-2026-10-20-v2",
@@ -81,7 +88,8 @@
    "theme": "Télécoms · 6G",
    "url": "https://www.youtube.com/watch?v=70BOKA0PmdE",
    "autres": [],
-   "acces": "ouvert"
+   "acces": "ouvert",
+   "langue": "EN"
   }
  ]
 }

@@ -1,4 +1,5 @@
 """Vérifie les liens des nouveaux numéros, puis assemble articles.json, lu par l'appli."""
+import datetime
 import json
 import pathlib
 import re
@@ -7,7 +8,8 @@ import time
 from liens import tester
 
 ICI = pathlib.Path(__file__).parent
-CLES = {"id", "titre", "resume", "source", "theme", "url", "autres", "acces"}
+A_RETESTER = {"indetermine", "a_verifier"}
+CLES = {"id", "titre", "resume", "source", "theme", "langue", "url", "autres", "acces"}
 
 
 def valider(n, nom):
@@ -17,7 +19,8 @@ def valider(n, nom):
     for a in n["articles"]:
         assert set(a) <= CLES, nom + " : champ imprévu"
         assert all(isinstance(a[k], str) for k in ("id", "titre", "resume", "source", "theme", "url")), nom
-        assert a["url"].startswith("https://"), nom + " : lien non https"
+        assert re.match(r"https://[A-Za-z0-9.-]+(/|\?|$)", a["url"]), nom + " : lien refusé"
+        assert len(a["titre"]) <= 300 and len(a["resume"]) <= 2000 and len(a["url"]) <= 1000, nom + " : texte trop long"
 
 
 def controler(a):
@@ -33,11 +36,13 @@ def controler(a):
 
 
 def main():
+    recent = (datetime.date.today() - datetime.timedelta(days=14)).isoformat()
     tous = []
     for f in sorted((ICI / "numeros").glob("*.json"), key=lambda f: f.stem):
         n = json.loads(f.read_text(encoding="utf-8"))
         valider(n, f.name)
-        nouveaux = [a for a in n["articles"] if "acces" not in a]
+        datetime.date.fromisoformat(n["date"])
+        nouveaux = [a for a in n["articles"] if "acces" not in a or (a["acces"] in A_RETESTER and n["date"] >= recent)]
         for a in nouveaux:
             controler(a)
         if nouveaux:
@@ -45,7 +50,7 @@ def main():
         tous.append(n)
     tous.sort(key=lambda n: (n["date"], n["liste"]), reverse=True)
     articles = [
-        {"id": a["id"], "liste": n["liste"], "date": n["date"], **{k: a[k] for k in ("titre", "resume", "source", "theme", "url", "acces")}}
+        {"id": a["id"], "liste": n["liste"], "date": n["date"], **{k: a[k] for k in ("titre", "resume", "source", "theme", "url", "acces")}, "langue": a.get("langue", "")}
         for n in tous for a in n["articles"] if a["acces"] != "casse"
     ]
     assert articles, "liste vide"

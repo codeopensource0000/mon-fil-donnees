@@ -24,7 +24,8 @@
      "url": "https://www.aljazeera.com/news/2026/10/13/former-dr-congo-president-kabila-joins-m23-rebels-in-a-new-coalition"
     }
    ],
-   "acces": "ouvert"
+   "acces": "ouvert",
+   "langue": "FR"
   },
   {
    "id": "revue-2026-10-14-02",
@@ -43,7 +44,8 @@
      "url": "https://thehill.com/policy/international/6142689-russia-targets-ukraine-energy-ceasefire/"
     }
    ],
-   "acces": "ouvert"
+   "acces": "ouvert",
+   "langue": "EN"
   },
   {
    "id": "revue-2026-10-14-03",
@@ -66,7 +68,8 @@
      "url": "https://www.cnbc.com/2026/10/12/imf-world-bank-annual-meetings-october-bangkok-asia-.html"
     }
    ],
-   "acces": "ouvert"
+   "acces": "ouvert",
+   "langue": "EN"
   },
   {
    "id": "revue-2026-10-14-04",
@@ -85,7 +88,8 @@
      "url": "https://fr.madar.mr/mali/mali-imf-negotiations-preparation-20261009"
     }
    ],
-   "acces": "ouvert"
+   "acces": "ouvert",
+   "langue": "FR"
   },
   {
    "id": "revue-2026-10-14-05",
@@ -108,7 +112,8 @@
      "url": "https://www.riotimesonline.com/colombia-readies-protest-decree-before-rallies/"
     }
    ],
-   "acces": "ouvert"
+   "acces": "ouvert",
+   "langue": "ES"
   },
   {
    "id": "revue-2026-10-14-06",
@@ -131,7 +136,8 @@
      "url": "https://www.news4jax.com/news/2026/10/13/south-koreas-kospi-index-sinks-more-than-7-on-sell-off-of-semiconductor-shares-over-ai-boom-worries/"
     }
    ],
-   "acces": "ouvert"
+   "acces": "ouvert",
+   "langue": "EN"
   },
   {
    "id": "revue-2026-10-14-07",
@@ -150,7 +156,8 @@
      "url": "https://www.newsanyway.com/2026/10/13/burnham-sets-out-post-brexit-deal-push-ahead-of-november-eu-summit"
     }
    ],
-   "acces": "ouvert"
+   "acces": "ouvert",
+   "langue": "EN"
   },
   {
    "id": "revue-2026-10-14-08",
@@ -169,7 +176,8 @@
      "url": "https://today.lorientlejour.com/article/1550573/kurdish-pkk-militants-quit-some-camps-in-north-iraq-turkish-sources-say.html"
     }
    ],
-   "acces": "indetermine"
+   "acces": "indetermine",
+   "langue": "EN"
   }
  ]
 }

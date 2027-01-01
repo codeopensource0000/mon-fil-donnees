@@ -11,7 +11,8 @@
    "theme": "Langues · Linguistique quantitative",
    "url": "https://news.yale.edu/2026/07/23/study-uncovers-lost-golden-age-languages",
    "autres": [],
-   "acces": "ouvert"
+   "acces": "ouvert",
+   "langue": "EN"
   },
   {
    "id": "carnet-2026-09-30-02",
@@ -21,7 +22,8 @@
    "theme": "Agriculture · Bilan carbone",
    "url": "https://www.sciencedaily.com/releases/2026/09/260915232119.htm",
    "autres": [],
-   "acces": "ouvert"
+   "acces": "ouvert",
+   "langue": "EN"
   },
   {
    "id": "carnet-2026-09-30-03",
@@ -31,7 +33,8 @@
    "theme": "Architecture · Musées",
    "url": "https://www.designboom.com/architecture/peter-zumthor-fondation-beyeler-gradual-opening-basel-switzerland-wyss-museum/",
    "autres": [],
-   "acces": "ouvert"
+   "acces": "ouvert",
+   "langue": "EN"
   },
   {
    "id": "carnet-2026-09-30-04",
@@ -41,7 +44,8 @@
    "theme": "Jeux vidéo · Patrimoine",
    "url": "https://www.pocketgamer.biz/national-videogame-museum-launches-uk-wide-game-preservation-survey/",
    "autres": [],
-   "acces": "ouvert"
+   "acces": "ouvert",
+   "langue": "EN"
   },
   {
    "id": "carnet-2026-09-30-05",
@@ -51,7 +55,8 @@
    "theme": "Neurosciences · Connectomique",
    "url": "https://phys.org/news/2026-09-connectome-pursuing-fly-brain-rewired.html",
    "autres": [],
-   "acces": "indetermine"
+   "acces": "indetermine",
+   "langue": "EN"
   },
   {
    "id": "carnet-2026-09-30-06",
@@ -61,7 +66,8 @@
    "theme": "IA · Évaluation des modèles",
    "url": "https://www.engadget.com/2271626/openai-cancels-gpt-6-1-astra-release-deceptive-behavior/",
    "autres": [],
-   "acces": "ouvert"
+   "acces": "ouvert",
+   "langue": "EN"
   },
   {
    "id": "carnet-2026-09-30-07",
@@ -71,7 +77,8 @@
    "theme": "Mathématiques · Preuve formelle",
    "url": "https://www.quantamagazine.org/ai-has-solved-one-of-maths-1-million-millennium-prize-problems-20260908/",
    "autres": [],
-   "acces": "ouvert"
+   "acces": "ouvert",
+   "langue": "EN"
   }
  ]
 }

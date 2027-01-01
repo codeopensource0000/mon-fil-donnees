@@ -16,7 +16,8 @@
      "url": "https://fr.euronews.com/2026/12/15/chine-apres-le-seisme-les-sinistres-confrontes-a-des-temperatures-glaciales"
     }
    ],
-   "acces": "ouvert"
+   "acces": "ouvert",
+   "langue": "EN"
   },
   {
    "id": "revue-2026-12-16-02",
@@ -35,7 +36,8 @@
      "url": "https://fr.euronews.com/2026/12/15/au-g20-a-miami-poutine-fustige-les-sanctions-internationales-et-nie-avoir-envahi-lukraine"
     }
    ],
-   "acces": "ouvert"
+   "acces": "ouvert",
+   "langue": "EN"
   },
   {
    "id": "revue-2026-12-16-03",
@@ -50,7 +52,8 @@
      "url": "https://www.thenationalnews.com/news/mena/2026/12/13/iraqs-al-zaidi-tests-militias-resolve-with-deadline-for-jurf-al-sakhar-withdrawal/"
     }
    ],
-   "acces": "ouvert"
+   "acces": "ouvert",
+   "langue": "EN"
   },
   {
    "id": "revue-2026-12-16-04",
@@ -69,7 +72,8 @@
      "url": "https://afrique.le360.ma/societe/plusieurs-centaines-de-nomades-arabes-arrives-au-tchad-apres-leur-expulsion-du-niger_T2ZTYW7EGZG47OD5RL7BKMUSJ4/"
     }
    ],
-   "acces": "ouvert"
+   "acces": "ouvert",
+   "langue": "FR"
   },
   {
    "id": "revue-2026-12-16-05",
@@ -84,7 +88,8 @@
      "url": "https://www.eltiempo.com/colombia/cali/atentado-en-inza-cauca-el-concierto-de-feria-apagado-por-un-ataque-con-explosivos-contra-la-estacion-de-policia-3609430"
     }
    ],
-   "acces": "ouvert"
+   "acces": "ouvert",
+   "langue": "FR"
   },
   {
    "id": "revue-2026-12-16-06",
@@ -103,7 +108,8 @@
      "url": "https://www.outlookindia.com/national/asansol-coal-mine-explosion-chinakuri-colliery-ecl-workers-injured-trapped-west-bengal-rescue"
     }
    ],
-   "acces": "ouvert"
+   "acces": "ouvert",
+   "langue": "FR"
   },
   {
    "id": "revue-2026-12-16-07",
@@ -122,7 +128,8 @@
      "url": "https://fr.euronews.com/2026/12/15/lukraine-et-la-russie-echangent-500-prisonniers-de-guerre-de-chaque-camp-annonce-zelensky"
     }
    ],
-   "acces": "ouvert"
+   "acces": "ouvert",
+   "langue": "EN"
   },
   {
    "id": "revue-2026-12-16-08",
@@ -141,7 +148,8 @@
      "url": "https://fr.euronews.com/2026/12/15/kaja-kallas-en-israel-pour-relancer-les-relations-ue-avec-le-gouvernement-post-netanyahou"
     }
    ],
-   "acces": "ouvert"
+   "acces": "ouvert",
+   "langue": "EN"
   }
  ]
 }

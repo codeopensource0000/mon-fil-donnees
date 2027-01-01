@@ -11,7 +11,8 @@
    "theme": "Capteurs · Gaz et isomères",
    "url": "https://phys.org/news/2026-12-molecular-sensor-similar-gas-molecules.html",
    "autres": [],
-   "acces": "ouvert"
+   "acces": "ouvert",
+   "langue": "EN"
   },
   {
    "id": "carnet-2026-12-28-02",
@@ -21,7 +22,8 @@
    "theme": "Climat · Altération des roches",
    "url": "https://phys.org/news/2026-12-added-farm-fields-atmosphere-source.html",
    "autres": [],
-   "acces": "ouvert"
+   "acces": "ouvert",
+   "langue": "EN"
   },
   {
    "id": "carnet-2026-12-28-03",
@@ -31,7 +33,8 @@
    "theme": "Chimie · Recyclage du polyester",
    "url": "https://phys.org/news/2026-12-titanium-catalyst-polyester-bottles-reusable.html",
    "autres": [],
-   "acces": "ouvert"
+   "acces": "ouvert",
+   "langue": "EN"
   },
   {
    "id": "carnet-2026-12-28-04",
@@ -41,7 +44,8 @@
    "theme": "Santé · Diagnostic par relais volatil",
    "url": "https://phys.org/news/2026-12-accidental-discovery-flu-airborne.html",
    "autres": [],
-   "acces": "ouvert"
+   "acces": "ouvert",
+   "langue": "EN"
   },
   {
    "id": "carnet-2026-12-28-05",
@@ -51,7 +55,8 @@
    "theme": "Ferroviaire · Fibre optique comme capteur",
    "url": "https://www.railwaygazette.com/technology/2026/12/13/listening-out-for-elephants-on-the-tracks-indian-railways-use-of-fibre-optic-sensing/",
    "autres": [],
-   "acces": "ouvert"
+   "acces": "ouvert",
+   "langue": "EN"
   },
   {
    "id": "carnet-2026-12-28-06",
@@ -61,7 +66,8 @@
    "theme": "Énergie · Fusion par confinement magnétique",
    "url": "https://singularityhub.com/2026/12/21/chinese-fusion-startup-breaks-23-year-old-record-for-longest-plasma-run/",
    "autres": [],
-   "acces": "ouvert"
+   "acces": "ouvert",
+   "langue": "EN"
   },
   {
    "id": "carnet-2026-12-28-v1",
@@ -71,7 +77,8 @@
    "theme": "Instruments · Capteurs de la vie courante",
    "url": "https://www.youtube.com/watch?v=F8cpLd6KJWI",
    "autres": [],
-   "acces": "ouvert"
+   "acces": "ouvert",
+   "langue": "EN"
   },
   {
    "id": "carnet-2026-12-28-v2",
@@ -81,7 +88,8 @@
    "theme": "Énergie · Géothermie",
    "url": "https://www.youtube.com/watch?v=q4xZArgOIWc",
    "autres": [],
-   "acces": "ouvert"
+   "acces": "ouvert",
+   "langue": "FR"
   }
  ]
 }

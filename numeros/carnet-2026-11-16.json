@@ -11,7 +11,8 @@
    "theme": "Mobilité · Batteries de navires",
    "url": "https://spectrum.ieee.org/electric-ship-batteries",
    "autres": [],
-   "acces": "ouvert"
+   "acces": "ouvert",
+   "langue": "EN"
   },
   {
    "id": "carnet-2026-11-16-02",
@@ -21,7 +22,8 @@
    "theme": "Industrie · Aimants supraconducteurs",
    "url": "https://spectrum.ieee.org/large-hadron-collider-superconducting-magnets",
    "autres": [],
-   "acces": "ouvert"
+   "acces": "ouvert",
+   "langue": "EN"
   },
   {
    "id": "carnet-2026-11-16-03",
@@ -31,7 +33,8 @@
    "theme": "Numérique · Cryptographie et identité",
    "url": "https://spectrum.ieee.org/europe-digital-id-security-cryptography",
    "autres": [],
-   "acces": "ouvert"
+   "acces": "ouvert",
+   "langue": "EN"
   },
   {
    "id": "carnet-2026-11-16-04",
@@ -41,7 +44,8 @@
    "theme": "Construction · Bois et sécurité incendie",
    "url": "https://techxplore.com/news/2026-11-safety-timber.html",
    "autres": [],
-   "acces": "indetermine"
+   "acces": "indetermine",
+   "langue": "EN"
   },
   {
    "id": "carnet-2026-11-16-05",
@@ -51,7 +55,8 @@
    "theme": "Vivant · Vision artificielle",
    "url": "https://techxplore.com/news/2026-11-high-resolution-bionic-eye-combines.html",
    "autres": [],
-   "acces": "indetermine"
+   "acces": "indetermine",
+   "langue": "EN"
   },
   {
    "id": "carnet-2026-11-16-06",
@@ -61,7 +66,8 @@
    "theme": "Numérique · Câbles sous-marins",
    "url": "https://spectrum.ieee.org/undersea-cables-arctic-european-commission",
    "autres": [],
-   "acces": "ouvert"
+   "acces": "ouvert",
+   "langue": "EN"
   },
   {
    "id": "carnet-2026-11-16-v1",
@@ -71,7 +77,8 @@
    "theme": "Construction · Essais au feu du bois",
    "url": "https://www.youtube.com/watch?v=0TXEEBb4pLM",
    "autres": [],
-   "acces": "ouvert"
+   "acces": "ouvert",
+   "langue": "EN"
   }
  ]
 }

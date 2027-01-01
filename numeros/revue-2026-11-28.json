@@ -24,7 +24,8 @@
      "url": "https://www.nbcnews.com/world/middle-east/two-italians-killed-attack-kuwait-site-iran-denies-involvement-rcna611491"
     }
    ],
-   "acces": "ouvert"
+   "acces": "ouvert",
+   "langue": "EN"
   },
   {
    "id": "revue-2026-11-28-02",
@@ -47,7 +48,8 @@
      "url": "https://www.elnacional.com/2026/11/asamblea-nacional-derogara-la-ley-que-imponia-la-inhabilitacion-politica-perpetua-a-opositores-segun-jorge-rodriguez/"
     }
    ],
-   "acces": "ouvert"
+   "acces": "ouvert",
+   "langue": "ES"
   },
   {
    "id": "revue-2026-11-28-03",
@@ -66,7 +68,8 @@
      "url": "https://www.nst.com.my/amp/opinion/columnists/2026/11/1578895/taiwan-lawmaker-critical-china-close-race-taipei-mayor"
     }
    ],
-   "acces": "ouvert"
+   "acces": "ouvert",
+   "langue": "EN"
   },
   {
    "id": "revue-2026-11-28-04",
@@ -85,7 +88,8 @@
      "url": "https://nilepost.co.ug/news/391040/updf-to-withdraw-from-dr-congos-lubero-town"
     }
    ],
-   "acces": "ouvert"
+   "acces": "ouvert",
+   "langue": "EN"
   },
   {
    "id": "revue-2026-11-28-05",
@@ -104,7 +108,8 @@
      "url": "https://www.eldiario.ec/manta/manta-bajo-el-agua-siete-sectores-concentran-mas-de-3700-afectados-por-las-lluvias-27112026"
     }
    ],
-   "acces": "ouvert"
+   "acces": "ouvert",
+   "langue": "EN"
   },
   {
    "id": "revue-2026-11-28-06",
@@ -123,7 +128,8 @@
      "url": "https://www.scmp.com/week-asia/politics/article/3373494/malaysias-sarawak-locks-election-date-amid-autonomy-resource-control-push"
     }
    ],
-   "acces": "ouvert"
+   "acces": "ouvert",
+   "langue": "EN"
   },
   {
    "id": "revue-2026-11-28-07",
@@ -146,7 +152,8 @@
      "url": "https://www.euronews.com/2026/10/31/france-pushes-responsible-2027-budget-as-fitch-cuts-debt-outlook-to-negative"
     }
    ],
-   "acces": "ouvert"
+   "acces": "ouvert",
+   "langue": "FR"
   },
   {
    "id": "revue-2026-11-28-08",
@@ -169,7 +176,8 @@
      "url": "https://www.middleeasteye.net/live-blog/live-blog-update/iraq-closes-two-border-crossings-kurdistan-region-syria-and-iran"
     }
    ],
-   "acces": "ouvert"
+   "acces": "ouvert",
+   "langue": "EN"
   }
  ]
 }

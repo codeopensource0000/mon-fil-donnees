@@ -24,7 +24,8 @@
      "url": "https://www.ilpost.it/2026/10/01/francia-proteste-scuole-licei-universita/"
     }
    ],
-   "acces": "ouvert"
+   "acces": "ouvert",
+   "langue": "EN"
   },
   {
    "id": "revue-2026-10-07-02",
@@ -51,7 +52,8 @@
      "url": "https://www.newcastleherald.com.au/story/9363110/yemeni-govt-forces-advance-near-key-strait-in-offensive/"
     }
    ],
-   "acces": "ouvert"
+   "acces": "ouvert",
+   "langue": "EN"
   },
   {
    "id": "revue-2026-10-07-03",
@@ -74,7 +76,8 @@
      "url": "https://asianews.network/?p=278781"
     }
    ],
-   "acces": "ouvert"
+   "acces": "ouvert",
+   "langue": "EN"
   },
   {
    "id": "revue-2026-10-07-04",
@@ -97,7 +100,8 @@
      "url": "https://afrique.le360.ma/politique/soudan-emprisonne-lex-president-bechir-demande-a-suivre-des-soins-a-letranger_D5PXJ2NVGFBTJEOQZZXDAUZQ5Q/"
     }
    ],
-   "acces": "a_verifier"
+   "acces": "a_verifier",
+   "langue": "EN"
   },
   {
    "id": "revue-2026-10-07-05",
@@ -116,7 +120,8 @@
      "url": "https://openthemagazine.com/world/brazil-elections-2026-lula-faces-flávio-bolsonaro-as-158-million-voters-go-to-polls"
     }
    ],
-   "acces": "ouvert"
+   "acces": "ouvert",
+   "langue": "EN"
   }
  ]
 }

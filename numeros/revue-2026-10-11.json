@@ -20,7 +20,8 @@
      "url": "https://www.axios.com/2026/10/09/trump-putin-diesel-agreement-ukraine-war"
     }
    ],
-   "acces": "ouvert"
+   "acces": "ouvert",
+   "langue": "EN"
   },
   {
    "id": "revue-2026-10-11-02",
@@ -43,7 +44,8 @@
      "url": "https://www.business-standard.com/amp/world-news/us-may-join-saudi-strikes-on-houthis-after-riyadh-airport-attack-trump-126101000984_1.html"
     }
    ],
-   "acces": "ouvert"
+   "acces": "ouvert",
+   "langue": "EN"
   },
   {
    "id": "revue-2026-10-11-03",
@@ -62,7 +64,8 @@
      "url": "https://www.devdiscourse.com/article/international/3989905-hurricane-simon-rapidly-strengths-off-mexicos-pacific-coast-threatens-tourist-region"
     }
    ],
-   "acces": "ouvert"
+   "acces": "ouvert",
+   "langue": "EN"
   },
   {
    "id": "revue-2026-10-11-04",
@@ -85,7 +88,8 @@
      "url": "https://www.cnbcafrica.com/2026/south-africa-withdraws-asylum-directive-after-anti-migrant-violence"
     }
    ],
-   "acces": "ouvert"
+   "acces": "ouvert",
+   "langue": "EN"
   },
   {
    "id": "revue-2026-10-11-05",
@@ -104,7 +108,8 @@
      "url": "https://www.wlox.com/2026/10/08/new-us-indictment-charges-former-venezuelan-president-nicols-maduro-with-torture/"
     }
    ],
-   "acces": "ouvert"
+   "acces": "ouvert",
+   "langue": "ES"
   },
   {
    "id": "revue-2026-10-11-06",
@@ -127,7 +132,8 @@
      "url": "https://www.washingtontimes.com/news/2026/oct/8/philippine-ex-president-rodrigo-duterte-fit-stand-trial-international/"
     }
    ],
-   "acces": "ouvert"
+   "acces": "ouvert",
+   "langue": "EN"
   },
   {
    "id": "revue-2026-10-11-07",
@@ -146,7 +152,8 @@
      "url": "https://en.ara.cat/economy/the-general-strike-for-the-housing-crisis-will-be-november-11_1_5872142.html"
     }
    ],
-   "acces": "ouvert"
+   "acces": "ouvert",
+   "langue": "EN"
   },
   {
    "id": "revue-2026-10-11-08",
@@ -169,7 +176,8 @@
      "url": "https://www.newarab.com/news/trump-ends-decades-old-restrictions-direct-us-lebanon-flights"
     }
    ],
-   "acces": "indetermine"
+   "acces": "indetermine",
+   "langue": "EN"
   }
  ]
 }

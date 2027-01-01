@@ -24,7 +24,8 @@
      "url": "https://english.ahram.org.eg/News/586626.aspx"
     }
    ],
-   "acces": "ouvert"
+   "acces": "ouvert",
+   "langue": "EN"
   },
   {
    "id": "revue-2026-12-28-02",
@@ -47,7 +48,8 @@
      "url": "https://english.ahram.org.eg/News/586604.aspx"
     }
    ],
-   "acces": "ouvert"
+   "acces": "ouvert",
+   "langue": "EN"
   },
   {
    "id": "revue-2026-12-28-03",
@@ -70,7 +72,8 @@
      "url": "https://www.itv.com/news/2026-12-23/us-and-china-agree-to-extend-their-trade-truce-for-6-months"
     }
    ],
-   "acces": "ouvert"
+   "acces": "ouvert",
+   "langue": "EN"
   },
   {
    "id": "revue-2026-12-28-04",
@@ -93,7 +96,8 @@
      "url": "https://frontpageafricaonline.com/ecowas-biometric-id-to-become-travel-document-january-1-seven-countries-ready-liberia-left-behind/"
     }
    ],
-   "acces": "ouvert"
+   "acces": "ouvert",
+   "langue": "EN"
   },
   {
    "id": "revue-2026-12-28-05",
@@ -112,7 +116,8 @@
      "url": "https://riotimesonline.com/argentina-northern-blackout-ten-provinces-december-2026"
     }
    ],
-   "acces": "ouvert"
+   "acces": "ouvert",
+   "langue": "ES"
   },
   {
    "id": "revue-2026-12-28-06",
@@ -131,7 +136,8 @@
      "url": "https://deccanherald.com/world/asia/sheikh-hasina-to-return-to-bangladesh-on-december-28-through-land-port-awami-league-urges-supporters-to-ensure-her-safe-return-4267576"
     }
    ],
-   "acces": "ouvert"
+   "acces": "ouvert",
+   "langue": "EN"
   },
   {
    "id": "revue-2026-12-28-07",
@@ -150,7 +156,8 @@
      "url": "https://www.newsweek.com/kyiv-mayor-warns-of-ballistic-missile-attack-as-russia-christmas-truce-ends-12874494"
     }
    ],
-   "acces": "ouvert"
+   "acces": "ouvert",
+   "langue": "EN"
   },
   {
    "id": "revue-2026-12-28-08",
@@ -173,7 +180,8 @@
      "url": "https://www.kurdistan24.net/en/story/962579"
     }
    ],
-   "acces": "ouvert"
+   "acces": "ouvert",
+   "langue": "EN"
   }
  ]
 }

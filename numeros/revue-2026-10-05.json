@@ -24,7 +24,8 @@
      "url": "https://www.business-standard.com/amp/world-news/flavio-bolsonaro-pushes-lula-to-brink-of-defeat-ahead-of-brazil-runoff-126100500081_1.html"
     }
    ],
-   "acces": "ouvert"
+   "acces": "ouvert",
+   "langue": "PT"
   },
   {
    "id": "revue-2026-10-05-02",
@@ -47,7 +48,8 @@
      "url": "https://www.dailynewsegypt.com/2026/10/04/alamein-declaration-egypt-eritrea-sudan-and-somalia-forge-unified-front-on-red-sea-governance-state-sovereignty-and-nile-rights/"
     }
    ],
-   "acces": "ouvert"
+   "acces": "ouvert",
+   "langue": "EN"
   },
   {
    "id": "revue-2026-10-05-03",
@@ -70,7 +72,8 @@
      "url": "https://www.timeslive.co.za/news/world/2026-10-04-why-protesters-want-indias-election-chief-gyanesh-kumar-to-resign/"
     }
    ],
-   "acces": "ouvert"
+   "acces": "ouvert",
+   "langue": "EN"
   },
   {
    "id": "revue-2026-10-05-04",
@@ -89,7 +92,8 @@
      "url": "https://conakryinfos.com/2026/10/02/guinee-bissau-la-junte-interdit-le-retour-de-lex-president-umaro-sissoco-embalo/"
     }
    ],
-   "acces": "ouvert"
+   "acces": "ouvert",
+   "langue": "FR"
   },
   {
    "id": "revue-2026-10-05-05",
@@ -112,7 +116,8 @@
      "url": "https://www.riotimesonline.com/latam-expat-nomad-daily-guide-for-sunday-october-4-2026/"
     }
    ],
-   "acces": "indetermine"
+   "acces": "indetermine",
+   "langue": "EN"
   },
   {
    "id": "revue-2026-10-05-06",
@@ -131,7 +136,8 @@
      "url": "https://biz.heraldcorp.com/article/10890454"
     }
    ],
-   "acces": "ouvert"
+   "acces": "ouvert",
+   "langue": "EN"
   },
   {
    "id": "revue-2026-10-05-07",
@@ -150,7 +156,8 @@
      "url": "https://sundayguardianlive.com/world/bosnia-elections-result-live-updates-pro-russia-milorad-dodik-declares-victory-as-ally-zeljka-cvijanovic-leads-with-55-amid-ethnic-tensions-check-results-turnout-and-eu-membership-impact-298883/"
     }
    ],
-   "acces": "ouvert"
+   "acces": "ouvert",
+   "langue": "EN"
   },
   {
    "id": "revue-2026-10-05-08",
@@ -173,7 +180,8 @@
      "url": "https://english.enabbaladi.net/archives/2026/08/syria-allows-kurdish-classes-in-public-private-schools/"
     }
    ],
-   "acces": "ouvert"
+   "acces": "ouvert",
+   "langue": "EN"
   }
  ]
 }

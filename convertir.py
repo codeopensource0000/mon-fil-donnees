@@ -24,6 +24,7 @@ def convertir(liste, doc):
             "resume": it.get("summary", ""),
             "source": it.get("source", ""),
             "theme": it.get("tag", ""),
+            "langue": it.get("lang", ""),
             "url": it["url"],
             "autres": [{"source": s["name"], "url": s["url"]} for s in it.get("sources", []) if s.get("url")],
         }

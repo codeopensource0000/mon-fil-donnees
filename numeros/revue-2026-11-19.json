@@ -20,7 +20,8 @@
      "url": "https://www.itv.com/news/2026-11-15/ebola-outbreak-remains-out-of-control-in-congo-after-6-months"
     }
    ],
-   "acces": "ouvert"
+   "acces": "ouvert",
+   "langue": "EN"
   },
   {
    "id": "revue-2026-11-19-02",
@@ -43,7 +44,8 @@
      "url": "https://www.bostonglobe.com/2026/11/16/world/five-european-countries-plan-deport-migrants-rwanda/"
     }
    ],
-   "acces": "ouvert"
+   "acces": "ouvert",
+   "langue": "EN"
   },
   {
    "id": "revue-2026-11-19-03",
@@ -62,7 +64,8 @@
      "url": "https://www.khaleejtimes.com/world/mena/us-israel-iran-saudi-arabia-yemen-war-live-updates-november-16-2026"
     }
    ],
-   "acces": "ouvert"
+   "acces": "ouvert",
+   "langue": "EN"
   },
   {
    "id": "revue-2026-11-19-04",
@@ -81,7 +84,8 @@
      "url": "https://beninwebtv.bj/en/cape-verde-neves-re-elected-with-63-8-of-the-vote-nearly-68-abstention/"
     }
    ],
-   "acces": "ouvert"
+   "acces": "ouvert",
+   "langue": "EN"
   },
   {
    "id": "revue-2026-11-19-05",
@@ -100,7 +104,8 @@
      "url": "https://www.biobiochile.cl/noticias/nacional/chile/2026/11/11/gobierno-retira-proyecto-de-ley-para-frenar-alza-de-combustibles.shtml"
     }
    ],
-   "acces": "ouvert"
+   "acces": "ouvert",
+   "langue": "EN"
   },
   {
    "id": "revue-2026-11-19-06",
@@ -119,7 +124,8 @@
      "url": "https://www.oneindia.com/india/political-will-and-shared-commitment-pm-modi-highlights-quad-partnership-at-manila-meeting-8262205.html"
     }
    ],
-   "acces": "ouvert"
+   "acces": "ouvert",
+   "langue": "EN"
   },
   {
    "id": "revue-2026-11-19-07",
@@ -138,7 +144,8 @@
      "url": "https://euobserver.com/248871/eu-leaders-hand-ukraine-peace-talks-to-france-germany-uk-italy-poland-plus-brussels-instead-of-a-single-envoy/"
     }
    ],
-   "acces": "ouvert"
+   "acces": "ouvert",
+   "langue": "EN"
   },
   {
    "id": "revue-2026-11-19-08",
@@ -157,7 +164,8 @@
      "url": "https://scmp.com/news/world/middle-east/article/3374519/australia-uk-canada-and-italy-urge-israel-allow-rapid-gaza-aid-access"
     }
    ],
-   "acces": "ouvert"
+   "acces": "ouvert",
+   "langue": "EN"
   }
  ]
 }

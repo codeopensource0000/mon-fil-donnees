@@ -24,7 +24,8 @@
      "url": "https://www.hrw.org/news/2026/11/19/world-court-finds-myanmar-committed-rohingya-genocide"
     }
    ],
-   "acces": "ouvert"
+   "acces": "ouvert",
+   "langue": "EN"
   },
   {
    "id": "revue-2026-11-22-02",
@@ -47,7 +48,8 @@
      "url": "https://saudigazette.com.sa/article/666379/world/trilateral-summit-ends-with-peace-declaration-but-no-mention-of-ukraine-and-iran"
     }
    ],
-   "acces": "ouvert"
+   "acces": "ouvert",
+   "langue": "EN"
   },
   {
    "id": "revue-2026-11-22-03",
@@ -70,7 +72,8 @@
      "url": "https://hydrocarbonprocessing.com/news/2026/11/iea-energy-security-response-to-iran-war-could-cut-oil-demand-by-4-by-2035/"
     }
    ],
-   "acces": "indetermine"
+   "acces": "indetermine",
+   "langue": "EN"
   },
   {
    "id": "revue-2026-11-22-04",
@@ -93,7 +96,8 @@
      "url": "https://clubofmozambique.com/news/mozambique-venancio-mondlane-arrives-at-supreme-court-with-great-peace-of-mind-as-trial-begins/"
     }
    ],
-   "acces": "ouvert"
+   "acces": "ouvert",
+   "langue": "EN"
   },
   {
    "id": "revue-2026-11-22-05",
@@ -116,7 +120,8 @@
      "url": "https://watchers.news/2026/11/16/parana-river-floods-evacuations-santa-fe-corrientes-chaco-el-nino-argentina-november-2026/"
     }
    ],
-   "acces": "ouvert"
+   "acces": "ouvert",
+   "langue": "EN"
   },
   {
    "id": "revue-2026-11-22-06",
@@ -139,7 +144,8 @@
      "url": "https://tribune.net.ph/2026/11/18/trump-touts-biggest-us-philippine-trade-deal-renews-ai-push"
     }
    ],
-   "acces": "ouvert"
+   "acces": "ouvert",
+   "langue": "EN"
   },
   {
    "id": "revue-2026-11-22-07",
@@ -162,7 +168,8 @@
      "url": "https://fr.euronews.com/2026/11/20"
     }
    ],
-   "acces": "ouvert"
+   "acces": "ouvert",
+   "langue": "EN"
   },
   {
    "id": "revue-2026-11-22-08",
@@ -185,7 +192,8 @@
      "url": "https://www.scmp.com/news/world/middle-east/article/3374549/houthis-advance-yemen-government-stronghold-aden"
     }
    ],
-   "acces": "ouvert"
+   "acces": "ouvert",
+   "langue": "EN"
   }
  ]
 }

@@ -24,7 +24,8 @@
      "url": "https://www.aljazeera.com/news/2026/10/17/cost-of-living-protests-hit-belgium-italy-portugal-and-france"
     }
    ],
-   "acces": "ouvert"
+   "acces": "ouvert",
+   "langue": "EN"
   },
   {
    "id": "revue-2026-10-18-02",
@@ -47,7 +48,8 @@
      "url": "https://www.iranintl.com/en/202610174852"
     }
    ],
-   "acces": "ouvert"
+   "acces": "ouvert",
+   "langue": "EN"
   },
   {
    "id": "revue-2026-10-18-03",
@@ -66,7 +68,8 @@
      "url": "https://afrique.le360.ma/politique/afrique-du-sud-43-assassinats-politiques-avant-les-elections_P6DE4YHMX5EH3B6P77S4BDZGGI/"
     }
    ],
-   "acces": "ouvert"
+   "acces": "ouvert",
+   "langue": "EN"
   },
   {
    "id": "revue-2026-10-18-04",
@@ -81,7 +84,8 @@
      "url": "https://tradingeconomics.com/kenya/gdp-growth-annual/news/592839"
     }
    ],
-   "acces": "a_verifier"
+   "acces": "a_verifier",
+   "langue": "EN"
   },
   {
    "id": "revue-2026-10-18-05",
@@ -100,7 +104,8 @@
      "url": "https://www.meganoticias.cl/nacional/534072-jose-antonio-kast-llega-la-paz-bolivia-rodrigo-paz-acuerdos-economicos-visita-71-anos-16-10-2026.html"
     }
    ],
-   "acces": "ouvert"
+   "acces": "ouvert",
+   "langue": "EN"
   },
   {
    "id": "revue-2026-10-18-06",
@@ -119,7 +124,8 @@
      "url": "https://tradingeconomics.com/philippines/currency/news/496641"
     }
    ],
-   "acces": "ouvert"
+   "acces": "ouvert",
+   "langue": "EN"
   },
   {
    "id": "revue-2026-10-18-07",
@@ -138,7 +144,8 @@
      "url": "https://it.euronews.com/2026/10/16/commissione-europea-e-ucraina-creano-gruppo-di-lavoro-congiunto-per-adesione-ue"
     }
    ],
-   "acces": "ouvert"
+   "acces": "ouvert",
+   "langue": "EN"
   },
   {
    "id": "revue-2026-10-18-08",
@@ -157,7 +164,8 @@
      "url": "https://www.al-monitor.com/originals/2026/10/hezbollah-says-it-owned-confiscated-explosives-meant-attack-israel"
     }
    ],
-   "acces": "ouvert"
+   "acces": "ouvert",
+   "langue": "EN"
   }
  ]
 }

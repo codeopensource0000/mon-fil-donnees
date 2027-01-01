@@ -24,7 +24,8 @@
      "url": "https://batimes.com.ar/news/amp/latin-america/cuban-president-says-us-attack-is-totally-unjustified.phtml"
     }
    ],
-   "acces": "ouvert"
+   "acces": "ouvert",
+   "langue": "EN"
   },
   {
    "id": "revue-2026-12-31-02",
@@ -47,7 +48,8 @@
      "url": "https://www.timesofisrael.com/day-after-killing-hezbollah-military-chief-idf-carries-out-wave-of-strikes-in-east-lebanon/amp/"
     }
    ],
-   "acces": "ouvert"
+   "acces": "ouvert",
+   "langue": "EN"
   },
   {
    "id": "revue-2026-12-31-03",
@@ -70,7 +72,8 @@
      "url": "https://fr.apanews.net/tv/rdc-ebola-fait-plus-de-7-000-morts-sur-pres-de-14-000-cas-2/"
     }
    ],
-   "acces": "ouvert"
+   "acces": "ouvert",
+   "langue": "EN"
   },
   {
    "id": "revue-2026-12-31-04",
@@ -89,7 +92,8 @@
      "url": "https://www.gabonreview.com/cameroun-pres-de-21-morts-et-31-blesses-avant-un-concert-de-tiakola-quatre-jours-apres-son-passage-au-gabon/"
     }
    ],
-   "acces": "ouvert"
+   "acces": "ouvert",
+   "langue": "FR"
   },
   {
    "id": "revue-2026-12-31-05",
@@ -108,7 +112,8 @@
      "url": "https://www.emol.com/noticias/Internacional/2026/12/26/1221045/trece-muertos-bolivia-ola-calor.html"
     }
    ],
-   "acces": "ouvert"
+   "acces": "ouvert",
+   "langue": "ES"
   },
   {
    "id": "revue-2026-12-31-06",
@@ -127,7 +132,8 @@
      "url": "https://www.deccanherald.com/business/trade-at-petrapole-border-halted-amid-hasinas-planned-return-4268977"
     }
    ],
-   "acces": "ouvert"
+   "acces": "ouvert",
+   "langue": "EN"
   },
   {
    "id": "revue-2026-12-31-07",
@@ -146,7 +152,8 @@
      "url": "https://fr.euronews.com/2026/12/28/ukraine-au-moins-10-morts-et-plus-de-60-blesses-lors-des-recentes-frappes-russes"
     }
    ],
-   "acces": "ouvert"
+   "acces": "ouvert",
+   "langue": "EN"
   },
   {
    "id": "revue-2026-12-31-08",
@@ -165,7 +172,8 @@
      "url": "https://www.deccanchronicle.com/news/current-affairs/what-to-know-about-trumps-meeting-with-israels-eisenkot-2017155"
     }
    ],
-   "acces": "ouvert"
+   "acces": "ouvert",
+   "langue": "EN"
   }
  ]
 }

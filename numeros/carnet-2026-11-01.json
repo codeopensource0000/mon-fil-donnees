@@ -11,7 +11,8 @@
    "theme": "Aéronautique · Mesure en écoulement hypersonique",
    "url": "https://techxplore.com/news/2026-10-laser-pulses-track-extreme-airflow.html",
    "autres": [],
-   "acces": "indetermine"
+   "acces": "indetermine",
+   "langue": "EN"
   },
   {
    "id": "carnet-2026-11-01-02",
@@ -21,7 +22,8 @@
    "theme": "Énergie · Fréquence du réseau",
    "url": "https://techxplore.com/news/2026-10-mystery-fluctuations-power-grids.html",
    "autres": [],
-   "acces": "indetermine"
+   "acces": "indetermine",
+   "langue": "EN"
   },
   {
    "id": "carnet-2026-11-01-03",
@@ -31,7 +33,8 @@
    "theme": "Construction · Effondrement progressif",
    "url": "https://techxplore.com/news/2026-10-method-collapsing-column-failure.html",
    "autres": [],
-   "acces": "indetermine"
+   "acces": "indetermine",
+   "langue": "EN"
   },
   {
    "id": "carnet-2026-11-01-04",
@@ -41,7 +44,8 @@
    "theme": "Agriculture · Élevage de précision",
    "url": "https://phys.org/news/2026-10-drone-based-ai-tracks-cattle.html",
    "autres": [],
-   "acces": "ouvert"
+   "acces": "ouvert",
+   "langue": "EN"
   },
   {
    "id": "carnet-2026-11-01-05",
@@ -51,7 +55,8 @@
    "theme": "Sciences · Capteurs quantiques en diamant",
    "url": "https://phys.org/news/2026-10-diamond-defects-year-theory-crystal.html",
    "autres": [],
-   "acces": "ouvert"
+   "acces": "ouvert",
+   "langue": "EN"
   },
   {
    "id": "carnet-2026-11-01-06",
@@ -61,7 +66,8 @@
    "theme": "Textile technique · Fibres électroniques",
    "url": "https://www.newswise.com/articles/nus-researchers-thread-the-world-s-first-touchscreen-into-a-garment",
    "autres": [],
-   "acces": "ouvert"
+   "acces": "ouvert",
+   "langue": "EN"
   },
   {
    "id": "carnet-2026-11-01-v1",
@@ -71,7 +77,8 @@
    "theme": "Énergie · Facteur de puissance",
    "url": "https://www.youtube.com/watch?v=ZwkNTwWJP5k",
    "autres": [],
-   "acces": "ouvert"
+   "acces": "ouvert",
+   "langue": "EN"
   },
   {
    "id": "carnet-2026-11-01-v2",
@@ -81,7 +88,8 @@
    "theme": "Énergie · Transport et distribution",
    "url": "https://www.youtube.com/watch?v=xhxo2oXRiio",
    "autres": [],
-   "acces": "ouvert"
+   "acces": "ouvert",
+   "langue": "EN"
   }
  ]
 }

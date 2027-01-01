@@ -20,7 +20,8 @@
      "url": "https://kyivindependent.com/russian-friendly-vucic-concedes-defeat-to-student-protest-movement-in-serbian-election/"
     }
    ],
-   "acces": "ouvert"
+   "acces": "ouvert",
+   "langue": "EN"
   },
   {
    "id": "revue-2026-10-28-02",
@@ -39,7 +40,8 @@
      "url": "https://www.haaretz.com/israel-news/elections/2026-10-27/ty-article-live/israelis-ready-to-cast-their-vote-in-an-election-that-could-end-netanyahus-rule/000001a1-7afd-d5cb-a9ab-7ffd495d0000"
     }
    ],
-   "acces": "ouvert"
+   "acces": "ouvert",
+   "langue": "EN"
   },
   {
    "id": "revue-2026-10-28-03",
@@ -58,7 +60,8 @@
      "url": "https://www.nbcnews.com/world/africa/100-people-killed-sudanese-army-drone-attack-market-says-sudanese-righ-rcna606044"
     }
    ],
-   "acces": "ouvert"
+   "acces": "ouvert",
+   "langue": "EN"
   },
   {
    "id": "revue-2026-10-28-04",
@@ -73,7 +76,8 @@
      "url": "https://www.washingtonpost.com/world/2026/10/27/ethiopia-oromia-attacks-orthodox-christians/5090a3ee-d203-11f1-9931-2a41b76fc976_story.html"
     }
    ],
-   "acces": "ouvert"
+   "acces": "ouvert",
+   "langue": "EN"
   },
   {
    "id": "revue-2026-10-28-05",
@@ -96,7 +100,8 @@
      "url": "https://www.cnbc.com/2026/10/26/brazil-lula-win-presidential-election-runoff-vote.html"
     }
    ],
-   "acces": "ouvert"
+   "acces": "ouvert",
+   "langue": "PT"
   },
   {
    "id": "revue-2026-10-28-06",
@@ -115,7 +120,8 @@
      "url": "https://en.sedaily.com/finance/2026/10/27/koreas-growth-beats-forecasts-for-third-straight-quarter"
     }
    ],
-   "acces": "ouvert"
+   "acces": "ouvert",
+   "langue": "EN"
   },
   {
    "id": "revue-2026-10-28-07",
@@ -134,7 +140,8 @@
      "url": "https://www.cnn.com/2026/10/25/europe/bulgaria-presidential-race-heads-to-runoff-latam-intl"
     }
    ],
-   "acces": "ouvert"
+   "acces": "ouvert",
+   "langue": "EN"
   },
   {
    "id": "revue-2026-10-28-08",
@@ -153,7 +160,8 @@
      "url": "https://www.turkiyetoday.com/region/turkish-intel-chief-holds-talks-in-iran-with-saudi-pakistani-officials-3231107"
     }
    ],
-   "acces": "indetermine"
+   "acces": "indetermine",
+   "langue": "EN"
   }
  ]
 }

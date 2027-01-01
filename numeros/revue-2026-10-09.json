@@ -20,7 +20,8 @@
      "url": "https://boursorama.com/bourse/actualites/l-ouragan-isaias-se-renforce-a-l-approche-des-cotes-americaines-bc2fc7cc58ad866de19d16a0f5af3603"
     }
    ],
-   "acces": "ouvert"
+   "acces": "ouvert",
+   "langue": "EN"
   },
   {
    "id": "revue-2026-10-09-02",
@@ -43,7 +44,8 @@
      "url": "https://www.guinee360.com/06/10/2026/mali-larmee-reprend-le-controle-de-kidal-le-fla-annonce-un-repli-strategique"
     }
    ],
-   "acces": "ouvert"
+   "acces": "ouvert",
+   "langue": "FR"
   },
   {
    "id": "revue-2026-10-09-03",
@@ -66,7 +68,8 @@
      "url": "https://asianews.network/?p=306272"
     }
    ],
-   "acces": "ouvert"
+   "acces": "ouvert",
+   "langue": "EN"
   },
   {
    "id": "revue-2026-10-09-04",
@@ -89,7 +92,8 @@
      "url": "https://www.cnbcafrica.com/2026/african-union-to-launch-continents-first-credit-rating-agency"
     }
    ],
-   "acces": "a_verifier"
+   "acces": "a_verifier",
+   "langue": "EN"
   },
   {
    "id": "revue-2026-10-09-05",
@@ -112,7 +116,8 @@
      "url": "https://www.nmas.com.mx/jalisco/sociedad/planta-potabilizadora-miravalle-dejara-de-operar-6-meses-por-contaminacion-del-agua/"
     }
    ],
-   "acces": "ouvert"
+   "acces": "ouvert",
+   "langue": "EN"
   },
   {
    "id": "revue-2026-10-09-06",
@@ -135,7 +140,8 @@
      "url": "https://www.outlookmoney.com/banking/rbi-mpc-october-2026-key-things-to-know-ahead-of-policy-decision"
     }
    ],
-   "acces": "ouvert"
+   "acces": "ouvert",
+   "langue": "EN"
   },
   {
    "id": "revue-2026-10-09-07",
@@ -158,7 +164,8 @@
      "url": "https://www.democrata.es/en/international/the-eurochamber-proposes-to-evaluate-including-muslim-brotherhood-in-the-eu-terrorist-list/"
     }
    ],
-   "acces": "ouvert"
+   "acces": "ouvert",
+   "langue": "EN"
   },
   {
    "id": "revue-2026-10-09-08",
@@ -181,7 +188,8 @@
      "url": "https://bianet.org/haber/izmir-akpli-tugaya-karsi-ayakta-324209"
     }
    ],
-   "acces": "ouvert"
+   "acces": "ouvert",
+   "langue": "EN"
   }
  ]
 }
